@@ -1,6 +1,6 @@
 **Indentation**
 
-Use soft tab with 4 blanks
+Use soft tab with 2 blanks
 
 Split lines longer than 80 characters (standard width in unix terminal)
 
