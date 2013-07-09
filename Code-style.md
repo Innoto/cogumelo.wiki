@@ -14,6 +14,10 @@ if ($condition){
 
 **Functions**
 
+- Function names shuld be all lowercase.
+- Multiword names should be separated by underscores.
+- Names must be representative of the function purposes.
+
 ``` 
 /**
  * @param string $par1, $par2 : the parameters that receives a function
