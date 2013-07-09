@@ -46,8 +46,13 @@ Tags:
 
 ``` 
 /**
-* Example class
-* @author: who wrote the class
+* This class is a sample class for demonstrating PHPDoc
+*
+* Example_Class is a class that has no real actual code, but merely
+* exists to help provide people with an understanding as to how the
+* various PHPDoc tags are used.
+*
+* @author: my name
 */
 
 class MyClass{
@@ -65,6 +70,7 @@ class MyClass{
 
   /**
   * @param $par1, $par2: brief explanation about them if needed 
+  * @access: private
   * @return : brief explanation about the returning value
   * @todo : what is missing in the class etc.
   * @throws : the exception thrown
