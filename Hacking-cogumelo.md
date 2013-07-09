@@ -39,7 +39,6 @@ function my_function($par1, $apar2 = '')
 
 ``` 
 class MyClass{}
-class MyClass_Class1{}
 ```  
 
 **Method names**
