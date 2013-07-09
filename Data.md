@@ -1,4 +1,4 @@
-## Value objects (VO)
+### Value objects (VO)
 
 Here is a simple Value Object example. File must be created into application/c_app/classes/model/ with name nameVO.inc
 
