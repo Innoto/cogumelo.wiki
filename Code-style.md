@@ -1,10 +1,10 @@
 **Indentation**
 
-Use soft tab with 2 blanks
+- Use soft tab with 2 blanks
 
-Split lines longer than 80 characters (standard width in unix terminal)
+- Split lines longer than 80 characters (standard width in unix terminal)
 
-Use {} always, even when it's only one code line. K&R style is like this:
+- Use {} always, even when it's only one code line. K&R style is like this:
 
 ``` 
 if ($condition){
