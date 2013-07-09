@@ -4,9 +4,11 @@
 /*
 * c-style comment
 */
+```
 
 or 
 
+```
 // c++-style comment
 ```
 
