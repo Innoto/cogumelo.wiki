@@ -1,5 +1,13 @@
 A PHPDoc comment must always begin with two * for the first line, and only one * for next lines.
 
+/**
+*comentario
+*/
+
+``` /**
+*comentario
+*/ ```
+
 The first line must be a short description, as it will act as a title.
 
 If a longer description is needed, you should put a blank and then the description until next blank.
