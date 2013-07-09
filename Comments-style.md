@@ -14,10 +14,10 @@ If a longer description is needed, you should put a blank and then the descripti
 
 - @return bool O what a function returns
 
-@abstract documents an abstract class, class variable or method
+- @abstract documents an abstract class, class variable or method
 
-@throws documents an exception thrown by a method
+- @throws documents an exception thrown by a method
 
-@todo documents things that need to be done to the code at a later date
+- @todo documents things that need to be done to the code at a later date
 
-@package / @subpackage It groups contents in packages and sub-packages
+- @package / @subpackage It groups contents in packages and sub-packages
