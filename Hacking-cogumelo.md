@@ -1,15 +1,12 @@
 **Inline Comments**
 
 Explain the logic flow of the code, aimed principally at people modifying, enhancing or debugging the code.
-
 ``` 
 /*
 * c-style comment
 */
 ``` 
-
 or
-
 ``` 
 // c++-style comment
 ``` 
