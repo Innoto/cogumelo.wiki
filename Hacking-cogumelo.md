@@ -50,7 +50,8 @@ Tags:
 * @return : brief explanation about the returning value
 * @todo : what is missing in the class etc.
 * @throws : the exception thrown
-*/ 
+*/  
+
 class MyClass{
   public $attr_1;     // to use it: just $attr_1
   protected $attr_2;  //to use it: $this->attr_2
