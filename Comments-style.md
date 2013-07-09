@@ -1,9 +1,5 @@
 A PHPDoc comment must always begin with two * for the first line, and only one * for next lines.
 
-/**
-*comentario
-*/
-
 ``` /**
 *comentario
 */ ```
