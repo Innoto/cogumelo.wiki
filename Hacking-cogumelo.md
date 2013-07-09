@@ -31,3 +31,12 @@ function myFunction($par1, $apar2 = '')
 }
 ?> 
 ``` 
+
+**Class names**
+- First letter of a class name should be capitalized.
+- Underscores should be used to simulate nested namespaces.
+- Multiword class names should be concatenated, and the first letter of each word should be capitalized.
+``` 
+class MyClass{}
+class MyClass_Class1{}
+```  
