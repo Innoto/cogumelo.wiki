@@ -41,3 +41,9 @@ class UseradminVO extends VO
 }
 
 ```
+
+**Generating db tables on devel**
+
+Once you have this VO declared, you can enter into devel page to generate SQL tables on DataBase?. DEVEL PAGE CAPTURE
+
+### Data Access Object (DAO)
