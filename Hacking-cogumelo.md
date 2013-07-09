@@ -46,17 +46,20 @@ Tags:
 
 ``` 
 /**
-* @param $par1: brief explanation about it if needed 
-* @return : brief explanation about the returning value
-* @todo : what is missing in the class etc.
-* @throws : the exception thrown
-*/  
+* Example class
+*/
 
 class MyClass{
   public $attr_1;     // to use it: just $attr_1
   protected $attr_2;  //to use it: $this->attr_2
   private $attr_3;    //to use it: $this->attr_3
 
+  /**
+  * @param $par1: brief explanation about it if needed 
+  * @return : brief explanation about the returning value
+  * @todo : what is missing in the class etc.
+  * @throws : the exception thrown
+  */  
   function classMethod($par1){
     if (condition) {
       statement;
