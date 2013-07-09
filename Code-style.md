@@ -8,7 +8,7 @@ Use {} always, even when it's only one code line. K&R style is like this:
 
 ``` 
 if ($condition){
-	//statement
+  //statement
 }
 ``` 
 
@@ -22,10 +22,10 @@ if ($condition){
  <?php
 function myFunction($par1, $apar2 = '')
 {
-    if (condition) {
-        statement;
-    }
-    return $val;
+  if (condition) {
+    statement;
+  }
+  return $val;
 }
 ?> 
 ``` 
