@@ -22,7 +22,7 @@ if ($condition){
  * @return bool : what a function returns
  */
  <?php
-function myFunction($par1, $apar2 = '')
+function my_function($par1, $apar2 = '')
 {
   if (condition) {
     statement;
@@ -40,4 +40,11 @@ function myFunction($par1, $apar2 = '')
 ``` 
 class MyClass{}
 class MyClass_Class1{}
+```  
+
+**Method names**
+- Concatenate words in multiword name and uppercase the fist letter of everyword after the first.
+
+``` 
+function myMethod(){}
 ```  
