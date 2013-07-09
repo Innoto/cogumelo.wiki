@@ -7,4 +7,5 @@ The modules are istalled in two places. It could be into the framework _cogumelo
 In both cases, if we want include a module in our app, we have to define it on cogumelo setup file.
 
 `$C_ENABLED_MODULES = array('i18n', 'mediaserver', 'devel', 'testmodule');`
+
 Modules will be loaded in the same array order.
