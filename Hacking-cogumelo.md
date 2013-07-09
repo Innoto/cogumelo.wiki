@@ -1,24 +1,8 @@
-**Inline Comments**
-
-Explain the logic flow of the code, aimed principally at people modifying, enhancing or debugging the code.
-``` 
-/*
-* c-style comment
-*/
-``` 
-or
-``` 
-// c++-style comment
-``` 
 
 **API Documentation**
 
 A PHPDoc comment must always begin with two * for the first line, and only one * for next lines.
-``` 
-/**
-*comentario
-*/ 
-``` 
+
 The first line must be a short description, as it will act as a title.
 If a longer description is needed, you should put a blank and then the description until next blank.
 
@@ -68,6 +52,11 @@ if ($condition){
 **Example class**
 
 ``` 
+/**
+* @param $par1: brief explanation about it if needed 
+* @return : brief explanation about the returning value
+* @todo : what is missing in the class etc.
+*/ 
 class MyClass{
   public $attr_1;     // to use it: just $attr_1
   protected $attr_2;  //to use it: $this->attr_2
