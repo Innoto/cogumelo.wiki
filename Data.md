@@ -42,8 +42,35 @@ class UseradminVO extends VO
 
 ```
 
-**Generating db tables on devel**
+==== Generating db tables on devel ====
+Once you have this VO declared, you can enter into devel page to generate SQL tables on DataBase.
+{{{ DEVEL PAGE CAPTURE }}}
 
-Once you have this VO declared, you can enter into devel page to generate SQL tables on DataBase?. DEVEL PAGE CAPTURE
 
-### Data Access Object (DAO)
+=== Data Access Object (DAO) ===
+In this case, we explain how to work DAO with Mysql. The file is named UseradminMysqlDAO.inc into folder application/c_app/classes/model/mysql/
+Includes the most common methods already declared. You only need to declare filters and VO object.
+ * find
+ * listItems
+ * listCount
+ * create
+ * update 
+ * delete
+
+{{{
+Cogumelo::load('c_model/mysql/MysqlDAO');
+Cogumelo::load('model/UseradminVO');
+
+
+class MysqlUseradminDAO extends MysqlDAO
+{
+	var $VO = "UseradminVO";
+	var $filters = array(
+			'find' => "name  LIKE CONCAT('%',?,'%') OR login LIKE CONCAT('%', ?, '%')",
+			'edadmax' => "edad <= ?",
+			'edadmin' => "edad >= ?"
+		);
+
+
+}
+}}}
