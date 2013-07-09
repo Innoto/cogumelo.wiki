@@ -1,4 +1,3 @@
-
 **API Documentation**
 
 A PHPDoc comment must always begin with two * for the first line, and only one * for next lines.
@@ -30,12 +29,6 @@ Tags:
 - Split lines longer than 80 characters (standard width in unix terminal)
 - Use {} always, even when it's only one code line. K&R style is like this:
 
-``` 
-if ($condition){
-  //statement
-}
-``` 
-
 **Functions**
 - Function names shuld be all lowercase.
 - Multiword names should be separated by underscores.
@@ -49,13 +42,14 @@ if ($condition){
 **Method names**
 - Concatenate words in multiword name and uppercase the fist letter of everyword after the first.
 
-**Example class**
+**Example**
 
 ``` 
 /**
 * @param $par1: brief explanation about it if needed 
 * @return : brief explanation about the returning value
 * @todo : what is missing in the class etc.
+* @throws : the exception thrown
 */ 
 class MyClass{
   public $attr_1;     // to use it: just $attr_1
@@ -65,6 +59,9 @@ class MyClass{
   function classMethod($par1){
     if (condition) {
       statement;
+    }
+    else{
+      throw new myException();
     }
     return $val;
   }
