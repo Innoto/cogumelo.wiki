@@ -47,20 +47,29 @@ Tags:
 ``` 
 /**
 * Example class
+* @author: who wrote the class
 */
 
 class MyClass{
-  public $attr_1;     // to use it: just $attr_1
-  protected $attr_2;  //to use it: $this->attr_2
-  private $attr_3;    //to use it: $this->attr_3
+  private $attr_1;    
+  private $attr_2;  
 
   /**
-  * @param $par1: brief explanation about it if needed 
+  * Class contructor: returns always the instance of the object
+  * $arg1, $arg2: attributes passed to the contructor to instanciate the class
+  */
+  public function__contruct($arg1, $arg2){
+    $this->attr1 = $arg1; 
+    $this->attr2 = $arg2; 
+  }
+
+  /**
+  * @param $par1, $par2: brief explanation about them if needed 
   * @return : brief explanation about the returning value
   * @todo : what is missing in the class etc.
   * @throws : the exception thrown
   */  
-  function classMethod($par1){
+  function classMethod($par1, $par2){
     if (condition) {
       statement;
     }
