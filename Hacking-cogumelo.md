@@ -53,26 +53,9 @@ if ($condition){
 ``` 
 
 **Functions**
-
 - Function names shuld be all lowercase.
 - Multiword names should be separated by underscores.
 - Names must be representative of the function purposes.
-
-``` 
-/**
- * @param string $par1, $par2 : the parameters that receives a function
- * @return bool : what a function returns
- */
- <?php
-function my_function($par1, $apar2 = '')
-{
-  if (condition) {
-    statement;
-  }
-  return $val;
-}
-?> 
-``` 
 
 **Class names**
 - First letter of a class name should be capitalized.
