@@ -1,3 +1,17 @@
+**Inline Comments**
+
+```
+/*
+* c-style comment
+*/
+
+or 
+
+// c++-style comment
+```
+
+**API Documentation**
+
 A PHPDoc comment must always begin with two * for the first line, and only one * for next lines.
 
 ``` 
@@ -15,6 +29,8 @@ Tags:
 - @author PHPDoc is able to receive several parameters (author etc.)
 
 - @param string $asdf The parameters that receives a function
+
+- @var [type] The type for the var statement following the comment
 
 - @return bool O what a function returns
 
