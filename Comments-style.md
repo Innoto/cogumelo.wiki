@@ -4,6 +4,8 @@ The first line must be a short description, as it will act as a title.
 
 If a longer description is needed, you should put a blank and then the description until next blank.
 
+Tags:
+
 - @author PHPDoc is able to receive several parameters (author etc.)
 
 - @param string $asdf The parameters that receives a function
