@@ -1,5 +1,9 @@
-Indentation: Use soft tab with 4 blanks
+**Indentation**
+
+Use soft tab with 4 blanks
+
 Split lines longer than 80 characters (standard width in unix terminal)
+
 Use {} always, even when it's only one code line. K&R style is like this:
 
 ``` 
