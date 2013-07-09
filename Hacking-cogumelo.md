@@ -55,7 +55,7 @@ class MyClass{
   private $attr_2;  
 
   /**
-  * The class contructor: This sets up the class and does other random stuff, and returns always the  instance of the object
+  * The class contructor: This sets up the class and does other random stuff, and returns always the instance of the object
   * $arg1, $arg2: attributes passed to the contructor to instanciate the class
   */
   public function__contruct($arg1, $arg2){
