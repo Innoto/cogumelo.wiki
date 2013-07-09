@@ -1,4 +1,5 @@
 **Inline Comments**
+Explain the logic flow of the code, aimed principally at peopl modifying, enhancing or debugging the code.
 
 ```
 /*
