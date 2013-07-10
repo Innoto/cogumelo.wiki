@@ -1,7 +1,7 @@
 ## Index
 
 - [Install and run first app](#wiki-first_app)
-- Using devel module(#wiki-devel_module)
+- [Using devel module](#wiki-devel_module)
 - [Including Cogumelo libs](#wiki-cogumelo_libs)
 - [Basic url definition](#wiki-url_definition)
 
@@ -16,7 +16,7 @@
 
 [Data](#wiki-data)
   - [Value objects(VO)](#wiki-value_objects)
-  - [Generating db tables on devel](#wiki-db_tables)
+  - [Generating db tables on devel](#wiki-db_tables_devel)
   - [Data controllers](#wiki-data_controllers)
   - [Data Access Object(DAO)](#wiki-dao)
 
@@ -205,7 +205,7 @@ class UseradminVO extends VO
 }
 ```
 
-### <a name=db_tables"/> Generating db tables on devel
+### <a name=db_tables_devel"/> Generating db tables on devel
 Once you have this VO declared, you can enter into devel page to generate SQL tables on DataBase?. DEVEL PAGE CAPTURE
 
 ### <a name=dao"/> Data Access Object (DAO)
