@@ -80,3 +80,37 @@ _Options allowed are view: (Calls view class and execute a method) or redirect: 
 Views are defined as classes, that allows to the developer manage an simple interface beetwen http asks and controllers. For example, a webpage print or a json response.
 
 ### Creating view
+
+To define a view, you must create a file that contains the class that heritages from core View Class. This file goes into **application/classes/view/**
+```
+Cogumelo::load('c_view/View');
+
+class OlaView extends View
+{
+  function __construct(){
+    parent::__construct();
+  }
+
+  function accessCheck() {
+    return true;
+  }
+
+  function method1(){
+              
+  }
+
+  function method2(){
+              
+  }
+}
+```
+After, we can define calls any methods of this view from url def on **application/c_app/Cogumelo.inc**, setUrlPatterns() method
+```
+protected function setUrlPatterns(){
+  return  array(
+    // admin access & redirect
+    '#^method1$#' => 'view:OlaView::method1',
+    '#^method2$#' => 'view:OlaView::method2'
+  );
+}
+```
