@@ -130,3 +130,116 @@ function accessCheck() {
 
         }
 ```
+
+### Aditional parameters from url
+
+You can capture aditional parameters from url like this example into a OlaView? lass:
+```
+   function metodo($url_path=''){
+     echo $url_path;
+   }
+```
+In Cogumelo.inc file
+```
+   protected function setUrlPatterns(){
+     return  array(
+       '#^metodo(.*)$#' => 'view:Olaview::metodo',
+     );
+   }
+```
+
+### Templates
+
+The abstract View class have an attribute that's an Template Object. This Template object encapsulates the vendor lib Smarty and can be used from our view class.
+
+_Template folder are defined into application/setup.inc as TEMPLATE_DIR, "application/templates" as default_
+
+## Controllers
+
+## Data
+
+### Value objects (VO)
+
+Here is a simple Value Object example. File must be created into **application/c_app/classes/model/** with name **nameVO.inc**
+```
+Cogumelo::load('c_model/VO');
+
+
+class UseradminVO extends VO
+{       
+        static $tableName = 'useradmin';
+        static $cols = array(
+                'id' => array(
+                        'type'=>'INT', 
+                        'primarykey'=>true,
+                        'autoincrement'=>true
+                ),
+                'login' => array(
+                        'name' => 'Alias', 
+                        'type'=>'CHAR', 
+                        'size'=>10
+                ),
+                'passwd'=> array(
+                        'name' => 'Contraseña', 
+                        'type'=>'CHAR',
+                        'size' => '30'
+                ),
+                'name'=> array(
+                        'name' => 'Nombre', 
+                        'type'=>'CHAR', 
+                        'size'=>50
+                ),
+                'time_lastlogin' => array(
+                        'name' => 'Último acceso', 
+                        'type'=>'DATETIME'
+                )
+        );
+
+        function __construct($datarray = array())
+        {
+                parent::__construct($datarray);
+        }
+}
+```
+**Generating db tables on devel**
+Once you have this VO declared, you can enter into devel page to generate SQL tables on DataBase?. DEVEL PAGE CAPTURE
+
+### Data Access Object (DAO)
+
+In this case, we explain how to work DAO with Mysql. The file is named UseradminMysqlDAO.inc into folder **application/c_app/classes/model/mysql/** Includes the most common methods already declared. You only need to declare filters and VO object.
+
+- find
+- listItems
+- listCount
+- create
+- update
+- delete
+
+```
+Cogumelo::load('c_model/mysql/MysqlDAO');
+Cogumelo::load('model/UseradminVO');
+
+
+class MysqlUseradminDAO extends MysqlDAO
+{
+        var $VO = "UseradminVO";
+        var $filters = array(
+                        'find' => "name  LIKE CONCAT('%',?,'%') OR login LIKE CONCAT('%', ?, '%')",
+                        'edadmax' => "edad <= ?",
+                        'edadmin' => "edad >= ?"
+                );
+
+
+}
+```
+
+### Data controllers
+
+This class must inherit from Datacontroller class. All basic methods are created in this abstract class. Like the VO, have included a group of data common methods:
+
+- find($id, $key=false)
+- listItems($filter = array(), $range = array()
+- listCount($filter = array())
+- create($data) ($data can be an array or VO object)
+- update($data) ($data can be an array or VO object)
+- delete($id)
