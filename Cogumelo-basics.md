@@ -3,7 +3,7 @@
 - Install and run first app
 - Using devel module
 - [Including Cogumelo libs](#wiki-cogumelo_libs)
-- Basic url definition
+- [Basic url definition](#wiki-url_definition)
 
 [Views](#wiki-views)
   - [Creating view](#wiki-creating_view)
@@ -47,7 +47,7 @@ _Remember: when you use an vendor library you always might write file extension_
 Cogumelo::load('vendor/acmelib/acme.php');
 ```
 
-## Basic url definition
+## <a name="url_definition"/> Basic url definition
 
 Into **aplication/c_app/Cogumelo.inc** we can define all url patterns on **setUrlPatterns()** method. You can define pattern as a regular expression and the direction like in the example, referencing the name of view and the view mettod like below. More info about [views](#wiki-views)
 ```
