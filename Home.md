@@ -1,12 +1,12 @@
 ### Framework Doc
 Don't despair. We're working on 1.0 release :)
 
-### Overview
+### Overview (#overview)
 - Introduction
 - Folder structures
 - Resolving framework dependences and setup Server
 
-### [Cogumelo Basics] (#cogumelo-basics-1)
+### [Cogumelo Basics] (Cogumelo-basics)
 - Install and run first app
 - Using devel module
 - Including Cogumelo libs
@@ -51,3 +51,7 @@ Generating db tables on devel
 Data controllers
 Data Access Object (DAO)
 Logs, errors and debugin
+
+# <a name="overview"/> ### Overview
+
+# <a name="introduction"/> Introduction
