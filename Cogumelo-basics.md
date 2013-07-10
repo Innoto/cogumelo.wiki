@@ -1,4 +1,4 @@
-### Index
+## Index
 
 - Install and run first app
 - Using devel module
@@ -26,4 +26,4 @@
 
 ### Basic url definition
 
-# <a name="views"/> ### Views
+# <a name="views"/> Views
