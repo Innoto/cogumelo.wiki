@@ -32,8 +32,6 @@ Don't despair. We're working on 1.0 release :)
 
 ### [Hacking Cogumelo] (wiki/Hacking-cogumelo)
 
-
-## Cogumelo Basics
 # <a name="cogumelo-basics-1"/> Cogumelo Basics
 
 ### Index
