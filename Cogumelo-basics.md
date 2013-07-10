@@ -49,4 +49,30 @@ Cogumelo::load('vendor/acmelib/acme.php');
 
 ### Basic url definition
 
+Into **aplication/c_app/Cogumelo.inc** we can define all url patterns on **setUrlPatterns()** method. You can define pattern as a regular expression and the direction like in the example, referencing the name of view and the view mettod like below. More info about [views](#wiki-views)
+```
+class Cogumelo extends CogumeloClass
+{       
+        
+        function __construct()
+        {
+                parent::__construct();
+        }
+        
+        protected function setUrlPatterns(){
+                return  array(
+                        // admin access & redirect
+                        '#^admin(.*)$#' => 'view:Adminview::metodo',
+                        '#^dev$#' => 'view:DevView::main',
+
+                        '#^gobanksy$#' => 'redirect:http://banksy.co.uk',
+
+                        // default views
+                        '#^$#' => 'view:Adminview::metodo' // App home url
+                );
+        }
+}       
+```
+
+
 ### <a name="views"/> Views
