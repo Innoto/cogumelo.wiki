@@ -6,11 +6,15 @@
   - Creating view
   - Auth en view
   - Parametros adicionales desde url
+
 ### Templates
+
 ### Controllers
+
 ### Data
   - Value objects (VO)
   - Generating db tables on devel
   - Data controllers
   - Data Access Object (DAO)
+
 ### Logs, errors and debugin
