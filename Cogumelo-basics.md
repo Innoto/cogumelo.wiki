@@ -2,7 +2,7 @@
 
 - Install and run first app
 - Using devel module
-- Including Cogumelo libs
+- [Including Cogumelo libs](#wiki-cogumelo_libs)
 - Basic url definition
 
 [Views](#wiki-views)
@@ -22,7 +22,7 @@
 
 [Logs, errors and debugin](#wiki-log_errors_debug)
 
-## Including Cogumelo libs
+## <a name="cogumelo_libs"/> Including Cogumelo libs
 
 When you're working in a project, you have multiple library sources. First, you need to use your own libraries (the libraries of your app), also, you need to use the framework core libs and obviously, you might want to use vendor sources too. All files write into your app, have to be int .inc extension
 
