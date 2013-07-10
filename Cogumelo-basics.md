@@ -1,4 +1,4 @@
-### Index
+## Index
 
 - Install and run first app
 - Using devel module
@@ -22,7 +22,7 @@
 
 [Logs, errors and debugin](#wiki-log_errors_debug)
 
-### Including Cogumelo libs
+## Including Cogumelo libs
 
 When you're working in a project, you have multiple library sources. First, you need to use your own libraries (the libraries of your app), also, you need to use the framework core libs and obviously, you might want to use vendor sources too. All files write into your app, have to be int .inc extension
 
@@ -47,7 +47,7 @@ _Remember: when you use an vendor library you always might write file extension_
 Cogumelo::load('vendor/acmelib/acme.php');
 ```
 
-### Basic url definition
+## Basic url definition
 
 Into **aplication/c_app/Cogumelo.inc** we can define all url patterns on **setUrlPatterns()** method. You can define pattern as a regular expression and the direction like in the example, referencing the name of view and the view mettod like below. More info about [views](#wiki-views)
 ```
@@ -73,6 +73,10 @@ class Cogumelo extends CogumeloClass
         }
 }       
 ```
+_Options allowed are view: (Calls view class and execute a method) or redirect: (that makes an HTTP/1.1 301 redirect). Exist other advanced option called 'noendview' that is only used in module development_
 
+## <a name="views"/> Views
 
-### <a name="views"/> Views
+Views are defined as classes, that allows to the developer manage an simple interface beetwen http asks and controllers. For example, a webpage print or a json response.
+
+### Creating view
