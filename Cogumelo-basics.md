@@ -243,3 +243,24 @@ This class must inherit from Datacontroller class. All basic methods are created
 - create($data) ($data can be an array or VO object)
 - update($data) ($data can be an array or VO object)
 - delete($id)
+
+```
+Cogumelo::load('c_controllers/data/DataController');
+Cogumelo::load('model/UseradminVO');
+
+class  UseradminController extends DataController
+{
+        var $data;
+
+        //
+        //      class constructor, creates useradmin Facade object
+        //
+        function __construct()
+        {       
+                $this->data = new Facade("Useradmin");
+                $this->voClass = 'UseradminVO';
+        }
+}
+```
+
+## <a name="log_error_debug"/> Logs, errors and debugging
