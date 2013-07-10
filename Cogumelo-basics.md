@@ -5,22 +5,22 @@
 - Including Cogumelo libs
 - Basic url definition
 
-[**Views**](#wiki-views)
+[Views](#wiki-views)
   - Creating view
   - Auth en view
   - Parametros adicionales desde url
 
-**Templates**
+[Templates](#wiki-templates)
 
-**Controllers**
+[Controllers](#wiki-controllers)
 
-**Data**
+[Data](#wiki-data)
   - Value objects (VO)
   - Generating db tables on devel
   - Data controllers
   - Data Access Object (DAO)
 
-**Logs, errors and debugin**
+[Logs, errors and debugin](#wiki-log_errors_debug)
 
 ### Including Cogumelo libs
 
