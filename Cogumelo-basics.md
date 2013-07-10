@@ -6,7 +6,7 @@
 - Basic url definition
 
 [Views](#wiki-views)
-  - Creating view
+  - [Creating view](#wiki-creating_view)
   - Auth en view
   - Parametros adicionales desde url
 
@@ -79,7 +79,7 @@ _Options allowed are view: (Calls view class and execute a method) or redirect: 
 
 Views are defined as classes, that allows to the developer manage an simple interface beetwen http asks and controllers. For example, a webpage print or a json response.
 
-### Creating view
+### <a name="creating_view"/> Creating view
 
 To define a view, you must create a file that contains the class that heritages from core View Class. This file goes into **application/classes/view/**
 ```
