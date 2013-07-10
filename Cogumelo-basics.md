@@ -15,7 +15,7 @@
 [Controllers](#wiki-controllers)
 
 [Data](#wiki-data)
-  - [Value objects(VO)](#wiki-vo)
+  - [Value objects(VO)](#wiki-value_objects)
   - [Generating db tables on devel](#wiki-db_tables)
   - [Data controllers](#wiki-data_controllers)
   - [Data Access Object(DAO)](#wiki-dao)
@@ -158,7 +158,7 @@ _Template folder are defined into application/setup.inc as TEMPLATE_DIR, "applic
 
 ## <a name="data"/> Data
 
-### <a name="vo"/> Value objects (VO)
+### <a name="value_objects"/> Value objects (VO)
 
 Here is a simple Value Object example. File must be created into **application/c_app/classes/model/** with name **nameVO.inc**
 ```
