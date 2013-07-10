@@ -7,8 +7,8 @@
 
 [Views](#wiki-views)
   - [Creating view](#wiki-creating_view)
-  - Auth en view
-  - Parametros adicionales desde url
+  - [Auth en view](#wiki-auth_view)
+  - [Parametros adicionales desde url](#wiki-param_view)
 
 [Templates](#wiki-templates)
 
@@ -115,7 +115,7 @@ protected function setUrlPatterns(){
 }
 ```
 
-### Access check in view
+### <a name="auth_view"/> Access check in view
 
 All view classes must have an accessCheck() method that determines if the asked method is accesible. This method returns true (if we allow access) or false (if access is denied).
 ```
@@ -131,7 +131,7 @@ function accessCheck() {
         }
 ```
 
-### Aditional parameters from url
+### <a name="param_view"/> Aditional parameters from url
 
 You can capture aditional parameters from url like this example into a OlaView? lass:
 ```
