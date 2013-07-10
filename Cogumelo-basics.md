@@ -18,7 +18,7 @@
   - [Value objects(VO)](#wiki-value_objects)
   - [Generating db tables on devel](#wiki-db_tables)
   - [Data controllers](#wiki-data_controllers)
-  - [Data Access Object(DAO)](#wiki-dao)
+  - [Data Access Object(DAO)](#wiki-data_access_object)
 
 [Logs, errors and debugin](#wiki-log_errors_debug)
 
@@ -204,7 +204,7 @@ class UseradminVO extends VO
 ### <a name=db_tables"/> Generating db tables on devel
 Once you have this VO declared, you can enter into devel page to generate SQL tables on DataBase?. DEVEL PAGE CAPTURE
 
-### <a name=dao"/> Data Access Object (DAO)
+### <a name=data_access_object"/> Data Access Object (DAO)
 
 In this case, we explain how to work DAO with Mysql. The file is named UseradminMysqlDAO.inc into folder **application/c_app/classes/model/mysql/** Includes the most common methods already declared. You only need to declare filters and VO object.
 
