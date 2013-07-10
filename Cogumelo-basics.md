@@ -1,7 +1,7 @@
 ## Index
 
-- Install and run first app
-- Using devel module
+- [Install and run first app](#wiki-first_app)
+- Using devel module(#wiki-devel_module)
 - [Including Cogumelo libs](#wiki-cogumelo_libs)
 - [Basic url definition](#wiki-url_definition)
 
@@ -21,6 +21,10 @@
   - [Data Access Object(DAO)](#wiki-dao)
 
 [Logs, errors and debugin](#wiki-log_errors_debug)
+
+## <a name="first_app"/> Install and run first app
+
+## <a name="devel_module"/> Using devel module
 
 ## <a name="cogumelo_libs"/> Including Cogumelo libs
 
