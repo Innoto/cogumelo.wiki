@@ -15,10 +15,10 @@
 [Controllers](#wiki-controllers)
 
 [Data](#wiki-data)
-  - [Value objects] (VO)(#wiki-vo)
+  - [Value objects(VO)](#wiki-vo)
   - [Generating db tables on devel](#wiki-db_tables)
   - [Data controllers](#wiki-data_controllers)
-  - [Data Access Object] (DAO)(#wiki-dao)
+  - [Data Access Object(DAO)](#wiki-dao)
 
 [Logs, errors and debugin](#wiki-log_errors_debug)
 
