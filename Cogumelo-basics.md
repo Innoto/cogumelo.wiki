@@ -24,6 +24,29 @@
 
 ### Including Cogumelo libs
 
+When you're working in a project, you have multiple library sources. First, you need to use your own libraries (the libraries of your app), also, you need to use the framework core libs and obviously, you might want to use vendor sources too. All files write into your app, have to be int .inc extension
+
+**Including app classes:** for example, including the file "application/c_app/classes/controllers/data/placesController.inc"
+```
+Cogumelo::load('controllers/data/placesController');
+```
+**Including core classes:** for example, including the file "core/c_classes/c_controllers/data/DataController?.inc"
+```
+Cogumelo::load('c_controllers/data/DataController');
+```
+_As you can se, the diference beetwen this case and previous is the the "c" prefix_
+
+**Including core vendor libs:** All vendor libs that are included in cogumelo core are installed in the folder c_vendor. This is an example to include smarty lib "core/c_vendor/Smarty/libs/Smarty.class.php"
+```
+Cogumelo::load('c_vendor/Smarty/libs/Smarty.class.php');
+```
+_Remember: when you use an vendor library you always might write file extension_
+
+**Including app vendor libs:** All vendor libs from app are installed in the folder vendor. "appication/c_app/vendor/acmelib/acme.php"
+```
+Cogumelo::load('vendor/acmelib/acme.php');
+```
+
 ### Basic url definition
 
 ### <a name="views"/> Views
