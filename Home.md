@@ -34,6 +34,7 @@ Don't despair. We're working on 1.0 release :)
 
 
 ## Cogumelo Basics
+# <a name="cogumelo-basics-1"/> Cogumelo Basics
 
 ### Index
 Install and run first app
