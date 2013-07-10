@@ -6,7 +6,7 @@ Don't despair. We're working on 1.0 release :)
 - Folder structures
 - Resolving framework dependences and setup Server
 
-### [Cogumelo Basics] (Cogumelo-basics)
+### [Cogumelo Basics] (wiki/Cogumelo-basics)
 - Install and run first app
 - Using devel module
 - Including Cogumelo libs
