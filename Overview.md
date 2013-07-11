@@ -16,7 +16,7 @@ It's easily ampliable with modules and very configurable and adaptable to any we
 
 In a dev enviroment, we use to copy the Cogumelo Core version that want to use, and at same folder level, all the projects that depends from this version. If we want, can install this cogumelo Core in eny place of OS. You could need it in production enviroments. 
 
-![core](../master/doc_files/core.jpeg)
+![core](https://raw.github.com/pablinhob/cogumelo/master/doc_files/core.jpeg)
 
 **Framework Core Structure**
 
