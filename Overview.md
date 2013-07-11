@@ -28,7 +28,7 @@ Here an app of the same fold.
 
 **Dependences**
 
-- LAMP [Linux, Apache, Mysql and PHP5] (We allways use Ubuntu LTS)
+- LAMP (Linux, Apache, Mysql and PHP5; we allways use Ubuntu LTS)
 - Mod-rewrite for apache
 - ImageMagick?
 - Mailsender (Exim4)
