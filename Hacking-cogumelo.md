@@ -46,43 +46,51 @@ Tags:
 
 ``` 
 /**
-* This class is a sample class for demonstrating PHPDoc
+* Table Class
 *
-* Example_Class is a class that has no real actual code, but merely
-* exists to help provide people with an understanding as to how the
-* various PHPDoc tags are used.
+* This class provides a backend to comunicate a js-ajax table system 
+* with a cogumelo data controller, selecting what cools we want to show and 
+* what to do with data in special cases.
 *
-* @author: my name
+* @author: pablinhob
 */
 
-class MyClass{
-  private $attr_1;    
-  private $attr_2;  
+class Table
+{
+	public $post_data;
+	public $cols = array();
+	public $col_opts = array();
 
-  /**
-  * The class contructor: This sets up the class and does other random stuff, and returns always the instance of the object
-  * $arg1, $arg2 attributes passed to the contructor to instanciate the class
-  */
-  public function__contruct($arg1, $arg2){
-    $this->attr1 = $arg1; 
-    $this->attr2 = $arg2; 
-  }
+	
 
-  /**
-  * @param bool|string $part1 sometimes a boolean, sometimes a string (or, could have just used "mixed")
-  * @param bool|int $part2 sometimes a boolean, sometimes an int (again, could have just used "mixed")
-  * @access private
-  * @return mixed brief explanation about the returning value
-  * @todo  what is missing in the class etc
-  */  
-  function classMethod($par1, $par2){
-    if (condition) {
-      statement;
-    }
-    else{
-      throw new myException();
-    }
-    return $val;
-  }
-}
+	/*
+	*  @param array $data  generally is the full $_POST data variable
+	*/
+	function __construct($data)
+	{
+
+	}
+
+	/*
+	* @param string $col_id: id of col in VO
+	* @param string $col_name  col name, we can use function T() to translate that. if false it gets the VO's col description.
+	* @return void
+	*/
+	function addCol($col_id, $col_name = false) {
+
+	}
+
+
+	/*
+	* @param string $col_id: id of col added with addCol method0
+	* @param mixed $value the regular expression to match col's row value
+	* @param string $transform is the result that we want to provide when 
+	*  variable $value matches (Usually a text). Can be too an operation with other cols
+	* @return void
+	*/
+	function colOpt($col_id, $value, $transform) {
+
+	}
+
+
 ``` 
