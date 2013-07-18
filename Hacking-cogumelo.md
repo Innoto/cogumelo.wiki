@@ -61,7 +61,7 @@ class MyClass{
 
   /**
   * The class contructor: This sets up the class and does other random stuff, and returns always the instance of the object
-  * $arg1, $arg2: attributes passed to the contructor to instanciate the class
+  * $arg1, $arg2 attributes passed to the contructor to instanciate the class
   */
   public function__contruct($arg1, $arg2){
     $this->attr1 = $arg1; 
@@ -69,11 +69,11 @@ class MyClass{
   }
 
   /**
-  * @param $par1, $par2: brief explanation about them if needed 
-  * @access: private
-  * @return : brief explanation about the returning value
-  * @todo : what is missing in the class etc.
-  * @throws : the exception thrown
+  * @param bool|string $part1 sometimes a boolean, sometimes a string (or, could have just used "mixed")
+  * @param bool|int $part2 sometimes a boolean, sometimes an int (again, could have just used "mixed")
+  * @access private
+  * @return mixed brief explanation about the returning value
+  * @todo  what is missing in the class etc
   */  
   function classMethod($par1, $par2){
     if (condition) {
