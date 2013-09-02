@@ -7,24 +7,24 @@ Don't despair. We're working on 1.0 release :)
 - [Resolving framework dependences and setup Server](wiki/Overview##wiki-dependendes_server)
 
 ### [Cogumelo Basics] (wiki/Cogumelo-basics)
-- [Including Cogumelo libs](#wiki-cogumelo_libs)
-- [Basic url definition](#wiki-url_definition)
++ [Including Cogumelo libs](#wiki-cogumelo_libs)
++ [Basic url definition](#wiki-url_definition)
 
-[Views](#wiki-views)
++ [Views](#wiki-views)
   - [Creating view](#wiki-creating_view)
   - [Auth en view](#wiki-auth_view)
   - [Parametros adicionales desde url](#wiki-param_view)
 
-[Templates](#wiki-templates)
++ [Templates](#wiki-templates)
 
-[Controllers](#wiki-controllers)
++ [Controllers](#wiki-controllers)
 
-[Data](#wiki-data)
++ [Data](#wiki-data)
   - [Value objects(VO)](#wiki-value_objects)
   - [Generating db tables on devel](#wiki-db_tables_devel)
   - [Data controllers](#wiki-data_controllers)
   - [Data Access Object(DAO)](#wiki-dao)
 
-[Logs, errors and debugin](#wiki-log_errors_debug)
++ [Logs, errors and debugin](#wiki-log_errors_debug)
 
 ### [Hacking Cogumelo] (wiki/Hacking-cogumelo)
