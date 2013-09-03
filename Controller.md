@@ -62,4 +62,13 @@ or fetching all at same time...
   $cousas = $this->cousacontrol->listItems();
   var_dump($cousas->fetchAll());
 ```
+The below listItems call is using filters and enabling cache, but have disabled order and range.
+```
+  $cousas = $this->cousacontrol->listItems(
+    array('age' => 16, 'search' => 'pedro'), // filters
+    false, // range is disabled, all rows will be 
+    false, // order is diabled, rows will came in natural order
+    true // cache is enabled for this query
+  );
+```
 
