@@ -36,11 +36,11 @@ Here an app of the same fold.
 + LAMP (Linux, Apache, Mysql and PHP5; we allways use Ubuntu LTS)
  - Mysql (mysam)
  - Apache2
-  * mod-rewrite
+  + mod-rewrite
  - PHP 5.3
-  * php5-imagick
-  * php5-memcached
-  * php5-mysqlnd (for mysql prepared statments)
+  + php5-imagick
+  + php5-memcached
+  + php5-mysqlnd (for mysql prepared statments)
 + Exim4 mail server
 + Memcached
 
