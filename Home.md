@@ -29,4 +29,8 @@ Don't despair. We're working on 1.0 release :)
 
 + [Logs, errors and debugin](#wiki-log_errors_debug)
 
+### [Model] (wiki/model)
+### [View] (wiki/view)
+### [Controller] (wiki/view)
+
 ### [Hacking Cogumelo] (wiki/Hacking-cogumelo)
