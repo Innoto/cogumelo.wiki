@@ -8,7 +8,7 @@
 This class must inherit from Datacontroller class. All basic methods are created in this abstract class. Like the VO, have included a group of data common methods:
 
 - find($id, $key=false)
-- listItems($filter = array(), $range = array()
+- listItems($filters = array(), $range = false, $order = false, $cache = false)
 - listCount($filter = array())
 - create($data) ($data can be a DAOResult
 - update($data) ($data can be a VO object or an array with col keys)
