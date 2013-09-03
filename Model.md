@@ -80,4 +80,4 @@ class MysqlUseradminDAO extends MysqlDAO
 }
 ```
 ### <a name="how-to-use"/> How to use data
-The common way is 
+The way to use use this model, is from the [data controllers](wiki/controller#wiki-data_controllers) 
