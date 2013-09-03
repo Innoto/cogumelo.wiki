@@ -51,7 +51,7 @@ or
   $this->cousacontrol->create($cousa);
 ```
 #####listItems:
-As you see, listItems returns an DAOResult Object
+As you see, listItems() method returns an 
 ```
   $cousas = $this->cousacontrol->listItems();
   while($cou = $cousas->fetch())
