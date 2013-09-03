@@ -29,5 +29,5 @@ Don't despair. We're working on 1.0 release :)
 - [Templates](wiki/view#wiki-templates)
 
 ### [Controller] (wiki/view)
-
+- ...
 ### [Hacking Cogumelo] (wiki/Hacking-cogumelo) (Basic tips to keep our code clean)
