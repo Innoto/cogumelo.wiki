@@ -30,16 +30,20 @@ Here an app of the same fold.
 
 ![core](https://raw.github.com/pablinhob/cogumelo/master/doc_files/app.jpeg)
 
-## <a name="dependendes_server"/>Resolving framework dependences and Apache setup
+## <a name="dependendes"/>Resolving dependences
 
-**Dependences**
++ LAMP (Linux, Apache, Mysql and PHP5; we allways use Ubuntu LTS)
+ - Mysql (mysam)
+ - Apache2
+  * mod-rewrite
+ - PHP 5.3
+  * php5-imagick
+  * php5-memcached
+  * php5-mysqlnd (for mysql prepared statments)
++ Exim4 mail server
++ Memcached
 
-- LAMP (Linux, Apache, Mysql and PHP5; we allways use Ubuntu LTS)
-- Mod-rewrite for apache
-- ImageMagick?
-- Mailsender (Exim4)
-
-**Server setup**
+## <a name="apache"/>Resolving dependences
 
 You must ensure that .htaccess are allowed and mod-rewrite enabled. Next we explain how to do this.
 
