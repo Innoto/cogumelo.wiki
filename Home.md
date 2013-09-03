@@ -4,7 +4,7 @@ Don't despair. We're working on 1.0 release :)
 ### [Overview] (wiki/Overview)
 - [Introduction](wiki/Overview#wiki-introduction)
 - [Folder structures](wiki/Overview#wiki-folder_structures)
-- [Framework dependences](wiki/Overview##wiki-dependendes)
+- [Framework dependences](wiki/Overview#wiki-dependendes)
 - [Apache setup](wiki/Overview#wiki-apache)
 
 
