@@ -31,5 +31,26 @@ Don't despair. We're working on 1.0 release :)
 - [Templates](wiki/view#wiki-templates)
 
 ### [Controller] (wiki/view)
-- ...
+         / \
+        / _ \
+       | / \ |
+       ||   || _______
+       ||   || |\     \
+       ||   || ||\     \
+       ||   || || \    |
+       ||   || ||  \__/
+       ||   || ||   ||
+        \\_/ \_/ \_//
+       /   _     _   \
+      /               \
+      |    O     O    |
+      |   \  ___  /   |
+     /     \ \_/ /     \
+    /  -----  |  --\    \
+    |     \__/|\__/ \   |
+    \       |_|_|       /
+     \_____       _____/
+           \     /
+           |     |
+
 ### [Hacking Cogumelo] (wiki/Hacking-cogumelo) (Basic tips to keep our code clean)
