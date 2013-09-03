@@ -24,13 +24,13 @@ define("DEVEL_PASSWORD", 'develpassword');
 
 When you're working in a project, you have multiple library sources. First, you need to use your own libraries (the libraries of your app), also, you need to use the framework core libs and obviously, you might want to use vendor sources too. All files write into your app, have to be int .inc extension
 
-**Including app classes:** for example, including the file "application/c_app/classes/controllers/data/placesController.inc"
+**Including app classes:** for example, including the file "application/c_app/classes/controller/placesController.inc"
 ```
-Cogumelo::load('controllers/data/placesController');
+Cogumelo::load('controllers/placesController');
 ```
-**Including core classes:** for example, including the file "core/c_classes/c_controllers/data/DataController?.inc"
+**Including core classes:** for example, including the file "core/c_classes/c_controller/DataController?.inc"
 ```
-Cogumelo::load('c_controllers/data/DataController');
+Cogumelo::load('c_controller/DataController');
 ```
 _As you can se, the diference beetwen this case and previous is the the "c" prefix_
 
