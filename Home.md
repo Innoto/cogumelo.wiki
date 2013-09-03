@@ -11,9 +11,11 @@ Don't despair. We're working on 1.0 release :)
 
 
 ### [Cogumelo Basics] (wiki/Cogumelo-basics)
-+ [Including Cogumelo libs](#wiki-cogumelo_libs)
-+ [Basic url definition](#wiki-url_definition)
-+ [Logs, errors and debugin](#wiki-log_errors_debug)
+- [About devel module](wiki/Cogumelo-basics#wiki-devel_module)
+- [Including Cogumelo libs](wiki/Cogumelo-basics#wiki-cogumelo_libs)
+- [Basic url definition](wiki/Cogumelo-basics#wiki-url_definition)
+- [Logs, errors and debugin](wiki/Cogumelo-basics#wiki-log_errors_debug)
+
 
 
 ### [Model] (wiki/model)
