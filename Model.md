@@ -1,4 +1,4 @@
-## Index
+### Index
 - [Value objects(VO)](#wiki-value_objects)
 - [Generating db tables on devel](#wiki-db_tables_devel)
 - [Data controllers](#wiki-data_controllers)
