@@ -1,5 +1,5 @@
-###Index
-
+### Index
+- [Data controllers](#wiki-)
 
 ### <a name="data_controllers"/> Data controllers
 
