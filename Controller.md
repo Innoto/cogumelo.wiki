@@ -56,6 +56,6 @@ As you see, listItems returns an DAOResult Object
 or fetching all at same time...
 ```
   $cousas = $this->cousacontrol->listItems();
-  var_dump($cou = $cousas->fetchAll());
+  var_dump($cousas->fetchAll());
 ```
 
