@@ -1,5 +1,5 @@
 ### Index
-- [About devel module](#wki-devel_module)
+- [About devel module](#wiki-devel_module)
 - [Including Cogumelo libs](#wiki-cogumelo_libs)
 - [Basic url definition](#wiki-url_definition)
 - [Logs, errors and debugin](#wiki-log_errors_debug)
