@@ -8,13 +8,13 @@
 This class must inherit from Datacontroller class. All basic methods are created in this abstract class. Like the VO, have included a group of data common methods:
 
 - find($id, $key=false)
-+ listItems($filters = array(), $range = false, $order = false, $cache = false)
++ listItems($filters = array(), $range = false, $order = false, $cache = false) returns a [DAOResult Object](model#wiki-how-to-use)
  - $filters can be an multidimensional array like array('filter1'=>'value') or like array('filter1'=>array('val1', 'val2'))
  - $range range array like array(0,100)
  - $order array('col1'=> 1, 'col2' => -1)
  - $cache memcache for this query can be true or false
 - listCount($filter = array())
-- create($data) ($data can be a DAOResult
+- create($data) ($data can be a VO object or an array with col keys)
 - update($data) ($data can be a VO object or an array with col keys)
 - delete($id)
 
