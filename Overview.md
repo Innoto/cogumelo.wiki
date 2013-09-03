@@ -2,7 +2,7 @@
 
 - [Introduction](#wiki-introduction)
 - [Folder structures](#wiki-folder_structures)
-- [Resolving framework dependences and setup Server](#wiki-dependendes_server)
+- [Resolving framework dependences and Apache setup](#wiki-dependendes_server)
 
 ## <a name="introduction"/>Introduction
 
@@ -30,7 +30,7 @@ Here an app of the same fold.
 
 ![core](https://raw.github.com/pablinhob/cogumelo/master/doc_files/app.jpeg)
 
-## <a name="dependendes_server"/>Resolving framework dependences and setup Server
+## <a name="dependendes_server"/>Resolving framework dependences and Apache setup
 
 **Dependences**
 
