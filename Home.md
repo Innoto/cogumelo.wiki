@@ -31,6 +31,6 @@ Don't despair. We're working on 1.0 release :)
 - [Templates](wiki/view#wiki-templates)
 
 ### [Controller] (wiki/controller)
-- [Data controllers](#wiki-data_controllers)
+- [Data controllers](wiki/controller#wiki-data_controllers)
 
 ### [Hacking Cogumelo] (wiki/Hacking-cogumelo) (Basic tips to keep our code clean)
