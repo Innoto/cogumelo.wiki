@@ -112,30 +112,6 @@ sudo ln -s /etc/mods-available/rewrite.load /etc/mods-enabled/rewrite.load
 ```
 
 **Basic installation**
-
-Here an basic installation in same way of Usual dev enviroment explanied scheme
-
-- Create a workspace, (for example cogumelo_projects)
 ```
-   mkdir cogumelo_projects
-```
-- Cd into
-```  
-   cd cogumelo_projects
-```
-- Checkout the Cogumelo version:
-```
-   svn checkout https://cogumelo.googlecode.com/svn/tags/(version) cogumelo_(version)
-```
-or if we want a the trunk dev version
-```
-   svn checkout https://cogumelo.googlecode.com/svn/trunk/ cogumelo_(version)
-```
-- Copy a dist installation script from cogumelo(version)/Script/c_utils(version).sh to cogumelo_projects root like this
-```
-   cp cogumelo_(version)/Scripts/c_utils_version.sh ./
-```
-- Execute it with 'create' option and follow instructions
-```
-   ./c_utils_(version).sh create
+...
 ```
