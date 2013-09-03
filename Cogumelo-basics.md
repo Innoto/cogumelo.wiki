@@ -73,11 +73,6 @@ class Cogumelo extends CogumeloClass
 ```
 _Options allowed are view: (Calls view class and execute a method) or redirect: (that makes an HTTP/1.1 301 redirect). Exist other advanced option called 'noendview' that is only used in module development_
 
-
-## <a name="controllers"/> Controllers
-
-## <a name="data"/> Data
-
 ## <a name="log_errors_debug"/> Logs, errors and debugging
 
 Log dir are defined into **conf/setup.inc** in LOGDIR constant. The static log() method on Cogumelo object is used to write logs. This method have two parameters but only one is required.
