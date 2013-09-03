@@ -51,7 +51,9 @@ class UseradminVO extends VO
 ```
 
 ### <a name="db_tables_devel"/> Generating db tables on devel
-Once you have this VO declared, you can enter into devel page to generate SQL tables on DataBase?. DEVEL PAGE CAPTURE
+Once you have this VO declared, you can enter into devel page to generate SQL tables on DataBase?. 
+
+![sql devel](https://raw.github.com/Innoto/cogumelo/master/doc_files/devel_sql.png)
 
 ### <a name="dao"/> Data Access Object (DAO)
 
