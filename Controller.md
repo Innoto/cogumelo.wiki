@@ -8,8 +8,8 @@ This class must inherit from Datacontroller class. All basic methods are created
 - find($id, $key=false)
 - listItems($filter = array(), $range = array()
 - listCount($filter = array())
-- create($data) ($data can be an array or VO object)
-- update($data) ($data can be an array or VO object)
+- create($data) ($data can be a DAOResult
+- update($data) ($data can be a VO object or an array with col keys)
 - delete($id)
 
 ```
