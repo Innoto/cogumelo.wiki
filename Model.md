@@ -3,7 +3,7 @@
 - [Generating db tables on devel](#wiki-db_tables_devel)
 - [Data controllers](#wiki-data_controllers)
 - [Data Access Object(DAO)](#wiki-dao)
-- [DAOResult Object](#wiki-daoresult)
+- [Result Object (DAOResult)](#wiki-daoresult)
 - [How to use data](#wiki-how-to-use)
 
 
