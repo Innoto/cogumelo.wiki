@@ -23,6 +23,8 @@ Don't despair. We're working on 1.0 release :)
 - [Generating db tables on devel](wiki/model#wiki-db_tables_devel)
 - [Data controllers](wiki/model#wiki-data_controllers)
 - [Data Access Object(DAO)](wiki/model#wiki-dao)
+- [DAOResult Object](wiki/model/#wiki-daoresult)
+- [How to use data](wiki/model/#wiki-how-to-use)
 
 ### [View] (wiki/view)
 - [Creating view](wiki/view#wiki-creating_view)
