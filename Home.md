@@ -1,12 +1,8 @@
-
 ### [Overview] (wiki/Overview)
 - [Introduction](wiki/Overview#wiki-introduction)
 - [Folder structures](wiki/Overview#wiki-folder_structures)
 - [Framework dependences](wiki/Overview#wiki-dependences)
 - [Apache setup](wiki/Overview#wiki-apache)
-
-
-> Cogumelo is a MVC (model view controller) Framework. All the internal libraries, modules and final application are into this scheme. 
 
 ### [Cogumelo Basics] (wiki/Cogumelo-basics)
 - [About devel module](wiki/Cogumelo-basics#wiki-devel_module)
@@ -14,7 +10,7 @@
 - [Basic url definition](wiki/Cogumelo-basics#wiki-url_definition)
 - [Logs, errors and debugin](wiki/Cogumelo-basics#wiki-log_errors_debug)
 
-
+> Cogumelo is a MVC (Model View Controller) Framework. All the internal libraries, modules and final application are into this scheme. 
 
 ### [Model] (wiki/model)
 - [Value objects(VO)](wiki/model#wiki-value_objects)
