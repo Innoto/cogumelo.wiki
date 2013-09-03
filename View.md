@@ -7,8 +7,6 @@
 + [Templates](#wiki-templates)
 
 
-### <a name="views"/> Views
-
 Views are defined as classes, that allows to the developer manage an simple interface beetwen http asks and controllers. For example, a webpage print or a json response.
 
 #### <a name="creating_view"/> Creating view
