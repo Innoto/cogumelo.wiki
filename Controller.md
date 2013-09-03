@@ -14,6 +14,7 @@ This class must inherit from Datacontroller class. All basic methods are created
 - update($data) ($data can be a VO object or an array with col keys)
 - delete($id)
 
+This file must be into "classes/controllers/data/". Allways into main app or into module.
 ```
 Cogumelo::load('c_controllers/data/DataController');
 Cogumelo::load('model/UseradminVO');
@@ -33,4 +34,7 @@ class  UseradminController extends DataController
 }
 ```
 
-### <a name="using_data"/> Using data
+#### <a name="using_data"/> Using data
+This is an example of tipical data ussage.
+
+#####listItems:
