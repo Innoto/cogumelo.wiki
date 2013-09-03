@@ -2,7 +2,8 @@
 
 - [Introduction](#wiki-introduction)
 - [Folder structures](#wiki-folder_structures)
-- [Resolving framework dependences and Apache setup](#wiki-dependendes_server)
+- [Framework dependences](#wiki-dependences)
+- [Apache setup](#wiki-apache)
 
 ## <a name="introduction"/>Introduction
 
@@ -30,7 +31,7 @@ Here an app of the same fold.
 
 ![core](https://raw.github.com/pablinhob/cogumelo/master/doc_files/app.jpeg)
 
-## <a name="dependendes"/>Resolving dependences
+## <a name="dependendes"/>Framework dependences
 
 + LAMP (Linux, Apache, Mysql and PHP5; we allways use Ubuntu LTS)
  - Mysql (mysam)
@@ -43,7 +44,7 @@ Here an app of the same fold.
 + Exim4 mail server
 + Memcached
 
-## <a name="apache"/>Resolving dependences
+## <a name="apache"/>Apache setup
 
 You must ensure that .htaccess are allowed and mod-rewrite enabled. Next we explain how to do this.
 
