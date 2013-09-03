@@ -1,27 +1,27 @@
-## Index
+### Index
 - [Including Cogumelo libs](#wiki-cogumelo_libs)
 - [Basic url definition](#wiki-url_definition)
 
-[Views](#wiki-views)
++ [Views](#wiki-views)
   - [Creating view](#wiki-creating_view)
   - [Auth en view](#wiki-auth_view)
   - [Parametros adicionales desde url](#wiki-param_view)
 
-[Templates](#wiki-templates)
++ [Templates](#wiki-templates)
 
-[Controllers](#wiki-controllers)
++ [Controllers](#wiki-controllers)
 
-[Data](#wiki-data)
++ [Data](#wiki-data)
   - [Value objects(VO)](#wiki-value_objects)
   - [Generating db tables on devel](#wiki-db_tables_devel)
   - [Data controllers](#wiki-data_controllers)
   - [Data Access Object(DAO)](#wiki-dao)
 
-[Logs, errors and debugin](#wiki-log_errors_debug)
++ [Logs, errors and debugin](#wiki-log_errors_debug)
 
-## <a name="devel_module"/> Using devel module
+### <a name="devel_module"/> Using devel module
 
-## <a name="cogumelo_libs"/> Including Cogumelo libs
+### <a name="cogumelo_libs"/> Including Cogumelo libs
 
 When you're working in a project, you have multiple library sources. First, you need to use your own libraries (the libraries of your app), also, you need to use the framework core libs and obviously, you might want to use vendor sources too. All files write into your app, have to be int .inc extension
 
@@ -46,7 +46,7 @@ _Remember: when you use an vendor library you always might write file extension_
 Cogumelo::load('vendor/acmelib/acme.php');
 ```
 
-## <a name="url_definition"/> Basic url definition
+### <a name="url_definition"/> Basic url definition
 
 Into **aplication/c_app/Cogumelo.inc** we can define all url patterns on **setUrlPatterns()** method. You can define pattern as a regular expression and the direction like in the example, referencing the name of view and the view mettod like below. More info about [views](#wiki-views)
 ```
@@ -74,11 +74,11 @@ class Cogumelo extends CogumeloClass
 ```
 _Options allowed are view: (Calls view class and execute a method) or redirect: (that makes an HTTP/1.1 301 redirect). Exist other advanced option called 'noendview' that is only used in module development_
 
-## <a name="views"/> Views
+### <a name="views"/> Views
 
 Views are defined as classes, that allows to the developer manage an simple interface beetwen http asks and controllers. For example, a webpage print or a json response.
 
-### <a name="creating_view"/> Creating view
+#### <a name="creating_view"/> Creating view
 
 To define a view, you must create a file that contains the class that heritages from core View Class. This file goes into **application/classes/view/**
 ```
@@ -114,7 +114,7 @@ protected function setUrlPatterns(){
 }
 ```
 
-### <a name="auth_view"/> Access check in view
+#### <a name="auth_view"/> Access check in view
 
 All view classes must have an accessCheck() method that determines if the asked method is accesible. This method returns true (if we allow access) or false (if access is denied).
 ```
@@ -130,7 +130,7 @@ function accessCheck() {
         }
 ```
 
-### <a name="param_view"/> Aditional parameters from url
+#### <a name="param_view"/> Aditional parameters from url
 
 You can capture aditional parameters from url like this example into a OlaView? lass:
 ```
@@ -147,7 +147,7 @@ In Cogumelo.inc file
    }
 ```
 
-## <a name="templates"/> Templates
+### <a name="templates"/> Templates
 
 The abstract View class have an attribute that's an Template Object. This Template object encapsulates the vendor lib Smarty and can be used from our view class.
 
