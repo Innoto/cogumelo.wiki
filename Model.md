@@ -57,7 +57,7 @@ Once you have this VO declared, you can enter into devel page to generate SQL ta
 In this case, we explain how to work DAO with Mysql. The file is named UseradminMysqlDAO.inc into folder **application/c_app/classes/model/mysql/** Includes the most common methods already declared. You only need to declare filters and VO object.
 
 - find
-- listItems (returns an DAOResult object)
+- listItems (returns an [DAOResult Object](model#wiki-how-to-use))
 - listCount
 - create
 - update
