@@ -4,7 +4,7 @@
 - [Basic url definition](#wiki-url_definition)
 - [Logs, errors and debugin](#wiki-log_errors_debug)
 
-### <a name="devel_module"/> About devel module
+### <a name="devel_module"/> About Devel module
 Default url for the dev module is http://site/dev
 
 Devel must be inside enabled_modules array, into setup file.
