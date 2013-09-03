@@ -8,6 +8,8 @@ Don't despair. We're working on 1.0 release :)
 - [Apache setup](wiki/Overview#wiki-apache)
 
 
+
+
 ### [Cogumelo Basics] (wiki/Cogumelo-basics)
 + [Including Cogumelo libs](#wiki-cogumelo_libs)
 + [Basic url definition](#wiki-url_definition)
@@ -15,6 +17,11 @@ Don't despair. We're working on 1.0 release :)
 
 
 ### [Model] (wiki/model)
+- [Value objects(VO)](wiki/model#wiki-value_objects)
+- [Generating db tables on devel](wiki/model#wiki-db_tables_devel)
+- [Data controllers](wiki/model#wiki-data_controllers)
+- [Data Access Object(DAO)](wiki/model#wiki-dao)
+
 ### [View] (wiki/view)
 - [Creating view](wiki/view#wiki-creating_view)
 - [Auth en view](wiki/view#wiki-auth_view)
