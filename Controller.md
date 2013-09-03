@@ -37,4 +37,13 @@ class  UseradminController extends DataController
 #### <a name="using_data"/> Using data
 This is an example of tipical data ussage.
 
-#####listItems:
+#####create:
+```
+$this->cousacontrol->create(array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano'));
+```
+or
+```
+$cousa = new cousaVO(array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano')); 
+$this->cousacontrol->create($cousa);
+```
+
