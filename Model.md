@@ -57,7 +57,7 @@ Once you have this VO declared, you can enter into devel page to generate SQL ta
 In this case, we explain how to work DAO with Mysql. The file is named UseradminMysqlDAO.inc into folder **application/c_app/classes/model/mysql/** Includes the most common methods already declared. You only need to declare filters and VO object.
 
 - find
-- listItems
+- listItems (returns an DAOResult object)
 - listCount
 - create
 - update
@@ -79,6 +79,17 @@ class MysqlUseradminDAO extends MysqlDAO
 
 }
 ```
+
+### <a name="daoresult"/> DAOResult Object
+The DAOResult is the object that allows to controll the DB pointer from any sheet of the Framework, like controllers or views. After look-like ListItems() methods.
+
+Provides the tipical methods to fetch or dump data after a query.
+- fetch() move pointer to the next query result element and return VO
+- fetchAll() return the complete result array of VO's
+- count() how match elements have to list in the result (isn't the same of the data controll count() method)
+- reset_fetch() resets the pointer again to the first element.
+- fetchAll_RAW() the same of fetchAll(), but data cames raw instead into VO's
+
 ### <a name="how-to-use"/> How to use data
 The way to use use this model, is from the [data controllers](controller#wiki-data_controllers) 
 
