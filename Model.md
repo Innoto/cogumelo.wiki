@@ -3,6 +3,7 @@
 - [Generating db tables on devel](#wiki-db_tables_devel)
 - [Data controllers](#wiki-data_controllers)
 - [Data Access Object(DAO)](#wiki-dao)
+- [DAOResult Object](#wiki-daoresult)
 - [How to use data](#wiki-how-to-use)
 
 
@@ -82,6 +83,7 @@ class MysqlUseradminDAO extends MysqlDAO
 Note: To understand how to work with filters, get a look into [Using data](wiki/controller#wiki-using_data) 
 
 ### <a name="daoresult"/> DAOResult Object
+
 The DAOResult is the object that allows to controll the DB pointer from any sheet of the Framework, like controllers or views. After look-like ListItems() methods.
 
 Provides the tipical methods to fetch or dump data after a query.
