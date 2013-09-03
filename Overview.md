@@ -31,7 +31,7 @@ Here an app of the same fold.
 
 ![core](https://raw.github.com/pablinhob/cogumelo/master/doc_files/app.jpeg)
 
-## <a name="dependendes"/>Framework dependences
+## <a name="dependences"/>Framework dependences
 
 + LAMP (Linux, Apache, Mysql and PHP5; we allways use Ubuntu LTS)
  - Mysql (mysam)
