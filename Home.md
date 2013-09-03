@@ -30,7 +30,7 @@ Don't despair. We're working on 1.0 release :)
 - [ Aditional parameters from url](wiki/view#wiki-param_view)
 - [Templates](wiki/view#wiki-templates)
 
-### [Controller] (wiki/view)
+### [Controller] (wiki/controller)
          / \
         / _ \
        | / \ |
