@@ -3,7 +3,6 @@
 + [Creating view](#wiki-creating_view)
 + [Auth en view](#wiki-auth_view)
 + [ Aditional parameters from url](#wiki-param_view)
-
 + [Templates](#wiki-templates)
 
 
