@@ -1,5 +1,3 @@
-### Framework Doc
-Don't despair. We're working on 1.0 release :)
 
 ### [Overview] (wiki/Overview)
 - [Introduction](wiki/Overview#wiki-introduction)
@@ -8,7 +6,7 @@ Don't despair. We're working on 1.0 release :)
 - [Apache setup](wiki/Overview#wiki-apache)
 
 
-
+> Cogumelo is a MVC (model view controller) Framework. All the internal libraries, modules and final application are into this scheme. 
 
 ### [Cogumelo Basics] (wiki/Cogumelo-basics)
 - [About devel module](wiki/Cogumelo-basics#wiki-devel_module)
