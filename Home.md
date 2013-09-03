@@ -16,6 +16,13 @@ Don't despair. We're working on 1.0 release :)
 
 ### [Model] (wiki/model)
 ### [View] (wiki/view)
+- [Creating view](#wiki-creating_view)
+- [Auth en view](#wiki-auth_view)
+- [ Aditional parameters from url](#wiki-param_view)
+- [Templates](#wiki-templates)
+
+
++ [Templates](#wiki-templates)
 ### [Controller] (wiki/view)
 
 ### [Hacking Cogumelo] (wiki/Hacking-cogumelo) (Basic tips to keep our code clean)
