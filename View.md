@@ -7,7 +7,7 @@
 + [Templates](#wiki-templates)
 
 
-Views are defined as classes, that allows to the developer manage an simple interface beetwen http asks and controllers. For example, a webpage print or a json response.
+Views are defined as classes, that allows to the developer manage an simple interface beetwen http asks and controllers. For example, a simple "hello world", json response or acces to Template (smarty).
 
 #### <a name="creating_view"/> Creating view
 
