@@ -1,6 +1,6 @@
 ### Index
-- [Data controllers](#wiki-data_controllers)
-
++ [Data controllers](#wiki-data_controllers)
+ - [Using data](#wiki-using_data)
 ### <a name="data_controllers"/> Data controllers
 
 This class must inherit from Datacontroller class. All basic methods are created in this abstract class. Like the VO, have included a group of data common methods:
@@ -30,3 +30,5 @@ class  UseradminController extends DataController
         }
 }
 ```
+
+### <a name="using_data"/> Using data
