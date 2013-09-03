@@ -39,11 +39,23 @@ This is an example of tipical data ussage.
 
 #####create:
 ```
-$this->cousacontrol->create(array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano'));
+  $this->cousacontrol->create(array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano'));
 ```
 or
 ```
-$cousa = new cousaVO(array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano')); 
-$this->cousacontrol->create($cousa);
+  $cousa = new cousaVO(array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano')); 
+  $this->cousacontrol->create($cousa);
+```
+#####listItems:
+As you see, listItems returns an DAOResult Object
+```
+  $cousas = $this->cousacontrol->listItems();
+  while($cou = $cousas->fetch())
+	var_dump($cou);
+```
+or fetching all at same time...
+```
+  $cousas = $this->cousacontrol->listItems();
+  var_dump($cou = $cousas->fetchAll());
 ```
 
