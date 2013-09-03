@@ -3,6 +3,7 @@
 - [Generating db tables on devel](#wiki-db_tables_devel)
 - [Data controllers](#wiki-data_controllers)
 - [Data Access Object(DAO)](#wiki-dao)
+- [How to use data](#wiki-how-to-use)
 
 
 ### <a name="value_objects"/> Value objects (VO)
@@ -78,5 +79,5 @@ class MysqlUseradminDAO extends MysqlDAO
 
 }
 ```
-
-
+### <a name="how-to-use"/> How to use data
+The common way is 
