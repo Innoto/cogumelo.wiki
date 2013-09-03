@@ -33,11 +33,11 @@ Here an app of the same fold.
 
 ## <a name="dependences"/>Framework dependences
 
-+ LAMP (Linux, Apache, Mysql and PHP5; we allways use Ubuntu LTS)
- - Mysql (mysam)
- - Apache2
++ We use to run it on the "LTS Ubuntu Server" dist
++ Mysql (MyIsam)
++ Apache2
   * mod-rewrite
- - PHP 5.3
++ PHP 5.3
   * php5-imagick
   * php5-memcached
   * php5-mysqlnd (for mysql prepared statments)
