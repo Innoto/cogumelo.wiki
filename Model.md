@@ -79,6 +79,7 @@ class MysqlUseradminDAO extends MysqlDAO
 
 }
 ```
+To understand how to work with filters, get a look into [Using data](wiki/controller#wiki-using_data) 
 
 ### <a name="daoresult"/> DAOResult Object
 The DAOResult is the object that allows to controll the DB pointer from any sheet of the Framework, like controllers or views. After look-like ListItems() methods.
