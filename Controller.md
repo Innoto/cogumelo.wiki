@@ -51,7 +51,7 @@ As you see, listItems returns an DAOResult Object
 ```
   $cousas = $this->cousacontrol->listItems();
   while($cou = $cousas->fetch())
-	var_dump($cou);
+     var_dump($cou);
 ```
 or fetching all at same time...
 ```
