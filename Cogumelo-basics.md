@@ -19,7 +19,21 @@
 
 + [Logs, errors and debugin](#wiki-log_errors_debug)
 
-### <a name="devel_module"/> Using devel module
+### <a name="devel_module"/> About devel module
+Default url for the dev module is http://site/dev
+
+Devel must be inside enabled_modules array, into setup file.
+
+`$C_ENABLED_MODULES = array('i18nGetLang', 'mediaserver', 'devel', 'testmodule');`
+
+It's only accesible for allowed hosts, and access password must be defined too like this
+```
+$DEVEL_ALLOWED_HOSTS = array('127.0.0.1','10.77.1.200', '55.7.8.7');
+define("DEVEL_PASSWORD", 'develpassword');
+```
+
+
+
 
 ### <a name="cogumelo_libs"/> Including Cogumelo libs
 
