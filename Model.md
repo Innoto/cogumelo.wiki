@@ -100,7 +100,7 @@ Provides the tipical methods to fetch or dump data after a query.
 The way to use use this model, is from the [data controllers](controller#wiki-data_controllers) 
 
 ### <a name="cache"/> Configuring query cache with memcached
-To use memcached on queries, you need to enable it at setup file.
+To use memcached on queries, you need to enable it at setup file. Memcached server and memcached php extension must be installed.
 `define("DB_ALLOW_CACHE", true); `
 
 Memcached options are defined on file conf/memcached.setup.php
