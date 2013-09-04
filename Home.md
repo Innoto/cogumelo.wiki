@@ -19,6 +19,7 @@
 - [Data Access Object(DAO)](wiki/model#wiki-dao)
 - [Result Object (DAOResult)](wiki/model/#wiki-daoresult)
 - [How to use data](wiki/model/#wiki-how-to-use)
+- [Configuring query cache with memcached](wiki/model/#wiki-cache)
 
 ### [View] (wiki/view)
 - [Creating view](wiki/view#wiki-creating_view)
