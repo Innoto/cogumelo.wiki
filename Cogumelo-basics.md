@@ -9,7 +9,7 @@ Default url for the dev module is http://site/dev
 
 Devel must be inside enabled_modules array, into setup file.
 
-`$C_ENABLED_MODULES = array('i18nGetLang', 'mediaserver', 'devel', 'testmodule');`
+`$C_ENABLED_MODULES = array('i18nGetLang', 'mediaserver', 'devel', '...');`
 
 It's only accesible for allowed hosts, and access password must be defined too like this
 ```
