@@ -5,6 +5,7 @@
 - [Data Access Object(DAO)](#wiki-dao)
 - [Result Object (DAOResult)](#wiki-daoresult)
 - [How to use data](#wiki-how-to-use)
+- [Configuring query cache with memcached](#wiki-cache)
 
 
 ### <a name="value_objects"/> Value objects (VO)
@@ -98,4 +99,17 @@ Provides the tipical methods to fetch or dump data after a query.
 ### <a name="how-to-use"/> How to use data
 The way to use use this model, is from the [data controllers](controller#wiki-data_controllers) 
 
+### <a name="cache"/> Configuring query cache with memcached
+To use memcached on queries, you need to enable it at setup file.
+`define("DB_ALLOW_CACHE", true); `
 
+Memcached options are defined on file conf/memcached.setup.php
+```
+// expiration time in seconds
+define(MEMCACHED_EXPIRATION_TIME, 15);
+
+global $MEMCACHED_HOST_ARRAY;
+$MEMCACHED_HOST_ARRAY = array(
+  array('host' => 'localhost', 'port' => 11211 )
+);
+```
