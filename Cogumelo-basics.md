@@ -80,9 +80,9 @@ In first place, you might see [folder structures](overview#folder-structures), w
 
 ## <a name="log_errors_debug"/> Logs, errors and debugging
 
-Log dir are defined into **conf/setup.inc** in LOGDIR constant. The static log() method on Cogumelo object is used to write logs. This method have two parameters but only one is required.
+Log dir are defined into ```conf/setup.inc``` in LOGDIR constant. The static log() method on Cogumelo object is used to write logs. This method have two parameters but only one is required.
 
-Calling method like this, you will write on **cogumelo.log** file by default
+Calling method like this, you will write on ```cogumelo.log``` file by default
 ```
 Cogumelo::log("Hello log");
 ```
@@ -90,7 +90,7 @@ With second parameter, we detail the name of log file, for example ```namelog.lo
 ```
 Cogumelo::log("HEllo namelog file", "namelog");
 ```
-**If you want to notice errors**, you have to use error method, that log the error into **cogumelo_error.log** and prints in the screen that ( Only if configuration ERRORS is true)
+**If you want to notice errors**, you have to use error method, that log the error into ```cogumelo_error.log``` and prints in the screen that ( Only if configuration ERRORS is true)
 ```
 Cogumelo::error("I have a f**k*ng problem");
 ```
@@ -99,7 +99,8 @@ Cogumelo::error("I have a f**k*ng problem");
 Cogumelo::debug("This is a less relevant but usefull information message");
 ```
 
-
+**Advanced object debuging**
+With the Cogumelo::objDebug method, you can debug methods in real time using the devel module.
 ```
-
+Cogumelo::objDebug($object, "comments");
 ```
