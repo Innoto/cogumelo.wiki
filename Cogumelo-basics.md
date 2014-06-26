@@ -84,9 +84,9 @@ Log dir are defined into **conf/setup.inc** in LOGDIR constant. The static log()
 
 Calling method like this, you will write on **cogumelo.log** file by default
 ```
-Cogumelo::log("HEllo log");
+Cogumelo::log("Hello log");
 ```
-With second parameter, we detail the name of log file, for example **namelog.log**
+With second parameter, we detail the name of log file, for example ```namelog.log```
 ```
 Cogumelo::log("HEllo namelog file", "namelog");
 ```
@@ -94,7 +94,7 @@ Cogumelo::log("HEllo namelog file", "namelog");
 ```
 Cogumelo::error("I have a f**k*ng problem");
 ```
-**Debug method*** will log into **cogumelo_debug.log** only if DEBUG is true, This is a good place to put debug information less relevant information, but useful when you have problems.
+**Debug method*** will log into ```cogumelo_debug.log``` only if DEBUG is true, This is a good place to put debug information less relevant information, but useful when you have problems.
 ```
 Cogumelo::debug("This is a less relevant but usefull information message");
 ```
