@@ -58,6 +58,7 @@ Cogumelo's Request System needs to Override Apache's settings througth .htaccess
 Set 'AllowOverride' to 'All' in your DocumentRoot block (there are two places where you must change 'None' to 'All').
 ```
 <VirtualHost *:80>
+
   ServerName fokerproject 
   ServerAdmin webmaster@localhost
   DocumentRoot /Proxectos/fokerproject/httpdocs/
@@ -82,13 +83,13 @@ Set 'AllowOverride' to 'All' in your DocumentRoot block (there are two places wh
 ```
 Remember: you must restart Apache after all conf changes
 ```
-sudo apache2ctl restart
+sudo service apache2 restart
 ```
 Cogumelo's Request System also needs mod-rewrite enabled to work propertly. Check if this apache module is enabled.
 
-- Apache2: Go to /etc/apache2/mods-enabled/ and check if a link named "rewrite.load" exists. If not create it pointing to /etc/apache2/mods-avaliable/rewrite.load
+- Apache2:
 ```
-sudo ln -s /etc/mods-available/rewrite.load /etc/mods-enabled/rewrite.load
+sudo a2enmod rewrite
 ```
 
 **Basic installation**
