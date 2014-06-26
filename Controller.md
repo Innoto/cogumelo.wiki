@@ -1,6 +1,7 @@
 ### Index
 + [Data controllers](#wiki-data_controllers)
  - [Using data](#wiki-using_data)
+ - [Using cached queries] (#-using-cached-queries)
 
 
 ### <a name="data_controllers"/> Data controllers
