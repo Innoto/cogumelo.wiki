@@ -75,5 +75,7 @@ The below listItems call is using filters and enabling cache, but have disabled 
 
 #### <a name="using_data"/> Using cached queries
 Remember, if you want to use memcached to cache queries, you need to configure query cache with memcached](wiki/model/#wiki-cache). Cache option must be enabled in the $cached parameter of list/count method.
+
 `$cousas = $this->cousacontrol->listItems(false, false, false, true ); `
+
 `$cousas = $this->cousacontrol->count(false, true ); `
