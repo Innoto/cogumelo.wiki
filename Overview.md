@@ -58,45 +58,25 @@ Cogumelo's Request System needs to Override Apache's settings througth .htaccess
 Set 'AllowOverride' to 'All' in your DocumentRoot block (there are two places where you must change 'None' to 'All').
 ```
 <VirtualHost *:80>
-        ServerName fokerproject 
-        ServerAdmin webmaster@localhost
-        DocumentRoot /home/pblanco/Desarrollo/0.4_Proxectos/fokerproject/httpdocs/
+  ServerName fokerproject 
+  ServerAdmin webmaster@localhost
+  DocumentRoot /Proxectos/fokerproject/httpdocs/
 
-        <Directory /home/pblanco/Desarrollo/0.4_Proxectos/fokerproject/httpdocs/>
-                Options FollowSymLinks
-                AllowOverride all 
-        </Directory>
-        <Directory /home/pblanco/Desarrollo/0.4_Proxectos/fokerproject/httpdocs/>
-                Options Indexes FollowSymLinks MultiViews
-                AllowOverride all 
-                Order allow,deny
-                allow from all
-        </Directory>
+  <Directory />
+    Options FollowSymLinks
+    AllowOverride all 
+  </Directory>
 
-        ScriptAlias /cgi-bin/ /usr/lib/cgi-bin/
-        <Directory "/usr/lib/cgi-bin">
-                AllowOverride all 
-                Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
-                Order allow,deny
-                Allow from all
-        </Directory>
+  <Directory /Proxectos/fokerproject/httpdocs/>
+    Options Indexes FollowSymLinks MultiViews
+    AllowOverride all 
+    Order allow,deny
+    allow from all
+  </Directory>
 
-        ErrorLog ${APACHE_LOG_DIR}/error.log
-
-        # Possible values include: debug, info, notice, warn, error, crit,
-        # alert, emerg.
-        LogLevel warn
-
-        CustomLog ${APACHE_LOG_DIR}/access.log combined
-
-    Alias /doc/ "/usr/share/doc/"
-    <Directory "/usr/share/doc/">
-        Options Indexes MultiViews FollowSymLinks
-        AllowOverride None
-        Order deny,allow
-        Deny from all
-        Allow from 127.0.0.0/255.0.0.0 ::1/128
-    </Directory>
+  LogLevel warn
+  ErrorLog ${APACHE_LOG_DIR}/error.log
+  CustomLog ${APACHE_LOG_DIR}/access.log combined
 
 </VirtualHost>
 ```
