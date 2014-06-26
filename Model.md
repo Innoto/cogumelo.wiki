@@ -3,7 +3,7 @@
 - [Generating db tables on devel](#wiki-db_tables_devel)
 - [Data controllers](#wiki-data_controllers)
 - [Data Access Object(DAO)](#wiki-dao)
-- [Result Object (DAOResult)](#wiki-daoresult)
+- [Result Object (DAOResult)](#-daoresult-object)
 - [How to use data](#wiki-how-to-use)
 - [Configuring query cache with memcached](#wiki-cache)
 
@@ -60,7 +60,7 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 In this case, we explain how to work DAO with Mysql. The file is named UseradminMysqlDAO.inc into folder **application/c_app/classes/model/mysql/** Includes the most common methods already declared. You only need to declare filters and VO object.
 
 - find
-- listItems (returns an [DAOResult Object](#wiki-how-to-use))
+- listItems (returns an [DAOResult Object](#-daoresult-object))
 - listCount
 - create
 - update
