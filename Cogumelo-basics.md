@@ -90,11 +90,16 @@ With second parameter, we detail the name of log file, for example **namelog.log
 ```
 Cogumelo::log("HEllo namelog file", "namelog");
 ```
-If you want to notice errors, you have to use error method, that log the error into **cogumelo_error.log** and prints in the screen that ( Only if configuration ERRORS is true)
+**If you want to notice errors**, you have to use error method, that log the error into **cogumelo_error.log** and prints in the screen that ( Only if configuration ERRORS is true)
 ```
 Cogumelo::error("I have a f**k*ng problem");
 ```
-Debug method will log into **cogumelo_debug.log** only if DEBUG is true, This is a good place to put debug information less relevant information, but useful when you have problems.
+**Debug method*** will log into **cogumelo_debug.log** only if DEBUG is true, This is a good place to put debug information less relevant information, but useful when you have problems.
 ```
 Cogumelo::debug("This is a less relevant but usefull information message");
+```
+
+
+```
+
 ```
