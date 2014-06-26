@@ -3,7 +3,6 @@
  - [Using data](#wiki-using_data)
  - [Using cached queries] (#-using-cached-queries)
 
-
 ### <a name="data_controllers"/> Data controllers
 
 This class must inherit from Datacontroller class. All basic methods are created in this abstract class. Like the VO, have included a group of data common methods:
