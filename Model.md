@@ -37,10 +37,6 @@ class UseradminVO extends VO
                         'name' => 'Nombre', 
                         'type'=>'CHAR', 
                         'size'=>50
-                ),
-                'time_lastlogin' => array(
-                        'name' => 'Último acceso', 
-                        'type'=>'DATETIME'
                 )
         );
 
@@ -51,8 +47,11 @@ class UseradminVO extends VO
 }
 ```
 
-### <a name="db_tables_devel"/> Generating db tables on devel
-Once you have this VO declared, you can enter into devel page to generate SQL tables on DataBase. [Learn how to activate devel module](#wiki-devel_module)
+### <a name="db_tables_devel"/> View and auto-generating db tables
+
+Once you have this VO declared, you can enter into devel page to preview SQL tables on DataBase. [Learn how to activate devel module](#wiki-devel_module)
+
+Create your database and tables using the [Cogumelo shell script](#cogumelo-shell-script)
 
 ![sql devel](https://cloud.githubusercontent.com/assets/4938295/3401059/cdf3e1f6-fd4b-11e3-882b-0423edd23b98.png)
 
