@@ -76,8 +76,7 @@ _Options allowed are view: (Calls view class and execute a method) or redirect: 
 ### <a name="modules"/> Modules
 In first place, you might see [folder structures](overview#folder-structures), where modules folder are in the app or in cogumelo.
 
-A cogumelo module have very similar structure as the cogumelo application.
-```...```
+``` ... ```
 
 ## <a name="log_errors_debug"/> Logs, errors and debugging
 
