@@ -86,7 +86,7 @@ Calling method like this, you will write on ```cogumelo.log``` file by default
 ```
 Cogumelo::log("Hello log");
 ```
-With second parameter, we detail the name of log file, for example ```namelog.log```
+With the optional second parameter, detail the name of log file, for example ```namelog.log```
 ```
 Cogumelo::log("HEllo namelog file", "namelog");
 ```
