@@ -72,12 +72,12 @@ Cogumelo::load('model/UseradminVO');
 
 class MysqlUseradminDAO extends MysqlDAO
 {
-        var $VO = "UseradminVO";
-        var $filters = array(
-                        'find' => "name  LIKE CONCAT('%',?,'%') OR login LIKE CONCAT('%', ?, '%')",
-                        'edadmax' => "edad <= ?",
-                        'edadmin' => "edad >= ?"
-                );
+  var $VO = "UseradminVO";
+  var $filters = array(
+    'find' => "name  LIKE CONCAT('%',?,'%') OR login LIKE CONCAT('%', ?, '%')",
+    'edadmax' => "edad <= ?",
+    'edadmin' => "edad >= ?"
+  );
 
 
 }
