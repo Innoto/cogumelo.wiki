@@ -68,11 +68,15 @@ The below listItems call is using filters and enabling cache, but have disabled 
 ```
 #####create:
 ```
-  $this->cousacontrol->create(array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano'));
+ $this->cousacontrol->create(
+   array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano')
+ );
 ```
 or
 ```
-  $cousa = new cousaVO(array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano')); 
+  $cousa = new cousaVO(
+    array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano')
+  ); 
   $this->cousacontrol->create($cousa);
 ```
 
