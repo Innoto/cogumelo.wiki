@@ -79,5 +79,6 @@ In Cogumelo.inc file
 
 The abstract View class have an attribute that's an Template Object. This Template object encapsulates the vendor lib Smarty and can be used from our view class.
 
-_Template folder are defined into application/setup.inc as TEMPLATE_DIR, "application/templates" as default_
+_Template folder are defined into application/setup.inc as TEMPLATE_DIR, ```application/templates``` as default_
+
 
