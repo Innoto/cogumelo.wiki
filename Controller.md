@@ -25,17 +25,18 @@ Cogumelo::load('model/UseradminVO');
 
 class  UseradminController extends DataController
 {
-        var $data;
+  var $data;
 
-        //
-        //      class constructor, creates useradmin Facade object
-        //
-        function __construct()
-        {       
-                $this->data = new Facade("Useradmin");
-                $this->voClass = 'UseradminVO';
-        }
+  //
+  //  class constructor, creates useradmin Facade object
+  //
+  function __construct()
+  {       
+    $this->data = new Facade("Useradmin");
+    $this->voClass = 'UseradminVO';
+  }
 }
+
 ```
 
 #### <a name="using_data"/> Using data
