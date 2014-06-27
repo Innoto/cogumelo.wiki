@@ -29,7 +29,10 @@ class OlaView extends View
   }
 
   function method2(){
-              
+    $this->template->setTpl("cousadmin.tpl", "testmodule");
+    $this->template->addJs('lib/cogumelo.table.js', 'client');
+    $this->template->addCss('css/cogumelo.table.css', 'client');
+    $this->template->exec();   
   }
 }
 ```
@@ -73,6 +76,24 @@ In Cogumelo.inc file
        '#^metodo(.*)$#' => 'view:Olaview::metodo',
      );
    }
+```
+### <a name="template_class"/> Template class methods 
+from view, you can call to template object ```$this->template``` to use templates and assign css or js.
+#### setTpl
+```
+$this->template->setTpl("cousadmin.tpl", "testmodule");
+```
+#### addJs
+```
+$this->template->addJs('lib/cogumelo.table.js', 'client');
+```
+#### addCss
+```
+$this->template->addCss('css/cogumelo.table.css', 'client');
+```
+#### exec
+```
+$this->template->exec(); 
 ```
 
 ## <a name="templates"/> Templates
