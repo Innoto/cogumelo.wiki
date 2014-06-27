@@ -80,21 +80,29 @@ In Cogumelo.inc file
 ### <a name="template_class"/> Template class methods 
 from view, you can call to template object ```$this->template``` to use templates and assign css or js.
 #### setTpl
+Sets an tpl file. Second parameter is optional, references template from module.
 ```
 $this->template->setTpl("cousadmin.tpl", "testmodule");
 ```
 #### addJs
+Add js to list. Second parameter is optional, used when reference js from module.
 ```
 $this->template->addJs('lib/cogumelo.table.js', 'client');
 ```
 #### addCss
+Add css to list. Second parameter is optional, used when reference css from module.
 ```
 $this->template->addCss('css/cogumelo.table.css', 'client');
 ```
 #### exec
+will compile and print template.
 ```
 $this->template->exec(); 
 ```
+
+#### Including css or js in template
+Once you've asign the css and js, includes will be into variables {$css_includes} and {$js_includes}
+
 
 ## <a name="templates"/> Templates
 
