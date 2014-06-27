@@ -46,7 +46,7 @@ protected function setUrlPatterns(){
 
 ### <a name="auth_view"/> Access check in view
 
-All view classes must have an accessCheck() method that determines if the asked method is accesible. This method returns true (if we allow access) or false (if access is denied).
+All view classes must have an accessCheck() method that determines if the asked method is accesible. This method returns ```true``` (if we allow access) or ```false``` (if access is denied).
 ```
 function accessCheck() {
   if($_SERVER["REMOTE_ADDR"] != "127.0.0.1"){
