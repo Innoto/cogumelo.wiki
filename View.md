@@ -101,7 +101,7 @@ $this->template->exec();
 ```
 
 #### Including css or js in template
-Once you've asign the css and js, includes will be into variables {$css_includes} and {$js_includes}
+Once you've asign the css and js, includes will be into variables ```{$css_includes}``` and ```{$js_includes}```
 
 
 ## <a name="templates"/> Templates
