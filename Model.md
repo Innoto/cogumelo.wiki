@@ -47,7 +47,7 @@ class UseradminVO extends VO
 }
 ```
 
-### <a name="db_tables_devel"/> View and auto-generating db tables
+### <a name="db_tables_devel"/> View and auto-generate db tables
 
 Once you have this VO declared, you can enter into devel page to preview SQL tables on DataBase. [Learn how to activate devel module](#wiki-devel_module)
 
