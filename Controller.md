@@ -41,15 +41,6 @@ class  UseradminController extends DataController
 #### <a name="using_data"/> Using data
 This is an example of tipical data ussage.
 
-#####create:
-```
-  $this->cousacontrol->create(array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano'));
-```
-or
-```
-  $cousa = new cousaVO(array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano')); 
-  $this->cousacontrol->create($cousa);
-```
 #####listItems:
 As you see, listItems() method returns an 
 ```
@@ -75,6 +66,16 @@ The below listItems call is using filters and enabling cache, but have disabled 
 ```
 ...
 ```
+#####create:
+```
+  $this->cousacontrol->create(array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano'));
+```
+or
+```
+  $cousa = new cousaVO(array('name'=> 'Cousa Adams', 'fingers' => 5,'hobby' => 'tocar o piano')); 
+  $this->cousacontrol->create($cousa);
+```
+
 #####update
 ```
 ...
