@@ -92,8 +92,8 @@ Provides the tipical methods to fetch or dump data after a query.
 - fetch() move pointer to the next query result element and return VO
 - fetchAll() return the complete result array of VO's
 - count() how match elements have to list in the result (isn't the same of the data controll count() method)
-- reset_fetch() resets the pointer again to the first element.
-- fetchAll_RAW() the same of fetchAll(), but data cames raw instead into VO's
+- resetFetch() resets the pointer again to the first element.
+- fetchAllRAW() the same of fetchAll(), but data cames raw instead into VO's
 
 ### <a name="how-to-use"/> How to use data
 The way to use use this model, is from the [data controllers](controller#wiki-data_controllers) 
