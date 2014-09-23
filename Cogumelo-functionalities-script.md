@@ -65,7 +65,15 @@ Utilities available in this script:
    Your db was successfully restored!
    ```
 
- - **installDependences**    
+- **rotateLogs**    
+   Rotate the logs, saving them compressed with the date.
+   ```
+   $ ./cogumelo rotateLogs
+   Logs rotated
+   ```
+
+ - **installDependences**  
+   Search dependences in every module of Cogumelo and is the proyect and install then using Bower or Composer.  
    ```
    $ ./cogumelo installDependences
    ```
