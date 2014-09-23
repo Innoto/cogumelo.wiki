@@ -15,9 +15,8 @@ Utilities available in this script:
  - **flush**                
    Restores the right permissions and remove all the files in the temporary folder
 
-   ` $ ./cogumelo flush`
-
-   `Temporary files deleted!`
+   ` $ ./cogumelo flush
+   Temporary files deleted!`
 
  - **setPermission**         
    Create folders if needed (backups, logs, temporary files) and gives them user permissions  
