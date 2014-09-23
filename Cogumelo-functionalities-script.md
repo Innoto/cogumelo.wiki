@@ -14,65 +14,61 @@ Utilities available in this script:
 
  - **flush**                
    Restores the right permissions and remove all the files in the temporary folder
-
-   ` $ ./cogumelo flush
-   Temporary files deleted!`
+   ```
+   $ ./cogumelo flush
+   Temporary files deleted!
+   ```
 
  - **setPermission**         
    Create folders if needed (backups, logs, temporary files) and gives them user permissions  
-
-   `$ ./cogumelo setPermissions`
-
-   `Permissions ready!`
+   ```
+   $ ./cogumelo setPermissions
+   `Permissions ready!
+   ```
 
  - **creteDB**              
    Create database and user from the configuration file using DevelDBController from cogumelo. 
    It will ask for an user with permissions to execute it.
-
-   `$ ./cogumelo createDB`
-
-   `Enter an user with privileges:`
-   `root`
-
-   `Enter the password:`
-   `******`
-
-   `Datase created!`
+   ```
+   $ ./cogumelo createDB
+   Enter an user with privileges:
+   root
+   Enter the password:
+   ******
+   Datase created!
+   ```
  
  - **creteTables**          
    Generate database tables using funcionalities from ModuleContoller and DevelDBController.
-
-   `$ ./cogumelo createTables`
-
-   `Generated db tables`
+   ```
+    $ ./cogumelo createTables
+   Generated db tables
+   ```
 
  - **bckDB**                 
    It accepts one parameter to set the file name; if empty, builds it from data and DB name.
    Here we used _popen_ instead of _exec_ as we need to ask the password during shell execution to avoid security problems when dumping the database.
-
-   `$ ./cogumelo bckDB file`
-
-   `Enter an user with privileges: root`
-
-   `Enter password: `
-
-   `Your db was successfully saved!`
+   ```
+   $ ./cogumelo bckDB file
+   Enter an user with privileges: root
+   Enter password: 
+   Your db was successfully saved!
+   ```
    
  - **restoreDB arg**        
    It requires the dump file to restore.
    Here its used popen instead of exec as we need to ask the password during shell execution to avoid security problems when restoring the database.
-
-   `$ ./cogumelo restoreDB file.sql.gz`
-
-   `Enter an user with privileges: root`
-
-   `Enter password: `
-
-   `Your db was successfully restored!`
+   ```
+   $ ./cogumelo restoreDB file.sql.gz
+   Enter an user with privileges: root
+   Enter password: 
+   Your db was successfully restored!
+   ```
 
  - **installDependences**    
-
-   `$ ./cogumelo installDependences`
+   ```
+   $ ./cogumelo installDependences
+   ```
 
 
 
