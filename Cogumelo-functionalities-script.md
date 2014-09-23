@@ -1,4 +1,6 @@
-Php script to execute in console to provide utilities from cogumelo to the coder. It allows to execute things like database operations without external attack danger.
+Php script to execute in console to provide utilities from cogumelo to the coder. 
+
+The principal advantage of developing it in php is that we can load everything of the framework to work with it, and also allows to execute actions we used to do with Apache (as database operations, caché cleaning,...) without external attack danger.
 
 To make this kind of script, we need to put a header to indicate where it can be executed, and also -q to accept parameters: _#!/usr/bin/php_
 
@@ -19,6 +21,10 @@ Utilities available in this script:
 
  - **setPermission**         
    Create folders if needed (backups, logs, temporary files) and gives them user permissions  
+
+   `$ ./cogumelo setPermissions`
+
+   `Permissions ready!`
 
  - **creteDB**              
    Create database and user from the configuration file using DevelDBController from cogumelo. 
