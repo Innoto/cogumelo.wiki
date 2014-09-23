@@ -10,17 +10,17 @@ To execute the commands we use mainly the _exec_ function.
 
 Utilities available in this script:
 
- - **flush**                 to remove temporary files
+ - **flush**                
    Restores the right permissions and remove all the files in the temporary folder
 
    ` $ ./cogumelo flush`
 
    `Temporary files deleted!`
 
- - **setPermission**         to set the folder permissions
+ - **setPermission**         
    Create folders if needed (backups, logs, temporary files) and gives them user permissions  
 
- - **creteDB**               to create a database
+ - **creteDB**              
    Create database and user from the configuration file using DevelDBController from cogumelo. 
    It will ask for an user with permissions to execute it.
 
@@ -34,14 +34,14 @@ Utilities available in this script:
 
    `Datase created!`
  
- - **creteTables**           to generate the tables
+ - **creteTables**          
    Generate database tables using funcionalities from ModuleContoller and DevelDBController.
 
    `$ ./cogumelo createTables`
 
    `Generated db tables`
 
- - **bckDB**                 to do a DB backup (optional arg: filename)
+ - **bckDB**                 
    It accepts one parameter to set the file name; if empty, builds it from data and DB name.
    Here we used _popen_ instead of _exec_ as we need to ask the password during shell execution to avoid security problems when dumping the database.
 
@@ -53,7 +53,7 @@ Utilities available in this script:
 
    `Your db was successfully saved!`
    
- - **restoreDB arg**         to restore a database
+ - **restoreDB arg**        
    It requires the dump file to restore.
    Here its used popen instead of exec as we need to ask the password during shell execution to avoid security problems when restoring the database.
 
@@ -65,7 +65,7 @@ Utilities available in this script:
 
    `Your db was successfully restored!`
 
- - **installDependences**    to install all modules dependencies
+ - **installDependences**    
 
    `$ ./cogumelo installDependences`
 
