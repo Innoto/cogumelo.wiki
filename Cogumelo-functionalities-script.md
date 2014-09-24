@@ -72,7 +72,7 @@ Utilities available in this script:
    Logs rotated
    ```
 
- - **installDependences**  
+- **installDependences**  
    Search dependences in every module of Cogumelo and is the proyect and install then using Bower or Composer.  
    ```
    $ ./cogumelo installDependences
