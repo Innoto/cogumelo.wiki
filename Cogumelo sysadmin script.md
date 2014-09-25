@@ -72,13 +72,13 @@ Utilities available in this script:
    The logs have been stored
    ```
 
- - **flush**                
+- **flush**                
    Restores the right permissions and remove all the files in the temporary folder
    ```
    $ ./cogumelo flush
    Temporary files deleted!
    ```
 
-** This two functions will be executed through a wget call over a php file called cogumelo-script which is placed at root directory  as we need them to be executed by apache. In this new file we will check the conexion to ensure that it is from localhost and then we will do the action specified in the parameter passed.
+** This two last functions will be executed through a _wget_ call over a php file called cogumelo-script which is placed at root directory  as we need them to be executed by apache. In this new file we will check the conexion to ensure that it is from localhost and then we will do the action specified in the parameter passed.
 
 For any function involving manipulating files we must do it throught this because it will ensure us to have access to the files and also the right setting of permissions in everything.
