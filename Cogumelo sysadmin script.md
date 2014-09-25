@@ -79,6 +79,6 @@ Utilities available in this script:
    Temporary files deleted!
    ```
 
-** This two last functions will be executed through a _wget_ call over a php file called cogumelo-script which is placed at root directory  as we need them to be executed by apache. In this new file we will check the conexion to ensure that it is from localhost and then we will do the action specified in the parameter passed.
+** This two last functions will be executed through a _wget_ call over a php file called cogumelo-script.php which is placed at root directory  as we need them to be executed by apache. In this new file we will check the conexion to ensure that it is from localhost and then we will do the action specified in the parameter passed.
 
-For any function involving manipulating files we must do it throught this because it will ensure us to have access to the files and also the right setting of permissions in everything.
+For any function involving manipulating folders or files we must do it throught this because it will ensure us to have access to the files and also the right setting of permissions in everything.
