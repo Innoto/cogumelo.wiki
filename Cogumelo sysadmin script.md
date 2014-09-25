@@ -12,13 +12,6 @@ To execute the commands we use mainly the _exec_ function.
 
 Utilities available in this script:
 
- - **flush**                
-   Restores the right permissions and remove all the files in the temporary folder
-   ```
-   $ ./cogumelo flush
-   Temporary files deleted!
-   ```
-
  - **setPermission**         
    Create folders if needed (backups, logs, temporary files) and gives them user permissions  
    ```
@@ -65,13 +58,6 @@ Utilities available in this script:
    Your db was successfully restored!
    ```
 
-- **rotateLogs**    
-   Rotate the logs, saving them compressed with the date.
-   ```
-   $ ./cogumelo rotateLogs
-   Logs rotated
-   ```
-
 - **installDependences**  
    Search dependences in every module of Cogumelo and is the proyect and install then using Bower or Composer.  
    ```
@@ -79,4 +65,20 @@ Utilities available in this script:
    ```
 
 
+- **rotateLogs**    
+   Rotate the logs, saving them compressed with the date.
+   ```
+   $ ./cogumelo rotateLogs
+   The logs have been stored
+   ```
 
+ - **flush**                
+   Restores the right permissions and remove all the files in the temporary folder
+   ```
+   $ ./cogumelo flush
+   Temporary files deleted!
+   ```
+
+** This two functions will be executed through a wget call over a php file called cogumelo-script which is placed at root directory  as we need them to be executed by apache. In this new file we will check the conexion to ensure that it is from localhost and then we will do the action specified in the parameter passed.
+
+For any function involving manipulating files we must do it throught this because it will ensure us to have access to the files and also the right setting of permissions in everything.
