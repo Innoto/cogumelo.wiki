@@ -1,4 +1,4 @@
-# ## Install Vendor Dependences
+# Install Vendor Dependences
 
 * We need to have installed on your system and git svn.
 
@@ -51,46 +51,46 @@ Run from the root of the app './cogumelo installDependences' this command look C
 
 To add to our application modules (c_app/modules/nameModule/nameModule.php) dependencies or application in general (c_app/Cogumelo.php). In any of these sites are defined two arrays $dependences and $includesCommon. Within dependences we include dependencies:
 
-public $dependences = array(
-// BOWER
-array(
- "id" => "jquery",
- "params" => array("jquery#1.*"),
- "installer" => "bower",
- "includes" => array("dist/jquery.js")
-),
-array(
- "id" =>"jquery-ui",
- "params" => array("jquery-ui"),
- "installer" => "bower",
- "includes" => array("jquery-ui.js", "themes/smoothness/jquery-ui.css")
-),
-array(
- "id" =>"less",
- "params" => array("less"),
- "installer" => "bower",
- "includes" => array("dist/less-1.7.5.min.js")
-),
-array(
- "id" => "bootstrap",
- "params" => array("bootstrap"),
- "installer" => "bower",
- "includes" => array()
-),
-// COMPOSER
-array(
- "id" => "kint",
- "params" => array("raveren/kint","1.0.*@dev"),
- "installer" => "composer",
- "includes" => array("Kint.class.php")
-),
-array(
- "id" => "sqlFormatter",
- "params" => array("jdorn/sql-formatter", "1.3.*@dev"),
- "installer" => "composer",
- "includes" => array("lib/SqlFormatter.php")
-)
-);
+`public $dependences = array(`
+`// BOWER`
+`array(`
+ `"id" => "jquery",`
+ `"params" => array("jquery#1.*"),`
+ `"installer" => "bower",`
+ `"includes" => array("dist/jquery.js")`
+`),`
+`array(`
+ `"id" =>"jquery-ui",`
+ `"params" => array("jquery-ui"),`
+ `"installer" => "bower",`
+ `"includes" => array("jquery-ui.js", "themes/smoothness/jquery-ui.css")`
+`),`
+`array(`
+ `"id" =>"less",`
+ `"params" => array("less"),`
+ `"installer" => "bower",`
+ `"includes" => array("dist/less-1.7.5.min.js")`
+`),`
+`array(`
+ `"id" => "bootstrap",`
+ `"params" => array("bootstrap"),`
+ `"installer" => "bower",`
+ `"includes" => array()`
+`),`
+`// COMPOSER`
+`array(`
+ `"id" => "kint",`
+ `"params" => array("raveren/kint","1.0.*@dev"),`
+ `"installer" => "composer",`
+ `"includes" => array("Kint.class.php")`
+`),`
+`array(`
+ `"id" => "sqlFormatter",`
+ `"params" => array("jdorn/sql-formatter", "1.3.*@dev"),`
+ `"installer" => "composer",`
+ `"includes" => array("lib/SqlFormatter.php")`
+`)`
+`);`
 
 Each dependence has its attributes:
 
