@@ -10,26 +10,31 @@ We install nodejs and NPM installed but we have to continue with the installatio
 ```
 sudo apt-get install nodejs-legacy
 sudo apt-get install npm
-
 ```
 
 (version npm = 1.3.10)(version nodejs = v0.10.25)
 
 Install bower:
-`sudo npm install -g bower`
+```
+sudo npm install -g bower
+```
 
 If you have problems installing or running nodejs bower follow these additional steps:
 (Tested on UBUNTU 12.04)
 
-```sudo apt-get install python g++ make
+```
+sudo apt-get install python g++ make
 sudo add-apt-repository ppa:chris-lea/node.js
 sudo apt-get update
-sudo apt-get install nodejs```
+sudo apt-get install nodejs
+```
 
 (version de npm = 1.4.28)(version de nodejs = v0.10.32)
 
 We return run setup bower
-`sudo npm install -g bower`
+```
+sudo npm install -g bower
+```
 
 
 ***
@@ -55,47 +60,49 @@ Run from the root of the app './cogumelo installDependences' this command look C
 
 To add to our application modules (c_app/modules/nameModule/nameModule.php) dependencies or application in general (c_app/Cogumelo.php). In any of these sites are defined two arrays $dependences and $includesCommon. Within dependences we include dependencies:
 
-`public $dependences = array(`
-`// BOWER`
-`array(`
- `"id" => "jquery",`
- `"params" => array("jquery#1.*"),`
- `"installer" => "bower",`
- `"includes" => array("dist/jquery.js")`
-`),`
-`array(`
- `"id" =>"jquery-ui",`
- `"params" => array("jquery-ui"),`
- `"installer" => "bower",`
- `"includes" => array("jquery-ui.js", "themes/smoothness/jquery-ui.css")`
-`),`
-`array(`
- `"id" =>"less",`
- `"params" => array("less"),`
- `"installer" => "bower",`
- `"includes" => array("dist/less-1.7.5.min.js")`
-`),`
-`array(`
- `"id" => "bootstrap",`
- `"params" => array("bootstrap"),`
- `"installer" => "bower",`
- `"includes" => array()`
-`),`
-`// COMPOSER`
-`array(`
- `"id" => "kint",`
- `"params" => array("raveren/kint","1.0.*@dev"),`
- `"installer" => "composer",`
- `"includes" => array("Kint.class.php")`
-`),`
-`array(`
- `"id" => "sqlFormatter",`
- `"params" => array("jdorn/sql-formatter", "1.3.*@dev"),`
- `"installer" => "composer",`
- `"includes" => array("lib/SqlFormatter.php")`
-`)`
-`);`
+```
+public $dependences = array(
+// BOWER
+array(
+ "id" => "jquery",
+ "params" => array("jquery#1.*"),
+ "installer" => "bower",
+ "includes" => array("dist/jquery.js")
+),
+array(
+ "id" =>"jquery-ui",
+ "params" => array("jquery-ui"),
+ "installer" => "bower",
+ "includes" => array("jquery-ui.js", "themes/smoothness/jquery-ui.css")
+),
+array(
+ "id" =>"less",
+ "params" => array("less"),
+ "installer" => "bower",
+ "includes" => array("dist/less-1.7.5.min.js")
+),
+array(
+ "id" => "bootstrap",
+ "params" => array("bootstrap"),
+ "installer" => "bower",
+ "includes" => array()
+),
+// COMPOSER
+array(
+ "id" => "kint",
+ "params" => array("raveren/kint","1.0.*@dev"),
+ "installer" => "composer",
+ "includes" => array("Kint.class.php")
+),
+array(
+ "id" => "sqlFormatter",
+ "params" => array("jdorn/sql-formatter", "1.3.*@dev"),
+ "installer" => "composer",
+ "includes" => array("lib/SqlFormatter.php")
+)
+);
 
+```
 Each dependence has its attributes:
 
 * "id": in the case of client dependencies that is installed by Bower use the 'id' to give a name to the folder where the files are downloaded. For composer is ignored as composer creates a folder with the user name and into the name of another library.
