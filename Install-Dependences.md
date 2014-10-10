@@ -7,8 +7,11 @@ We need to have installed on your system and git svn.
 We install nodejs and NPM installed but we have to continue with the installation of bower.
 (Tested on UBUNTU 14.04)
 
-`sudo apt-get install nodejs-legacy`
-`sudo apt-get install npm`
+```
+sudo apt-get install nodejs-legacy
+sudo apt-get install npm
+
+```
 
 (version npm = 1.3.10)(version nodejs = v0.10.25)
 
