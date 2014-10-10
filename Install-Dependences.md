@@ -20,9 +20,13 @@ If you have problems installing or running nodejs bower follow these additional 
 (Tested on UBUNTU 12.04)
 
 `sudo apt-get install python g++ make`
+
 `sudo add-apt-repository ppa:chris-lea/node.js`
+
 `sudo apt-get update`
+
 `sudo apt-get install nodejs`
+
 (version de npm = 1.4.28)(version de nodejs = v0.10.32)
 
 We return run setup bower
