@@ -58,30 +58,35 @@ To add to our application modules (c_app/modules/nameModule/nameModule.php) depe
 
 `public $dependences = array(`
 `// BOWER`
+
 `array(`
  `"id" => "jquery",`
  `"params" => array("jquery#1.*"),`
  `"installer" => "bower",`
  `"includes" => array("dist/jquery.js")`
 `),`
+
 `array(`
  `"id" =>"jquery-ui",`
  `"params" => array("jquery-ui"),`
  `"installer" => "bower",`
  `"includes" => array("jquery-ui.js", "themes/smoothness/jquery-ui.css")`
 `),`
+
 `array(`
  `"id" =>"less",`
  `"params" => array("less"),`
  `"installer" => "bower",`
  `"includes" => array("dist/less-1.7.5.min.js")`
 `),`
+
 `array(`
  `"id" => "bootstrap",`
  `"params" => array("bootstrap"),`
  `"installer" => "bower",`
  `"includes" => array()`
 `),`
+
 `// COMPOSER`
 `array(`
  `"id" => "kint",`
@@ -89,12 +94,14 @@ To add to our application modules (c_app/modules/nameModule/nameModule.php) depe
  `"installer" => "composer",`
  `"includes" => array("Kint.class.php")`
 `),`
+
 `array(`
  `"id" => "sqlFormatter",`
  `"params" => array("jdorn/sql-formatter", "1.3.*@dev"),`
  `"installer" => "composer",`
  `"includes" => array("lib/SqlFormatter.php")`
 `)`
+
 `);`
 
 Each dependence has its attributes:
