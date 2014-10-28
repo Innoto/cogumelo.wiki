@@ -1,13 +1,6 @@
 ### [Environment overview] (wiki/Environment-overview)
 - [Introduction](wiki/Environment-overview#wiki-introduction)
 - [Folder structures](wiki/Environment-overview#wiki-folder_structures)
-- [Framework Install](wiki/Environment-overview#wiki-install)
- - [Install FW dependences](wiki/Environment-overview#wiki-dependences)
- - [Apache setup](wiki/Environment-overview#wiki-apache)
-
-
-- [Introduction](wiki/Environment-overview#wiki-introduction)
-- [Folder structures](wiki/Environment-overview#wiki-folder_structures)
 - [Framework Install](wiki/Environment-overview#framework-install)
  - [Basic Dependences index](wiki/Environment-overview#framework-dependences)
  - [Apache setup](wiki/Environment-overview#wiki-apache)
