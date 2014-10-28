@@ -7,7 +7,7 @@
  - [Install Bower](wiki/Environment-overview#bower)
  - [Install Composer](wiki/Environment-overview#composer)
 
-### Cogumelo
+### Using Cogumelo
 
 #### [Basics] (wiki/Cogumelo-basics)
 - [About devel module](wiki/Cogumelo-basics#wiki-devel_module)
