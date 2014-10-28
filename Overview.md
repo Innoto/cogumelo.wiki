@@ -41,7 +41,7 @@ Here an app of the same fold.
   * php5-imagick
   * php5-memcached
   * php5-mysqlnd (for mysql prepared statments)
-+ Exim4 mail server
++ mail server (we use Exim4)
 + Memcached
 
 ## <a name="apache"/>Apache setup
