@@ -3,7 +3,7 @@
 - [Introduction](#wiki-introduction)
 - [Folder structures](#wiki-folder_structures)
 - [Framework Install](#framework-install)
- - [Basic Dependences index](#framework-dependences)
+ - [Basic Dependences index](#dependences-index)
  - [Apache setup](#wiki-apache)
  - [Install Bower](#bower)
  - [Install Composer](#composer)
