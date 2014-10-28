@@ -17,8 +17,8 @@
 - [Define vendor libraries](wiki/Cogumelo-basics#wiki-cogumelo_libs)
 - [Autoincludes] ()
 - [Includes](wiki/Cogumelo-basics#wiki-cogumelo_libs)
- - [From module]()
- - [From vendor library]()
+ - [Server side]()
+ - [Client side]()
 
 #### [Usefull things] (wiki/Cogumelo-basics)
 - [Log, error and debuging methods](wiki/Cogumelo-basics#wiki-log_errors_debug)
