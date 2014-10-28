@@ -3,8 +3,9 @@
 - [Introduction](wiki/Environment-overview#wiki-introduction)
 - [Folder structures](wiki/Environment-overview#wiki-folder_structures)
 - [Framework Install](wiki/Environment-overview#framework-install)
- - [Dependences index](wiki/Environment-overview#framework-dependences)
+ - [Basic Dependences index](wiki/Environment-overview#framework-dependences)
  - [Apache setup](wiki/Environment-overview#wiki-apache)
+ - [Bower and Composer](wiki/Environment-overview#bower)
 
 ## <a name="introduction"/>Introduction
 
