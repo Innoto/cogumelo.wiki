@@ -10,6 +10,8 @@
 - [Basic url definition](wiki/Cogumelo-basics#wiki-url_definition)
 - [Logs, errors and debugin](wiki/Cogumelo-basics#wiki-log_errors_debug)
 
+
+### Working with the MVC utilities
 > Cogumelo is a MVC (Model View Controller) Framework. All the internal libraries, modules and final application are into this scheme. 
 
 #### [Model] (wiki/model)
@@ -27,7 +29,7 @@
 - [ Aditional parameters from url](wiki/view#wiki-param_view)
 - [Templates](wiki/view#wiki-templates)
 
-### [Controller] (wiki/controller)
+#### [Controller] (wiki/controller)
 + [Data controllers](wiki/controller#wiki-data_controllers)
  - [Using data](wiki/controller#wiki-using_data) 
 
