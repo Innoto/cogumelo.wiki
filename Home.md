@@ -12,6 +12,7 @@
 #### [Starting app] (wiki/Cogumelo-basics)
 - [App](wiki/Cogumelo-basics)
 - [Module](wiki/Cogumelo-basics)
+ - [Using existent modules] ()
 
 #### [Dependences and Includes] (wiki/Cogumelo-basics)
 - [Define vendor libraries](wiki/Cogumelo-basics#wiki-cogumelo_libs)
