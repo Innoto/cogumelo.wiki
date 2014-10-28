@@ -4,7 +4,7 @@
 - [Framework dependences](wiki/Overview#wiki-dependences)
 - [Apache setup](wiki/Overview#wiki-apache)
 
-### [Cogumelo Basics] (wiki/Cogumelo-basics)
+#### [Basics] (wiki/Cogumelo-basics)
 - [About devel module](wiki/Cogumelo-basics#wiki-devel_module)
 - [Including Cogumelo libs](wiki/Cogumelo-basics#wiki-cogumelo_libs)
 - [Basic url definition](wiki/Cogumelo-basics#wiki-url_definition)
