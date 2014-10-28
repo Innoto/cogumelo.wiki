@@ -9,15 +9,22 @@
 
 ### Using Cogumelo
 
-#### [Basics] (wiki/Cogumelo-basics)
-- [About devel module](wiki/Cogumelo-basics#wiki-devel_module)
-- [Logs, errors and debugin](wiki/Cogumelo-basics#wiki-log_errors_debug)
+#### [Starting app] (wiki/Cogumelo-basics)
 - [App](wiki/Cogumelo-basics)
 - [Module](wiki/Cogumelo-basics)
 
 #### [Dependences and Includes] (wiki/Cogumelo-basics)
-- [Including Cogumelo libs REVISAR ](wiki/Cogumelo-basics#wiki-cogumelo_libs)
+- [Define vendor libraries](wiki/Cogumelo-basics#wiki-cogumelo_libs)
+- [Autoincludes] ()
+- [Includes](wiki/Cogumelo-basics#wiki-cogumelo_libs)
+ - [From module]()
+ - [From vendor library]()
 
+#### [Usefull things] (wiki/Cogumelo-basics)
+- [Log, error and debuging methods](wiki/Cogumelo-basics#wiki-log_errors_debug)
+- [About devel module](wiki/Cogumelo-basics#wiki-devel_module)
+- [Client caches (.js, .css, .less and other files)]()
+- [what you have to know when use .less](wiki/Cogumelo-basics#wiki-devel_module)
 
 ### Working with the MVC utilities
 > All the internal libraries, modules and final application are into MVC scheme. 
