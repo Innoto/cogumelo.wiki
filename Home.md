@@ -1,8 +1,8 @@
 ### [Environment overview] (wiki/Environment-overview)
 - [Introduction](wiki/Environment-overview#wiki-introduction)
 - [Folder structures](wiki/Environment-overview#wiki-folder_structures)
-- [System dependences](wiki/Environment-overview#wiki-dependences)
 - [Apache setup](wiki/Environment-overview#wiki-apache)
+- [Install FW dependences](wiki/Environment-overview#wiki-dependences)
 
 ### Cogumelo
 
