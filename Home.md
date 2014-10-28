@@ -28,7 +28,7 @@
 - [Client caches (.js, .css, .less and other files)]()
 - [what you have to know when use .less](wiki/Cogumelo-basics#wiki-devel_module)
 
-### Working with the MVC utilities
+### Working with the MVC
 > All the internal libraries, modules and final application are into MVC scheme. 
 
 #### [Model] (wiki/model)
