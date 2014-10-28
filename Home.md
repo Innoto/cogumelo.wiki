@@ -11,9 +11,12 @@
 
 #### [Basics] (wiki/Cogumelo-basics)
 - [About devel module](wiki/Cogumelo-basics#wiki-devel_module)
-- [Including Cogumelo libs REVISAR ](wiki/Cogumelo-basics#wiki-cogumelo_libs) 
-- [Basic url definition REVISAR ](wiki/Cogumelo-basics#wiki-url_definition)
 - [Logs, errors and debugin](wiki/Cogumelo-basics#wiki-log_errors_debug)
+- [App](wiki/Cogumelo-basics)
+- [Module](wiki/Cogumelo-basics)
+
+#### [Dependences and Includes] (wiki/Cogumelo-basics)
+- [Including Cogumelo libs REVISAR ](wiki/Cogumelo-basics#wiki-cogumelo_libs)
 
 
 ### Working with the MVC utilities
