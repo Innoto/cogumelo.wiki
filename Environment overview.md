@@ -32,20 +32,22 @@ Here an app of the same fold.
 
 ![core](https://raw.github.com/pablinhob/cogumelo/master/doc_files/app.jpeg)
 
-## <a name="dependences"/>Framework dependences
+## <a name="framework-install"/>Framework Install
+
+### <a name="dependences"/>Dependences index
 
 + We use to run it on the "LTS Ubuntu Server" dist
 + Mysql (MyIsam)
 + Apache2
   * mod-rewrite
 + PHP 5.3
-  * php5-imagick
   * php5-memcached
   * php5-mysqlnd (for mysql prepared statments)
++ Bower
 + mail server (we use Exim4)
 + Memcached
 
-## <a name="apache"/>Apache setup
+### <a name="apache"/>Apache setup
 
 You must ensure that .htaccess are allowed and mod-rewrite enabled. Next we explain how to do this.
 
