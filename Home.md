@@ -31,4 +31,4 @@
 + [Data controllers](wiki/controller#wiki-data_controllers)
  - [Using data](wiki/controller#wiki-using_data) 
 
-### [Hacking Cogumelo] (wiki/Hacking-cogumelo) (Basic tips to keep our code clean)
+### [Hacking Cogumelo] (wiki/Hacking-cogumelo) 
