@@ -7,6 +7,7 @@
  - [Apache setup](wiki/Environment-overview#wiki-apache)
  - [Install Bower](wiki/Environment-overview#bower)
  - [Install Composer](wiki/Environment-overview#composer)
+
 ## <a name="introduction"/>Introduction
 
 Cogumelo is another simple PHP Framework used by several web sites. Provides lots of easy-use (object oriented) libraries that make posible to create an automatic Model-View-Controller and manage related databases. (Database Systems that are compatible with php5 are easy to adapt to Data Access Object system, but at the moment only have Mysql support)
