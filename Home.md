@@ -11,8 +11,8 @@
 
 #### [Basics] (wiki/Cogumelo-basics)
 - [About devel module](wiki/Cogumelo-basics#wiki-devel_module)
-- [Including Cogumelo libs](wiki/Cogumelo-basics#wiki-cogumelo_libs)
-- [Basic url definition](wiki/Cogumelo-basics#wiki-url_definition)
+- [Including Cogumelo libs REVISAR ](wiki/Cogumelo-basics#wiki-cogumelo_libs) 
+- [Basic url definition REVISAR ](wiki/Cogumelo-basics#wiki-url_definition)
 - [Logs, errors and debugin](wiki/Cogumelo-basics#wiki-log_errors_debug)
 
 
