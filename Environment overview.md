@@ -46,6 +46,8 @@ Here an app of the same fold.
   * php5-memcached
   * php5-mysqlnd (for mysql prepared statments)
 + Bower
++ Git
++ SVN
 + mail server (we use Exim4)
 + Memcached
 
