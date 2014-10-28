@@ -5,8 +5,8 @@
 - [Framework Install](wiki/Environment-overview#framework-install)
  - [Basic Dependences index](wiki/Environment-overview#framework-dependences)
  - [Apache setup](wiki/Environment-overview#wiki-apache)
- - [Bower and Composer](wiki/Environment-overview#bower)
-
+ - [Install Bower](wiki/Environment-overview#bower)
+ - [Install Composer](wiki/Environment-overview#composer)
 ## <a name="introduction"/>Introduction
 
 Cogumelo is another simple PHP Framework used by several web sites. Provides lots of easy-use (object oriented) libraries that make posible to create an automatic Model-View-Controller and manage related databases. (Database Systems that are compatible with php5 are easy to adapt to Data Access Object system, but at the moment only have Mysql support)
@@ -131,8 +131,6 @@ sudo npm install -g bower
 ```
 
 
-***
-
 ### <a name="composer"/>Install Composer
 
 Composer already installed in the project need not be installed. Anyway I leave the lines in installation
@@ -145,5 +143,3 @@ Or if you don't have curl:
 
 
 For any composer error when downloading a dependence cogumelo advise running "php composer.phar update" if madness at the root of the project or "composer update" if you have it installed on your system.
-
-***
