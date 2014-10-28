@@ -23,13 +23,13 @@
 - [How to use data](wiki/model/#wiki-how-to-use)
 - [Configuring query cache with memcached](wiki/model/#wiki-cache)
 
- #### [View] (wiki/view)
+#### [View] (wiki/view)
 - [Creating view](wiki/view#wiki-creating_view)
 - [Auth en view](wiki/view#wiki-auth_view)
 - [ Aditional parameters from url](wiki/view#wiki-param_view)
 - [Templates](wiki/view#wiki-templates)
 
- #### [Controller] (wiki/controller)
+#### [Controller] (wiki/controller)
 + [Data controllers](wiki/controller#wiki-data_controllers)
  - [Using data](wiki/controller#wiki-using_data) 
 
