@@ -2,8 +2,9 @@
 
 - [Introduction](wiki/Environment-overview#wiki-introduction)
 - [Folder structures](wiki/Environment-overview#wiki-folder_structures)
-- [System dependences](wiki/Environment-overview#wiki-dependences)
-- [Apache setup](wiki/Environment-overview#wiki-apache)
+- [Framework Install](wiki/Environment-overview#wiki-install)
+ - [Dependences index](wiki/Environment-overview#wiki-dependences)
+ - [Apache setup](wiki/Environment-overview#wiki-apache)
 
 ## <a name="introduction"/>Introduction
 
