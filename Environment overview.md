@@ -38,7 +38,7 @@ Here an app of the same fold.
 
 ### <a name="dependences"/>Dependences index
 
-+ We use to run it on the "LTS Ubuntu Server" dist
++ GNU/Linux (We use to run it on the "LTS Ubuntu Server")
 + Mysql (MyIsam)
 + Apache2
   * mod-rewrite
