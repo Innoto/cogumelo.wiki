@@ -96,7 +96,57 @@ Cogumelo's Request System also needs mod-rewrite enabled to work propertly. Chec
 sudo a2enmod rewrite
 ```
 
-**Basic installation**
+
+### <a name="bower"/>Bower and Composer
+
+#### INSTALL BOWER
+
+We install nodejs and NPM installed but we have to continue with the installation of bower.
+(Tested on UBUNTU 14.04)
+
 ```
-...
+sudo apt-get install nodejs-legacy
+sudo apt-get install npm
 ```
+
+(version npm = 1.3.10)(version nodejs = v0.10.25)
+
+Install bower:
+```
+sudo npm install -g bower
+```
+
+If you have problems installing or running nodejs bower follow these additional steps:
+(Tested on UBUNTU 12.04)
+
+```
+sudo apt-get install python g++ make
+sudo add-apt-repository ppa:chris-lea/node.js
+sudo apt-get update
+sudo apt-get install nodejs
+```
+
+(version de npm = 1.4.28)(version de nodejs = v0.10.32)
+
+We return run setup bower
+```
+sudo npm install -g bower
+```
+
+
+***
+
+#### INSTALL COMPOSER
+
+Composer already installed in the project need not be installed. Anyway I leave the lines in installation
+
+-Instalando composer
+`curl -sS https://getcomposer.org/installer | php`
+
+Or if you don't have curl:
+`php -r "readfile('https://getcomposer.org/installer');" | php`
+
+
+For any composer error when downloading a dependence cogumelo advise running "php composer.phar update" if madness at the root of the project or "composer update" if you have it installed on your system.
+
+***
