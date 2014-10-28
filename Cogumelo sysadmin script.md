@@ -19,7 +19,7 @@ Utilities available in this script:
    `Permissions ready!
    ```
 
- - **creteDB**              
+ - **createDB**              
    Create database and user from the configuration file using DevelDBController from cogumelo. 
    It will ask for an user with permissions to execute it.
    ```
@@ -31,7 +31,7 @@ Utilities available in this script:
    Datase created!
    ```
  
- - **creteTables**          
+ - **createTables**          
    Generate database tables using funcionalities from ModuleContoller and DevelDBController.
    ```
     $ ./cogumelo createTables
