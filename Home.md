@@ -1,7 +1,7 @@
 ### [Environment overview] (wiki/Overview)
 - [Introduction](wiki/Overview#wiki-introduction)
 - [Folder structures](wiki/Overview#wiki-folder_structures)
-- [Framework dependences](wiki/Overview#wiki-dependences)
+- [System dependences](wiki/Overview#wiki-dependences)
 - [Apache setup](wiki/Overview#wiki-apache)
 
 ### Cogumelo
