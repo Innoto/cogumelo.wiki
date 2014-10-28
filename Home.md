@@ -9,7 +9,7 @@
 
 ### Using Cogumelo
 
-#### [Starting app] (wiki/Cogumelo-basics)
+#### [Starting your app] (wiki/Cogumelo-basics)
 - [App](wiki/Cogumelo-basics)
 - [Module](wiki/Cogumelo-basics)
  - [Using existent modules] ()
