@@ -1,9 +1,9 @@
 ## Index
 
-- [Introduction](#wiki-introduction)
-- [Folder structures](#wiki-folder_structures)
-- [Framework dependences](#wiki-dependences)
-- [Apache setup](#wiki-apache)
+- [Introduction](wiki/Overview#wiki-introduction)
+- [Folder structures](wiki/Overview#wiki-folder_structures)
+- [System dependences](wiki/Overview#wiki-dependences)
+- [Apache setup](wiki/Overview#wiki-apache)
 
 ## <a name="introduction"/>Introduction
 
