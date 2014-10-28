@@ -14,7 +14,7 @@
 ### Working with the MVC utilities
 > Cogumelo is a MVC (Model View Controller) Framework. All the internal libraries, modules and final application are into this scheme. 
 
- #### [Model] (wiki/model)
+#### [Model] (wiki/model)
 - [Value objects(VO)](wiki/model#wiki-value_objects)
 - [Generating db tables on devel](wiki/model#wiki-db_tables_devel)
 - [Data controllers](wiki/model#wiki-data_controllers)
