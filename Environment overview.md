@@ -1,6 +1,6 @@
 ## Index
 
-- [Introduction](wiki/Environment-overview#wiki-introduction)
+- [Introduction](#wiki-introduction)
 - [Folder structures](wiki/Environment-overview#wiki-folder_structures)
 - [Framework Install](wiki/Environment-overview#framework-install)
  - [Basic Dependences index](wiki/Environment-overview#framework-dependences)
