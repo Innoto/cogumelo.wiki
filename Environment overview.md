@@ -96,10 +96,7 @@ Cogumelo's Request System also needs mod-rewrite enabled to work propertly. Chec
 sudo a2enmod rewrite
 ```
 
-
-### <a name="bower"/>Bower and Composer
-
-#### INSTALL BOWER
+### <a name="bower"/>Install Bower
 
 We install nodejs and NPM installed but we have to continue with the installation of bower.
 (Tested on UBUNTU 14.04)
@@ -136,7 +133,7 @@ sudo npm install -g bower
 
 ***
 
-#### INSTALL COMPOSER
+### <a name="composer"/>Install Composer
 
 Composer already installed in the project need not be installed. Anyway I leave the lines in installation
 
