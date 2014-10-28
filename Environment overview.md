@@ -1,12 +1,12 @@
 ## Index
 
 - [Introduction](#wiki-introduction)
-- [Folder structures](wiki/Environment-overview#wiki-folder_structures)
-- [Framework Install](wiki/Environment-overview#framework-install)
- - [Basic Dependences index](wiki/Environment-overview#framework-dependences)
- - [Apache setup](wiki/Environment-overview#wiki-apache)
- - [Install Bower](wiki/Environment-overview#bower)
- - [Install Composer](wiki/Environment-overview#composer)
+- [Folder structures](#wiki-folder_structures)
+- [Framework Install](#framework-install)
+ - [Basic Dependences index](#framework-dependences)
+ - [Apache setup](#wiki-apache)
+ - [Install Bower](#bower)
+ - [Install Composer](#composer)
 
 ## <a name="introduction"/>Introduction
 
