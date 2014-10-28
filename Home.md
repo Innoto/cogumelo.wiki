@@ -8,6 +8,7 @@
  - [Install Composer](wiki/Environment-overview#composer)
 
 ### Using Cogumelo
+> Developer should know the basic operation of the framework before starting work with this section.
 
 #### [Starting your app] (wiki/Cogumelo-basics)
 - [App](wiki/Cogumelo-basics)
