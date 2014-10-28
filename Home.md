@@ -12,7 +12,7 @@
 
 > Cogumelo is a MVC (Model View Controller) Framework. All the internal libraries, modules and final application are into this scheme. 
 
-### [Model] (wiki/model)
+#### [Model] (wiki/model)
 - [Value objects(VO)](wiki/model#wiki-value_objects)
 - [Generating db tables on devel](wiki/model#wiki-db_tables_devel)
 - [Data controllers](wiki/model#wiki-data_controllers)
@@ -21,7 +21,7 @@
 - [How to use data](wiki/model/#wiki-how-to-use)
 - [Configuring query cache with memcached](wiki/model/#wiki-cache)
 
-### [View] (wiki/view)
+#### [View] (wiki/view)
 - [Creating view](wiki/view#wiki-creating_view)
 - [Auth en view](wiki/view#wiki-auth_view)
 - [ Aditional parameters from url](wiki/view#wiki-param_view)
