@@ -2,8 +2,6 @@ Php script to execute in console to provide utilities from cogumelo to the coder
 
 The principal advantage of developing it in php is that we can load everything of the framework to work with it, and also allows to execute actions we used to do with Apache (as database operations, caché cleaning,...) without external attack danger.
 
-To make this kind of script, we need to put a header to indicate where it can be executed, and also -q to accept parameters: _#!/usr/bin/php_
-
 Then we place the file where we want and give it execution permissions and we can run it with: _./cogumelo arg1 [arg2]_
 
 The cogumelo modules needed are loaded at the beginning of the script with the _require_once_ call, and also we can define there the constants we will need.
