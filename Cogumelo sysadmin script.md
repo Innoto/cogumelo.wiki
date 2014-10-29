@@ -8,16 +8,16 @@ The cogumelo modules needed are loaded at the beginning of the script with the _
 
 To execute the commands we use mainly the _exec_ function.
 
-Utilities available in this script:
+Utilities available for ./cogumelo [arg] are the follow:
 
-- [./cogumelo setPermission](#setPermission)
-- [./cogumelo createDB]()
-- [./cogumelo createTables]()
-- [./cogumelo bckDB]()
-- [./cogumelo restoreDB arg]()
-- [./cogumelo installDependences]()
-- [./cogumelo rotateLogs]()
-- [./cogumelo flush]()
+- [setPermission](#wiki-setPermission)
+- [createDB](#wiki-createDB)
+- [createTables](#wiki-createTables)
+- [bckDB](#wiki-bckDB)
+- [restoreDB arg](#wiki-restoreDB-arg)
+- [installDependences](#wiki-installDependences)
+- [rotateLogs](#wiki-rotateLogs)
+- [flush](#wiki-flush)
 
 ***
 
