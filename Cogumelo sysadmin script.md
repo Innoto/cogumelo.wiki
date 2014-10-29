@@ -21,14 +21,14 @@ Utilities available for ./cogumelo [arg] are the follow:
 
 ***
 
-### setPermission        
+### <a name="setPermission"/>setPermission        
    Create folders if needed (backups, logs, temporary files) and gives them user permissions  
    ```
    $ ./cogumelo setPermissions
    `Permissions ready!
    ```
 
-### createDB
+### <a name="createDB"/>createDB
    Create database and user from the configuration file using DevelDBController from cogumelo. 
    It will ask for an user with permissions to execute it.
    ```
@@ -40,14 +40,14 @@ Utilities available for ./cogumelo [arg] are the follow:
    Datase created!
    ```
  
-### createTables          
+### <a name="createTables"/>createTables          
    Generate database tables using funcionalities from ModuleContoller and DevelDBController.
    ```
     $ ./cogumelo createTables
    Generated db tables
    ```
 
-### bckDB              
+### <a name="bckDB"/>bckDB              
    It accepts one parameter to set the file name; if empty, builds it from data and DB name.
    Here we used _popen_ instead of _exec_ as we need to ask the password during shell execution to avoid security problems when dumping the database.
    ```
@@ -57,7 +57,7 @@ Utilities available for ./cogumelo [arg] are the follow:
    Your db was successfully saved!
    ```
    
-### restoreDB arg      
+### <a name="restoreDB-arg"/>restoreDB arg      
    It requires the dump file to restore.
    Here its used popen instead of exec as we need to ask the password during shell execution to avoid security problems when restoring the database.
    ```
@@ -67,21 +67,21 @@ Utilities available for ./cogumelo [arg] are the follow:
    Your db was successfully restored!
    ```
 
-### installDependences  
+### <a name="installDependences"/>installDependences  
    Search dependences in every module of Cogumelo and is the proyect and install then using Bower or Composer.  
    ```
    $ ./cogumelo installDependences
    ```
 
 
-### rotateLogs
+### <a name="rotateLogs"/>rotateLogs
    Rotate the logs, saving them compressed with the date.
    ```
    $ ./cogumelo rotateLogs
    The logs have been stored
    ```
 
-### flush               
+### <a name="flush"/>flush               
    Restores the right permissions and remove all the files in the temporary folder
    ```
    $ ./cogumelo flush
