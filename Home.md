@@ -23,11 +23,11 @@
  - [Server side]()
  - [Client side]()
 
-#### [Usefull things] (wiki/Cogumelo-basics)
-- [Log, error and debuging methods](wiki/Cogumelo-basics#wiki-log_errors_debug)
-- [About devel module](wiki/Cogumelo-basics#wiki-devel_module)
+#### [Usefull things] (wiki/Usefull-things)
+- [Log, error and debuging methods](wiki/Usefull-things)
+- [About devel module](wiki/Usefull-things)
 - [Client caches (.js, .css, .less and other files)]()
-- [what you have to know when use .less](wiki/Cogumelo-basics#wiki-devel_module)
+- [what you have to know when use .less](wiki/Usefull-things)
 
 ### Working with the MVC
 > All the internal libraries, modules and final application are into MVC scheme. 
