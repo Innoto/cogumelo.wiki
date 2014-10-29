@@ -12,6 +12,7 @@
 
 - [Sysadmin script](wiki/Cogumelo-sysadmin-script)
 - [Setting up conf variables](wiki/Setting-up-conf-variables)
+
 #### [Starting your app] (wiki/Cogumelo-basics)
 - [App](wiki/Cogumelo-basics)
 - [Module](wiki/Cogumelo-basics)
