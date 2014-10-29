@@ -27,8 +27,7 @@
 - [About devel module](wiki/Usefull-things#about-devel-module)
 - [Log, error and debuging methods](wiki/Usefull-things#logs-errors-and-debugging)
  - [Advanced object debuging] (wiki/Usefull-things#advanced-object-debuging)
-- [Client caches (.js, .css, .less and other files)]()
-- [what you have to know when use .less](wiki/Usefull-things)
+
 
 ### Working with the MVC
 > All the internal libraries, modules and final application are into MVC scheme. 
