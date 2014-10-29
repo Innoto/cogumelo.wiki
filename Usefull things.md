@@ -38,7 +38,7 @@ Cogumelo::error("I have a f**k*ng problem");
 Cogumelo::debug("This is a less relevant but usefull information message");
 ```
 
-### Advanced real time object debuging
+### Advanced object debuging
 With the Cogumelo::objDebug method, you can debug methods in real time using the devel module. Configuration ```DEBUG``` constant must be ```true``` 
 ```
 Cogumelo::objDebug($object, "comments");
