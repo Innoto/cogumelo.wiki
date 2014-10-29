@@ -10,8 +10,8 @@
 ### Using Cogumelo
 > Reading this section, developer should know the basic operation of the framework before starting work.
 
-##### [Sysadmin script](wiki/Cogumelo-sysadmin-script)
-##### [Setting up conf variables](wiki/Setting-up-conf-variables)
+- [Sysadmin script](wiki/Cogumelo-sysadmin-script)
+- [Setting up conf variables](wiki/Setting-up-conf-variables)
 #### [Starting your app] (wiki/Cogumelo-basics)
 - [App](wiki/Cogumelo-basics)
 - [Module](wiki/Cogumelo-basics)
