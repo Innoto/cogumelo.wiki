@@ -26,7 +26,7 @@
  - [Server side](wiki/Dependences-and-includes)
  - [Client side](wiki/Dependences-and-includes)
 
-#### [Usefull things] (wiki/Usefull-things)
+#### [Other usefull things] (wiki/Usefull-things)
 - [About devel module](wiki/Usefull-things#about-devel-module)
 - [Log, error and debuging methods](wiki/Usefull-things#logs-errors-and-debugging)
  - [Advanced object debuging] (wiki/Usefull-things#advanced-object-debuging)
