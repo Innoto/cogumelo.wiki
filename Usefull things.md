@@ -1,8 +1,8 @@
 ### Index
-- [About devel module](#wiki-devel_module)
-- [Including Cogumelo libs](#wiki-cogumelo_libs)
-- [Basic url definition](#wiki-url_definition)
-- [Logs, errors and debugin](#wiki-log_errors_debug)
+- [About devel module](#about-devel-module)
+- [Log, error and debuging methods](#logs-errors-and-debugging)
+ - [Advanced object debuging] (#advanced-object-debuging)
+
 
 ### <a name="devel_module"/> About Devel module
 Default url for the dev module is http://site/dev
