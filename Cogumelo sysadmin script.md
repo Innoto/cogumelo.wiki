@@ -10,14 +10,14 @@ To execute the commands we use mainly the _exec_ function.
 
 Utilities available in this script:
 
- ### setPermission        
+### setPermission        
    Create folders if needed (backups, logs, temporary files) and gives them user permissions  
    ```
    $ ./cogumelo setPermissions
    `Permissions ready!
    ```
 
- ### createDB
+### createDB
    Create database and user from the configuration file using DevelDBController from cogumelo. 
    It will ask for an user with permissions to execute it.
    ```
@@ -29,7 +29,7 @@ Utilities available in this script:
    Datase created!
    ```
  
- ### createTables          
+### createTables          
    Generate database tables using funcionalities from ModuleContoller and DevelDBController.
    ```
     $ ./cogumelo createTables
