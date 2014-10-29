@@ -39,7 +39,7 @@ Cogumelo::debug("This is a less relevant but usefull information message");
 ```
 
 ### Advanced object debuging
-With the Cogumelo::objDebug method, you can debug methods in real time using the devel module. Configuration ```DEBUG``` constant must be ```true``` 
+With the Cogumelo::objDebug method, you can debug methods in real time using the devel module. Configuration ```DEBUG``` constant must be ```true```. You can see de objDebug dump into devel module.
 ```
 Cogumelo::objDebug($object, "comments");
 ```
