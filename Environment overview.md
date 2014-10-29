@@ -136,7 +136,7 @@ sudo npm install -g bower
 
 ### <a name="composer"/>Install Composer
 
-Composer already installed in the project need not be installed. Anyway I leave the lines in installation
+**Composer already installed in the project need not be installed. Anyway I leave the lines in installation**
 
 -Instalando composer
 `curl -sS https://getcomposer.org/installer | php`
