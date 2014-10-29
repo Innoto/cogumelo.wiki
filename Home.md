@@ -17,8 +17,9 @@
 
 #### [Dependences and Includes] (wiki/Cogumelo-basics)
 - [Define vendor libraries](wiki/Cogumelo-basics#wiki-cogumelo_libs)
+ - [Auto-install these libraries]()
 - [Autoincludes] ()
-- [Includes](wiki/Cogumelo-basics#wiki-cogumelo_libs)
+- [Includes]()
  - [Server side]()
  - [Client side]()
 
