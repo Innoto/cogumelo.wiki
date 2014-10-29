@@ -10,6 +10,17 @@ To execute the commands we use mainly the _exec_ function.
 
 Utilities available in this script:
 
+- [./cogumelo setPermission](#setPermission)
+- [./cogumelo createDB]()
+- [./cogumelo createTables]()
+- [./cogumelo bckDB]()
+- [./cogumelo restoreDB arg]()
+- [./cogumelo installDependences]()
+- [./cogumelo rotateLogs]()
+- [./cogumelo flush]()
+
+***
+
 ### setPermission        
    Create folders if needed (backups, logs, temporary files) and gives them user permissions  
    ```
