@@ -54,4 +54,9 @@
 + [Data controllers](wiki/controller#wiki-data_controllers)
  - [Using data](wiki/controller#wiki-using_data) 
 
+### Framework Modules
+- [Table](wiki/table)
+
+
+
 ### [Hacking Cogumelo] (wiki/Hacking-cogumelo) 
