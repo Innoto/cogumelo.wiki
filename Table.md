@@ -23,3 +23,80 @@ To create table from cogumelo View you must declare two difefernt url and respec
 
 ...
 
+### All in short example
+
+'''
+<?php
+Cogumelo::load('c_view/View.php');
+common::autoIncludes();
+
+class Tview extends View
+{
+
+  function __construct($base_dir){
+    parent::__construct($base_dir);
+  }
+
+  /**
+  * Evaluar las condiciones de acceso y reportar si se puede continuar
+  * @return bool : true -> Access allowed
+  */
+  function accessCheck() {
+    return true;
+  }
+
+  function main(){
+    /*$this->template->addClientStyles('styles/table.less');
+    $this->template->addClientScript('js/table.js');*/
+    table::autoIncludes();
+    $this->template->setTpl('paxinaTabla.tpl');
+    $this->template->assign('codigoTabla', table::getTableHtml('tview', '/tableinterfacedata') );
+    $this->template->exec();
+  }
+
+  function tableData() {
+
+    table::autoIncludes();
+
+
+    Cogumelo::load('controller/LostController.php');
+    $lostControl =  new LostController();
+
+    // creamos obxecto taboa pasandolle o POST
+    $tabla = new TableController( $lostControl, $_POST );
+
+    // establecemos pestañas, así como o key identificativo á hora de filtrar
+    $tabla->setTabs('lostProvince', array('1'=>'A Coruña', '2'=>'Lugo', '*'=> 'Toda Galicia' ), '*');
+
+
+    // set id search reference.
+    $tabla->setSearchRefId('tableSearch');
+
+    // set table Actions
+    $tabla->setActionMethod('Borrar', 'delete', 'deleteFromId($rowId)');
+    $tabla->setActionMethod('Mover a Lla Coruña', 'moveToAcoruna', 'updateFromArray( array($primaryKey=>$rowId,  "lostProvince"=>1) )');
+    $tabla->setActionMethod('Mover a Lugo', 'moveToLugo', 'updateFromArray( array($primaryKey=>$rowId,  "lostProvince"=>2) )');
+
+    
+
+    // Nome das columnas
+    //$tabla->setCol('id', 'Id');
+    $tabla->setCol('lostSurname', 'Apelido');
+    $tabla->setCol('lostName', 'Nome');
+    $tabla->setCol('lostMail', 'Correo');
+    $tabla->setCol('lostProvince', 'Provincia');
+    $tabla->setCol('lostPhone', 'Teléfono');
+
+    // establecer reglas a campo concreto con expresions regulares
+    $tabla->colRule('lostProvince', '#1#', 'A Coruña');
+    $tabla->colRule('lostProvince', '#2#', 'Lugo');
+
+    // imprimimos o JSON da taboa
+    $tabla->returnTableJson();
+    
+
+
+  } // function loadForm()
+}
+
+'''
