@@ -29,7 +29,7 @@ To create table from cogumelo View you must declare two difefernt url and respec
  * **setCountMethodAlias($name):** count method in data Controller. default method is 'listCount'
  * **setCol($colId, $visibleColName):**
  * **colRule($colId, $regexp):**
- * returnTableJson()
+ * **returnTableJson():** Finish table execution and return data to client table
 
 ### All in short example
 To define tabs, search and filters, you have to define each in one key into the modelVO::filters attribute like this
