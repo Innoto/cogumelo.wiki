@@ -10,4 +10,13 @@ Have several very easy to implement functionalities:
  * Export to .xls, csv and other formats.
 
 ## Creating a table ##
+To create table from cogumelo View you must declare two difefernt url and respective methos. One for display html and the other for provide table data and set all the actions over it.
+
+### Generating table html ###
+
+...
+
+### Table declaration ###
+
+...
 
