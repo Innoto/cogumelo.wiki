@@ -64,11 +64,14 @@ To create table from cogumelo View you must declare two difefernt url and respec
     // set id search reference.
     $tabla->setSearchRefId('tableSearch');
 
+    // set your List and Count method names in controller
+    $tabla->setListMethodAlias('listItems');
+    $tabla->setCountMethodAlias('listCount');    
+
     // set table Actions
     $tabla->setActionMethod('Delete', 'delete', 'deleteFromId($rowId)');
     $tabla->setActionMethod('Move to enabled', 'enable', 'updateFromArray( array($primaryKey=>$rowId,  "status"=>1) )');
     $tabla->setActionMethod('Move to disabled', 'disable', 'updateFromArray( array($primaryKey=>$rowId,  "status"=>2) )');
-    
 
     // Set table columns
     $tabla->setCol('surname', 'Surname');
