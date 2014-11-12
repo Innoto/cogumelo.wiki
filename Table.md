@@ -21,8 +21,10 @@ To create table from cogumelo View you must declare two difefernt url and respec
  * static table::getTableHtml('tableId', '/tabledataurl')
 
 ### TableController Methods 
- * **__construct($dataController, $postData):** First parameter is a controller, second is the $_POST php variable.
- * **setTabs($tabsCol, $tabsArray, $defaultKey):** when you use '*' as key, element with any col value will apear in this tab.
+ * **__construct($dataController, $postData):** 
+    First parameter is a controller, second is the $_POST php variable.
+ * **setTabs($tabsCol, $tabsArray, $defaultKey):** 
+   when you use '*' as key, element with any col value will apear in this tab.
  * setSearchRefId()
  * setActionMethod()
  * setListMethodAlias()
