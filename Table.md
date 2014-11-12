@@ -32,6 +32,17 @@ To create table from cogumelo View you must declare two difefernt url and respec
  * returnTableJson()
 
 ### All in short example
+To define tabs, search and filters, you have to define each in one key into the modelVO::filters attribute like this
+```
+  var $filters = array(
+    'tableSearch' => "lostName  LIKE CONCAT('%',?,'%') OR lostSurname  LIKE CONCAT('%',?,'%')",
+    'lostProvince' => "lostProvince = ?"
+  );
+```
+The ids will be used in the table declaration to reference and connect find, tabs and filtering values.
+
+####
+
 > both methods are necesary in table view
 
 #### Table Html def 
