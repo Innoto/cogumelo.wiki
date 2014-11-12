@@ -9,19 +9,20 @@ Have several very easy to implement functionalities:
  * Set command to execute over fields and relate it with any controller method
  * Export to .xls, csv and other formats.
 
-## Creating a table ##
+## Creating a table 
 To create table from cogumelo View you must declare two difefernt url and respective methos. One for display html and the other for provide table controller for data and actions.
 
-### In first place ###
+### In first place 
 * Set two urls and respective methods in your app/module
 * Autoinclude table module in view with table::autoIncludes(). This will include all styles, js and other php scripts.
 
-### table Methods ### 
+### table Methods  
+
  * static table::getTableHtml('tableId', '/tabledataurl')
 
-### TableController Methods ###
- * __construct($dataController, $postData)
- * setTabs()
+### TableController Methods 
+ * **__construct($dataController, $postData):** First parameter is a controller, second is the $_POST php variable.
+ * **setTabs($tabsCol, $tabsArray, $defaultKey):** when you use '*' as key, element with any col value will apear in this tab.
  * setSearchRefId()
  * setActionMethod()
  * setListMethodAlias()
@@ -33,7 +34,7 @@ To create table from cogumelo View you must declare two difefernt url and respec
 ### All in short example
 > both methods are necesary in table view
 
-#### Table Html def ####
+#### Table Html def 
 ```
   function tablePage(){
 
