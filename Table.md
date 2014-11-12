@@ -45,7 +45,7 @@ The ids will be used in the table declaration to reference and connect find, tab
 
 > both methods are necesary in table view
 
-#### Table Html def 
+#### Table html def 
 ```
   function tablePage(){
 
