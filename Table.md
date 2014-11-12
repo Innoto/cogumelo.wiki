@@ -12,9 +12,12 @@ Have several very easy to implement functionalities:
 ## Creating a table ##
 To create table from cogumelo View you must declare two difefernt url and respective methos. One for display html and the other for provide table controller for data and actions.
 
+### In first place ###
+* Set two urls and respective methods in your app/module
+* Autoinclude table module in view with table::autoIncludes(). This will include all styles, js and other php scripts.
+
 ### Generating table html ###
 
-...
 
 ### Table control provider ###
 
