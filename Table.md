@@ -21,18 +21,14 @@ To create table from cogumelo View you must declare two difefernt url and respec
 
 ### TableController Methods ###
  * __construct($dataController, $postData)
- * setTabs
- * setTabs
- * setTabs
- * setTabs
- * setTabs
- * setTabs
- * setTabs
- * setTabs
- * setTabs
- * setTabs
-
-
+ * setTabs()
+ * setSearchRefId()
+ * setActionMethod()
+ * setListMethodAlias()
+ * setCountMethodAlias()
+ * setCol()
+ * colRule()
+ * returnTableJson()
 
 ### All in short example
 > both methods are necesary in table view
