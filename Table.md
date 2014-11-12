@@ -26,7 +26,6 @@ To create table from cogumelo View you must declare two difefernt url and respec
 ### All in short example
 
 ```
-
 Cogumelo::load('c_view/View.php');
 common::autoIncludes();
 
@@ -38,7 +37,7 @@ class Tview extends View
   }
 
   /**
-  * Evaluar las condiciones de acceso y reportar si se puede continuar
+  * Evaluate the access conditions and report if can continue
   * @return bool : true -> Access allowed
   */
   function accessCheck() {
@@ -46,56 +45,59 @@ class Tview extends View
   }
 
   function main(){
-    /*$this->template->addClientStyles('styles/table.less');
-    $this->template->addClientScript('js/table.js');*/
+
+    // autoinclude table module
     table::autoIncludes();
-    $this->template->setTpl('paxinaTabla.tpl');
-    $this->template->assign('codigoTabla', table::getTableHtml('tview', '/tableinterfacedata') );
+
+    $this->template->setTpl('mypageForTable.tpl');
+    
+    // Call for table html passing an identificator and table Url data
+    $tableHtml = table::getTableHtml('tableId', '/tableurldata');
+
+    $this->template->assign('variableToSetTable',  $tableHtml);
     $this->template->exec();
   }
 
   function tableData() {
-
+    // autoinclude table module
     table::autoIncludes();
 
-
+    // Include and instance your data controller
     Cogumelo::load('controller/LostController.php');
     $lostControl =  new LostController();
 
-    // creamos obxecto taboa pasandolle o POST
+    // instance table controller and pass controller object and POST data
     $tabla = new TableController( $lostControl, $_POST );
 
-    // establecemos pestañas, así como o key identificativo á hora de filtrar
-    $tabla->setTabs('lostProvince', array('1'=>'A Coruña', '2'=>'Lugo', '*'=> 'Toda Galicia' ), '*');
+    // Setting tabs
+    $tabla->setTabs('status', array('1'=>'Enabled', '2'=>'Disabled', '*'=> 'All elements' ), '*');
 
 
     // set id search reference.
     $tabla->setSearchRefId('tableSearch');
 
     // set table Actions
-    $tabla->setActionMethod('Borrar', 'delete', 'deleteFromId($rowId)');
-    $tabla->setActionMethod('Mover a Lla Coruña', 'moveToAcoruna', 'updateFromArray( array($primaryKey=>$rowId,  "lostProvince"=>1) )');
-    $tabla->setActionMethod('Mover a Lugo', 'moveToLugo', 'updateFromArray( array($primaryKey=>$rowId,  "lostProvince"=>2) )');
-
+    $tabla->setActionMethod('Delete', 'delete', 'deleteFromId($rowId)');
+    $tabla->setActionMethod('Move to enabled', 'enable', 'updateFromArray( array($primaryKey=>$rowId,  "status"=>1) )');
+    $tabla->setActionMethod('Move to disabled', 'disable', 'updateFromArray( array($primaryKey=>$rowId,  "status"=>2) )');
     
 
-    // Nome das columnas
-    //$tabla->setCol('id', 'Id');
-    $tabla->setCol('lostSurname', 'Apelido');
-    $tabla->setCol('lostName', 'Nome');
-    $tabla->setCol('lostMail', 'Correo');
-    $tabla->setCol('lostProvince', 'Provincia');
-    $tabla->setCol('lostPhone', 'Teléfono');
+    // Set table columns
+    $tabla->setCol('surname', 'Surname');
+    $tabla->setCol('name', 'Name');
+    $tabla->setCol('mail', 'E-Mail');
+    $tabla->setCol('status', 'Status');
+    $tabla->setCol('phone', 'Phone');
 
-    // establecer reglas a campo concreto con expresions regulares
-    $tabla->colRule('lostProvince', '#1#', 'A Coruña');
-    $tabla->colRule('lostProvince', '#2#', 'Lugo');
+    // Set data transformation rulees (display numeric status col into string according with each values)
+    $tabla->colRule('status', '#1#', 'Enabled');
+    $tabla->colRule('status', '#2#', 'Disabled');
 
-    // imprimimos o JSON da taboa
+    // prints table JSON
     $tabla->returnTableJson();
     
 
 
-  } // function loadForm()
+  }
 }
 ```
