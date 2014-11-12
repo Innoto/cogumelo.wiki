@@ -19,32 +19,16 @@ To create table from cogumelo View you must declare two difefernt url and respec
 ### Generating table html ###
 
 
-### Table control provider ###
+### Table data provider ###
 
 ...
 
 ### All in short example
+> both methods are necesary in table view
 
+#### Table Html def ####
 ```
-Cogumelo::load('c_view/View.php');
-common::autoIncludes();
-
-class Tview extends View
-{
-
-  function __construct($base_dir){
-    parent::__construct($base_dir);
-  }
-
-  /**
-  * Evaluate the access conditions and report if can continue
-  * @return bool : true -> Access allowed
-  */
-  function accessCheck() {
-    return true;
-  }
-
-  function main(){
+  function tablePage(){
 
     // autoinclude table module
     table::autoIncludes();
@@ -58,6 +42,10 @@ class Tview extends View
     $this->template->exec();
   }
 
+```
+
+#### Table data def ####
+```
   function tableData() {
     // autoinclude table module
     table::autoIncludes();
@@ -95,9 +83,6 @@ class Tview extends View
 
     // prints table JSON
     $tabla->returnTableJson();
-    
-
-
   }
-}
+
 ```
