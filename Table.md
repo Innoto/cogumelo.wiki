@@ -16,12 +16,23 @@ To create table from cogumelo View you must declare two difefernt url and respec
 * Set two urls and respective methods in your app/module
 * Autoinclude table module in view with table::autoIncludes(). This will include all styles, js and other php scripts.
 
-### Generating table html ###
+### table Methods ### 
+ * static table::getTableHtml('tableId', '/tabledataurl')
+
+### TableController Methods ###
+ * __construct($dataController, $postData)
+ * setTabs
+ * setTabs
+ * setTabs
+ * setTabs
+ * setTabs
+ * setTabs
+ * setTabs
+ * setTabs
+ * setTabs
+ * setTabs
 
 
-### Table data provider ###
-
-...
 
 ### All in short example
 > both methods are necesary in table view
