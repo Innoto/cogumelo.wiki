@@ -25,8 +25,8 @@ To create table from cogumelo View you must declare two difefernt url and respec
 
 ### All in short example
 
-'''
-<?php
+```
+
 Cogumelo::load('c_view/View.php');
 common::autoIncludes();
 
@@ -98,5 +98,4 @@ class Tview extends View
 
   } // function loadForm()
 }
-
-'''
+```
