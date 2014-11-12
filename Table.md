@@ -1,0 +1,13 @@
+Table módule provides a table utility, ideal for admin side purposes. It allows acces to the Data controller and manage the data of your application. 
+
+Have several very easy to implement functionalities:
+ * Break down data into different sections acording a col value
+ * Sort by col values
+ * Transform data of rows acording regular expressions
+ * Search 
+ * Advanced filtering
+ * Set command to execute over fields and relate it with any controller method
+ * Export to .xls, csv and other formats.
+
+## Creating a table ##
+
