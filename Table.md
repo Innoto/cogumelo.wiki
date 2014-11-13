@@ -29,6 +29,7 @@ To create table from cogumelo View you must declare two difefernt url and respec
  * **setCountMethodAlias($name):** count method in data Controller. default method is 'listCount'
  * **setCol($colId, $visibleColName):**
  * **colRule($colId, $regexp):**
+ * ** setExportController($id, $name, $controller):** Set controller name to export data
  * **returnTableJson():** Finish table execution and return data to client table
 
 ### All in short example
