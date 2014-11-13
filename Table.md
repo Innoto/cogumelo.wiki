@@ -21,7 +21,7 @@ To create table from cogumelo View you must declare two difefernt url and respec
  * static table::getTableHtml('tableId', '/tabledataurl')
 
 ### TableController Methods 
- * **__construct($dataController, $postData):** First parameter is a controller, second is the $_POST php variable.
+ * **__construct( $dataController ):** First parameter is a controller, second is the $_POST php variable.
  * **setTabs($voFilterId, $tabsArray, $defaultTab):** when you use '*' as key, element with any col value will apear in this tab.
  * **setSearchRefId($voFilterId):** Search id in VO filters array
  * **setActionMethod($visibleActionName, $actionId, $methodString):** Will add an action to table actions list. 3rd parameter must be a controller method, por example, the string 'deleteFromId($rowId)'. Available variables are $rowId (each row primary key value) and $primarikey (the id of primary key row in VO).
@@ -74,8 +74,8 @@ The ids will be used in the table declaration to reference and connect find, tab
     Cogumelo::load('controller/LostController.php');
     $lostControl =  new LostController();
 
-    // instance table controller and pass controller object and POST data
-    $tabla = new TableController( $lostControl, $_POST );
+    // instance table controller and pass dataController
+    $tabla = new TableController( $lostControl );
 
     // Setting tabs
     $tabla->setTabs('status', array('1'=>'Enabled', '2'=>'Disabled', '*'=> 'All elements' ), '*');
