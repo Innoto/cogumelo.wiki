@@ -30,7 +30,7 @@ To create table from cogumelo View you must declare two difefernt url and respec
  * **setCol($colId, $visibleColName):**
  * **colRule($colId, $regexp):**
  * ** setExportController($id, $name, $controller):** Set controller name to export data
- * **returnTableJson():** Finish table execution and return data to client table
+ * **exec():** Finish table execution and return data
 
 ### All in short example
 To define tabs, search and filters, you have to define each in one key into the modelVO::filters attribute like this
@@ -104,8 +104,8 @@ The ids will be used in the table declaration to reference and connect find, tab
     $tabla->colRule('status', '#1#', 'Enabled');
     $tabla->colRule('status', '#2#', 'Disabled');
 
-    // prints table JSON
-    $tabla->returnTableJson();
+    // exec table
+    $tabla->exec();
   }
 
 ```
