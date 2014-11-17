@@ -27,6 +27,8 @@ To create table from cogumelo View you must declare two difefernt url and respec
  * **setActionMethod($visibleActionName, $actionId, $methodString):** Will add an action to table actions list. 3rd parameter must be a controller method, por example, the string 'deleteFromId($rowId)'. Available variables are $rowId (each row primary key value) and $primarikey (the id of primary key row in VO).
  * **setListMethodAlias($name):** list method in data Controller. default method is 'listItems'
  * **setCountMethodAlias($name):** count method in data Controller. default method is 'listCount'
+ * **setEachRowUrl('"urlchain/".$rowId'):** Url for each row. Variable must be a php chain composition that includes the $rowId variable.
+ * **setNewItemUrl($url):** Url for new table ittem
  * **setCol($colId, $visibleColName):**
  * **colRule($colId, $regexp):**
  * ** setExportController($id, $name, $controller):** Set controller name to export data
@@ -92,6 +94,10 @@ The ids will be used in the table declaration to reference and connect find, tab
     $tabla->setActionMethod('Delete', 'delete', 'deleteFromId($rowId)');
     $tabla->setActionMethod('Move to enabled', 'enable', 'updateFromArray( array($primaryKey=>$rowId,  "status"=>1) )');
     $tabla->setActionMethod('Move to disabled', 'disable', 'updateFromArray( array($primaryKey=>$rowId,  "status"=>2) )');
+
+    // set Urls
+    $tabla->setEachRowUrl('"/tablaformulario/".$rowId');
+    $tabla->setNewItemUrl('/tablanuevo/');
 
     // Set table columns
     $tabla->setCol('surname', 'Surname');
