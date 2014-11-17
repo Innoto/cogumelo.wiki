@@ -31,7 +31,7 @@ To create table from cogumelo View you must declare two difefernt url and respec
  * **setNewItemUrl($url):** Url for new table ittem
  * **setCol($colId, $visibleColName):**
  * **colRule($colId, $regexp):**
- * ** setExportController($id, $name, $controller):** Set controller name to export data
+ * **setExportController($id, $name, $controller):** Set controller name to export data
  * **exec():** Finish table execution and return data
 
 ### All in short example
