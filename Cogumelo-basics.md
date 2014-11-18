@@ -22,6 +22,7 @@ class Cogumelo extends CogumeloClass
 ## Module
 ### module definition
 > All modules allways extends from Module abstract object.
+
 ```
 class user extends Module
 {
