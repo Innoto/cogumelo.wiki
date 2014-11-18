@@ -14,37 +14,37 @@ Here is a simple Value Object example. File must be created into **application/c
 ```
 Cogumelo::load('c_model/VO');
 
-class UseradminVO extends VO
-{       
-  static $tableName = 'useradmin';
+class UserVO extends VO
+{
+  static $tableName = 'user';
   static $cols = array(
     'id' => array(
-      'type'=>'INT', 
-      'primarykey'=>true,
-      'autoincrement'=>true
+      'type' => 'INT',
+      'primarykey' => true,
+      'autoincrement' => true
     ),
     'login' => array(
-      'name' => 'Alias', 
-      'type'=>'CHAR', 
-      'size'=>10
+      'name' => 'Login',
+      'type' => 'CHAR',
+      'size' => '10',
+      'unique' => true
     ),
-    'passwd'=> array(
-      'name' => 'Contraseña', 
-      'type'=>'CHAR',
-      'size' => '30'
+    'email'=> array(
+      'name' => 'Email',
+      'type' => 'CHAR',
+      'size' => '50'
     ),
-    'name'=> array(
-      'name' => 'Nombre', 
-      'type'=>'CHAR', 
-      'size'=>50
+    'avatar'=> array(
+      'desc' => 'File',
+      'type'=>'FOREIGN',
+      'vo' => 'FiledataVO',
+      'key' => 'id'
+    ),
+    'timeCreateUser' => array(
+      'name' => 'Fechas de creación',
+      'type' => 'DATETIME'
     )
   );
-
-  function __construct($datarray = array())
-  {
-    parent::__construct($datarray);
-  }
-}
 ```
 
 ### <a name="db_tables_devel"/> View and auto-generate db tables
