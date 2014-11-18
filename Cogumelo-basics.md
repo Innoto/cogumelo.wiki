@@ -31,7 +31,7 @@ Main rule about cogumelo modules is the priority including files, for example:
 When have 2 identical relative paths, **second path, allways will have priority over the first.**
 
 ### module definition
-> All modules allways extends from Module abstract object.
+> All modules allways extends from Module abstract object, for example this **user.php** file
 
 ```
 class user extends Module
@@ -57,5 +57,6 @@ class user extends Module
   }
 }
 ```
-### using modules (from app or core)
-
+### Using module
+To use a module **from app or core**, you have to include it into setup $C_ENABLED_MODULES array. This will include the **modulename/modulename.php** file.
+If you want to define urls in this module, you have to add it too into C_INDEX_MODULES 
