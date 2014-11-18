@@ -20,6 +20,16 @@ class Cogumelo extends CogumeloClass
 
 ```
 ## Module
+Modules are defined into:
+ * **Framework core:** cogumelo/c_modules/
+ * **Your application:** yourapp/c_app/modules/
+
+Main rule about cogumelo modules is the priority including files, for example:
+ * cogumelo/c_modules/**anymodule/anyfolder/hello.php**
+ * yourapp/c_app/modules/**anymodule/anyfolder/hello.php**
+
+When have 2 identical relative paths **second path, allways will have priority over the first.**
+
 ### module definition
 > All modules allways extends from Module abstract object.
 
