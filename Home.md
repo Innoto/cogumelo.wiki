@@ -14,9 +14,9 @@
 - [Setting up conf variables](wiki/Setting-up-conf-variables)
 
 #### [Starting your app] (wiki/Cogumelo-basics)
-- [App](wiki/Cogumelo-basics)
-- [Module](wiki/Cogumelo-basics)
- - [Using existent modules] ()
+- [App](wiki/Cogumelo-basics#wiki-app)
+- [Module](wiki/Cogumelo-basics#wiki-module)
+ - [Using Module](wiki/Cogumelo-basics#wiki-using-module)
 
 #### [Dependences and Includes] (wiki/Dependences-and-includes)
 - [Define vendor libraries](wiki/Dependences-and-includes)
