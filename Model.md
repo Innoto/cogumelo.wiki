@@ -12,39 +12,50 @@
 
 Here is a simple Value Object example. File must be created into **application/c_app/classes/model/** with name **nameVO.inc**
 ```
-Cogumelo::load('c_model/VO');
+Cogumelo::load('coreModel/VO.php');
 
-class UserVO extends VO
+define("ROLE_SUPERADMIN", "10");
+define("ROLE_USER", "11");
+
+class RoleVO extends VO
 {
-  static $tableName = 'user';
+  static $tableName = 'role';
   static $cols = array(
     'id' => array(
       'type' => 'INT',
       'primarykey' => true,
       'autoincrement' => true
     ),
-    'login' => array(
-      'name' => 'Login',
+    'name' => array(
+      'name' => 'Name',
       'type' => 'CHAR',
-      'size' => '10',
-      'unique' => true
+      'size' => '10'
     ),
-    'email'=> array(
-      'name' => 'Email',
-      'type' => 'CHAR',
-      'size' => '50'
+    'description'=> array(
+      'name' => 'Descripción',
+      'type' => 'TEXT',
+      'size' => '300'
     ),
     'avatar'=> array(
       'desc' => 'File',
       'type'=>'FOREIGN',
       'vo' => 'FiledataVO',
       'key' => 'id'
-    ),
-    'timeCreateUser' => array(
-      'name' => 'Fechas de creación',
-      'type' => 'DATETIME'
     )
   );
+
+  static $insertValues = array(
+    array('name' => 'superAdmin', 'description' => 'SuperAdmin'),
+    array('name' => 'user', 'description' => 'User'),
+  );
+
+  function __construct($datarray = array())
+  {
+    parent::__construct($datarray);
+  }
+
+}
+
 ```
 
 ### <a name="db_tables_devel"/> View and auto-generate db tables
