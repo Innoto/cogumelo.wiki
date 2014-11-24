@@ -99,6 +99,12 @@ will compile and print template.
 ```
 $this->template->exec(); 
 ```
+#### execToString
+will compile and return html string.
+```
+$pageHtml = $this->template->execToString(); 
+```
+
 
 #### Including css or js in template
 Once you've asign the css and js, includes will be into variables ```{$css_includes}``` and ```{$js_includes}```
