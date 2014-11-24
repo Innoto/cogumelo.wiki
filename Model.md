@@ -14,8 +14,6 @@ Here is a simple Value Object example. File must be created into **application/c
 ```
 Cogumelo::load('coreModel/VO.php');
 
-define("ROLE_SUPERADMIN", "10");
-define("ROLE_USER", "11");
 
 class RoleVO extends VO
 {
