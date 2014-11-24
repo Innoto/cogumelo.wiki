@@ -60,6 +60,11 @@ class user extends Module
     $this->addUrlPatterns( '#^'.MOD_USER_URL_DIR.'/registerform$#', 'view:UserView::registerForm' );
     $this->addUrlPatterns( '#^'.MOD_USER_URL_DIR.'/sendregisterform$#', 'view:UserView::sendRegisterForm' );
   }
+
+  // actions to do when execute initModules option of cogumelo script
+  static function moduleRc() {
+  }
+
 }
 ```
 ### Using module
