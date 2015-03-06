@@ -61,7 +61,9 @@ class RoleVO extends VO
 Once you have this VO declared, you can enter into devel page to preview SQL tables on DataBase. [Learn how to activate devel module](#wiki-devel_module)
 
 Create your database and tables using the [Cogumelo shell script](#cogumelo-shell-script)
-![Model devel]((https://cloud.githubusercontent.com/assets/4938295/6524142/d5dd5b46-c3f6-11e4-8801-ab9901532a99.png)
+
+![Model devel](https://cloud.githubusercontent.com/assets/4938295/6524142/d5dd5b46-c3f6-11e4-8801-ab9901532a99.png)
+
 ### <a name="dao"/> Data Access Object (DAO)
 
 In this case, we explain how to work DAO with Mysql. The file is named UseradminMysqlDAO.inc into folder **application/c_app/classes/model/mysql/** Includes the most common methods already declared. You only need to declare filters and VO object.
