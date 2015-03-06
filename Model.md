@@ -62,7 +62,7 @@ Once you have this VO declared, you can enter into devel page to preview SQL tab
 
 Create your database and tables using the [Cogumelo shell script](#cogumelo-shell-script)
 
-![sql devel](https://cloud.githubusercontent.com/assets/4938295/3401059/cdf3e1f6-fd4b-11e3-882b-0423edd23b98.png)
+![sql devel]((https://cloud.githubusercontent.com/assets/4938295/6524142/d5dd5b46-c3f6-11e4-8801-ab9901532a99.png)
 
 ### <a name="dao"/> Data Access Object (DAO)
 
