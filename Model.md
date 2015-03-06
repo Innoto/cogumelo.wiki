@@ -1,58 +1,54 @@
 ### Index
-- [Value objects(VO)](#wiki-value_objects)
-- [Generating db tables on devel](#wiki-db_tables_devel)
-- [Data controllers](#wiki-data_controllers)
-- [Data Access Object(DAO)](#wiki-dao)
-- [Result Object (DAOResult)](#-daoresult-object)
-- [How to use data](#wiki-how-to-use)
-- [Configuring query cache with memcached](#wiki-cache)
 
+### <a name="value_objects"/> Model object 
 
-### <a name="value_objects"/> Value objects (VO)
-
-Here is a simple Value Object example. File must be created into **application/c_app/classes/model/** with name **nameVO.inc**
+Here is a simple Value Object example. File must be created into **application/c_app/classes/model/** with name **mymodelModel.php**
 ```
 Cogumelo::load('coreModel/VO.php');
+Cogumelo::load('coreModel/Model.php');
 
 
-class RoleVO extends VO
+
+class  MymodelModel extends Model
 {
-  static $tableName = 'role';
+
+  static $tableName = 'my_model';
   static $cols = array(
+    // this is an Integer with primary key and auto increment
     'id' => array(
       'type' => 'INT',
       'primarykey' => true,
       'autoincrement' => true
     ),
-    'name' => array(
-      'name' => 'Name',
+    // a unique CHAR(30)
+    'login' => array(
       'type' => 'CHAR',
-      'size' => '10'
+      'size' => '30',
+      'unique' => true
     ),
-    'description'=> array(
-      'name' => 'Descripción',
-      'type' => 'TEXT',
-      'size' => '300'
+    // VARCHAR(200)
+    'name'=> array(
+      'type'=>'VARCHAR',
+      'size' => '200'
     ),
-    'avatar'=> array(
-      'desc' => 'File',
+    'photo' => array(
       'type'=>'FOREIGN',
-      'vo' => 'FiledataVO',
+      'vo' => 'ImageModel',
       'key' => 'id'
     )
   );
 
-  static $insertValues = array(
-    array('name' => 'superAdmin', 'description' => 'SuperAdmin'),
-    array('name' => 'user', 'description' => 'User'),
-  );
+  // the filters
+  var $filters = array(
+      'find' => "UPPER(login)  LIKE CONCAT('%',UPPER(?),'%') OR UPPER(name) LIKE CONCAT('%', UPPER(?), '%')"
+    );
 
-  function __construct($datarray = array())
-  {
-    parent::__construct($datarray);
+  // the constructor (remember include two parameters or will fail relationships)
+  function __construct( $datarray= array(), $otherRelObj = false ) {
+    parent::__construct( $datarray, $otherRelObj );
   }
-
 }
+
 
 ```
 
