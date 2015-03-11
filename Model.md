@@ -1,6 +1,6 @@
 ### Index
 
-### <a name="value_objects"/> Model object 
+### <a name="model_object"/> Model object 
 
 Here is a simple Value Object example. File must be created into **application/c_app/classes/model/** with name **mymodelModel.php**
 ```
@@ -48,9 +48,37 @@ class  MymodelModel extends Model
     parent::__construct( $datarray, $otherRelObj );
   }
 }
-
-
 ```
+#### <a name="model_object_options"/> Model object column attributes
+- 'primarykey'
+- 'autoincrement' true sets autoincrement to the column
+- 'size' in case of CHAR and VARCHAR
+- 'unique' true sets unique this column
+- 'type' attribute defines the type of column:
+ * INT 
+ * BIGINT
+ * FLOAT
+ * DATETIME
+ * TIMESTAMP
+ * BOOLEAN
+ * CHAR
+ * VARCHAR
+ * TEXT
+ * LONGTEXT
+ * GEOMETRY  //SIG
+    + POINT //SIG
+    + LINESTRING //SIG
+    + POLYGON //SIG
+    + MULTIPOINT //SIG
+    + MULTILINESTRING //SIG
+    + MULTIPOLYGON //SIG
+    + GEOMETRYCOLLECTION //SIG
+ * FOREIGN (We have to define too the other Model and foreign key )
+    + 'vo' attribute have to be assigned  the name of data Model
+    + 'key' key of the model
+
+
+
 
 ### <a name="db_tables_devel"/> View and auto-generate db tables
 
