@@ -31,6 +31,7 @@ class  MymodelModel extends Model
       'type'=>'VARCHAR',
       'size' => '200'
     ),
+    // Foreign key reference
     'photo' => array(
       'type'=>'FOREIGN',
       'vo' => 'ImageModel',
@@ -76,8 +77,6 @@ class  MymodelModel extends Model
  * FOREIGN (We have to define too the other Model and foreign key )
     + 'vo' attribute have to be assigned  the name of data Model
     + 'key' key of the model
-
-
 
 
 ### <a name="db_tables_devel"/> View and auto-generate db tables
