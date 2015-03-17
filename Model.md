@@ -89,7 +89,7 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 
 ### <a name="daoresult"/> DAOResult Object
 
-The DAOResult is the object that returns the *Model::listItems()* method
+The DAOResult is the object that returns the **Model::listItems()** method
 
 Provides the tipical methods to fetch or dump data after a query.
 
