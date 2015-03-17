@@ -87,6 +87,19 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 
 ![Model devel](https://cloud.githubusercontent.com/assets/4938295/6524142/d5dd5b46-c3f6-11e4-8801-ab9901532a99.png)
 
+### <a name="daoresult"/> DAOResult Object
+
+The DAOResult is the object that allows to controll the DB pointer from any sheet of the Framework, like controllers or views. After look-like ListItems() methods.
+
+Provides the tipical methods to fetch or dump data after a query.
+
+* fetch() move pointer to the next query result element and return VO
+* fetchAll() return the complete result array of VO's
+* count() how match elements have to list in the result (isn't the same of the data controll count() method)
+* resetFetch() resets the pointer again to the first element.
+* fetchAllRAW() the same of fetchAll(), but data cames raw instead into VO's
+
+
 ### <a name="how-to-use"/> How to use data
 The way to use use this model, is from the [data controllers](controller#wiki-data_controllers) 
 
