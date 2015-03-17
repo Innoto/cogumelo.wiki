@@ -89,7 +89,7 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 
 ### <a name="daoresult"/> DAOResult Object
 
-The DAOResult is the object that allows to controll the DB pointer from any sheet of the Framework, like controllers or views. After look-like ListItems() methods.
+The DAOResult is the object that returns the *Model::listItems()* method
 
 Provides the tipical methods to fetch or dump data after a query.
 
