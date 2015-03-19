@@ -23,6 +23,7 @@ To create table from cogumelo View you must declare two difefernt url and respec
 ### TableController Methods 
  * **__construct( $dataController ):** parameter is a data controller.
  * **setTabs($voFilterId, $tabsArray, $defaultTab):** when you use '*' as key, element with any col value will apear in this tab.
+ * **setInternalFilters(array $internalFilters):** Set default query filters. Filters that never change.
  * **setSearchRefId($voFilterId):** Search id in VO filters array
  * **setActionMethod($visibleActionName, $actionId, $methodString):** Will add an action to table actions list. 3rd parameter must be a controller method, por example, the string 'deleteFromId($rowId)'. Available variables are $rowId (each row primary key value) and $primarikey (the id of primary key row in VO).
  * **setListMethodAlias($name):** list method in data Controller. default method is 'listItems'
