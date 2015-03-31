@@ -90,21 +90,21 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 
 ### <a name="methods"/> Model methods
 
-##### Model::setter
+##### Model::setter($key, $value)
 
-##### Model::getter
+##### Model::getter($key)
 
-##### Model::setterDependence
+##### Model::setterDependence($key, $model)
 
-##### Model::getterDependence
+##### Model::getterDependence($key)
 
-##### Model::listItems
+##### Model::listItems($parameters)
 
-##### Model::listCount
+##### Model::listCount($parameters)
 
-##### Model::save
+##### Model::save($parameters)
 
-##### Model::delete
+##### Model::delete($parameters)
 
 
 
