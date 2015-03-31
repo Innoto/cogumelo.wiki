@@ -89,7 +89,7 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 
 
 ### <a name="methods"/> Model methods
-
+#### Value methods
 ##### Model::setter($key, $value)
 
 ##### Model::getter($key)
@@ -97,6 +97,8 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 ##### Model::setterDependence($key, $model)
 
 ##### Model::getterDependence($key)
+
+#### Data control methods
 
 ##### Model::listItems($parameters)
 
