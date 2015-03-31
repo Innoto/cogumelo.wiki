@@ -87,6 +87,27 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 
 ![Model devel](https://cloud.githubusercontent.com/assets/4938295/6524142/d5dd5b46-c3f6-11e4-8801-ab9901532a99.png)
 
+
+### <a name="methods"/> Model methods
+
+#### Model::setter
+
+#### Model::getter
+
+#### Model::setterDependence
+
+#### Model::getterDependence
+
+#### Model::listItems
+
+#### Model::listCount
+
+#### Model::save
+
+#### Model::delete
+
+
+
 ### <a name="daoresult"/> DAOResult Object
 
 The DAOResult is the object that returns the **Model::listItems()** method
