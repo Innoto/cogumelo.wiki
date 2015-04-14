@@ -111,13 +111,13 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 
 ### <a name="internationalization"/> Internationalization
 When we have a key that have to be internationalizated, we can define it into model at this way
-'''
+```
     'description'=> array(
       'type' => 'TEXT',
       'size' => '300',
       'multilang' => true
     ),
-'''
+```
 
 
 ### <a name="daoresult"/> DAOResult Object
