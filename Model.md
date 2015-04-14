@@ -90,9 +90,9 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 
 ### <a name="methods"/> Model methods
 #### Value methods
-##### Model::setter($key, $value)
+##### Model::setter($key, $value, $lang = false)
 
-##### Model::getter($key)
+##### Model::getter($key, $lang)
 
 ##### Model::setterDependence($key, $model)
 
@@ -118,6 +118,9 @@ When we have a key that have to be internationalizated, we can define it into mo
       'multilang' => true
     ),
 ```
+The model will create one key for each language defined in LANG_AVAILABLE (configuration). In this case (description_es, description_en and description_en).
+
+When you use getter and setter, you can specify the lang variable. If you doesn't set this lang var, it asumes LANG_DEFAULT (conf) value.
 
 
 ### <a name="daoresult"/> DAOResult Object
