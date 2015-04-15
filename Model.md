@@ -122,6 +122,8 @@ The model will create one key for each language defined in LANG_AVAILABLE (confi
 
 When you use getter and setter, you can specify the lang variable. If you doesn't set this lang var, it asumes LANG_DEFAULT (conf) value.
 
+NOTICE: You can't set a foreing key column as multilanguaje
+
 
 ### <a name="daoresult"/> DAOResult Object
 
