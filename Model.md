@@ -40,7 +40,7 @@ class  MymodelModel extends Model
   );
 
   // the filters
-  var $filters = array(
+  static $extraFilters = array(
       'find' => "UPPER(login)  LIKE CONCAT('%',UPPER(?),'%') OR UPPER(name) LIKE CONCAT('%', UPPER(?), '%')"
     );
 
