@@ -98,6 +98,8 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 
 ##### Model::getterDependence($key)
 
+##### Model::getAllData($lang = false)
+
 #### Data control methods
 
 ##### Model::listItems($parameters)
@@ -108,7 +110,6 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 
 ##### Model::delete($parameters)
 
-##### Model::getAllData($lang = false)
 
 #### <a name="parameters"/> The $parameters attribute
 ```
