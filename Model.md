@@ -109,6 +109,19 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 ##### Model::delete($parameters)
 
 
+#### <a name="parameters"/> $parameters
+```
+array(
+        'filters' => false, // array()
+        'range' => false, // array( From, To)
+        'order' => false, //array('idOrder'=>-1) "1 DESC or -1 ASC"
+        'fields' => false, // array()
+        'joinType' => 'LEFT',
+        'affectsDependences' => false, // array('anyModel', 'anyOtherModel')
+        'cache' => false // cache with memcached
+)
+```
+
 ### <a name="internationalization"/> Internationalization
 When we have a key that have to be internationalizated, we can define it into model at this way
 ```
