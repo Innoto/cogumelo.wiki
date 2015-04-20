@@ -109,7 +109,7 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 ##### Model::delete($parameters)
 
 
-#### <a name="parameters"/> $parameters
+#### <a name="parameters"/> The $parameters attribute
 ```
 array(
         'filters' => false, // array()
