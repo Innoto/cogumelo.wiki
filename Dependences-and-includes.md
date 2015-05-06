@@ -76,13 +76,13 @@ public $dependences = array(
 	 "id" =>"jquery-ui",
 	 "params" => array("jquery-ui"),
 	 "installer" => "bower",
-	 "includes" => array("jquery-ui.js", "themes/smoothness/jquery-ui.css")
+	 "includes" => array("jquery-ui.js", "themes/smoothness/jquery-ui.css"),
+	 "autoinclude" => false
 	),
 	array(
 	 "id" =>"less",
 	 "params" => array("less"),
-	 "installer" => "bower",
-	 "includes" => array("dist/less-1.7.5.min.js")
+	 "installer" => "bower"
 	),
 	array(
 	 "id" => "bootstrap",
@@ -101,8 +101,7 @@ public $dependences = array(
 	 "id" => "sqlFormatter",
 	 "params" => array("jdorn/sql-formatter", "1.3.*@dev"),
 	 "installer" => "composer",
-	 "includes" => array("lib/SqlFormatter.php"),
-	 "autoinclude" => false
+	 "includes" => array("lib/SqlFormatter.php")
 	)
 );
 
