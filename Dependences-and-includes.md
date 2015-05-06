@@ -102,7 +102,7 @@ public $dependences = array(
 	 "params" => array("jdorn/sql-formatter", "1.3.*@dev"),
 	 "installer" => "composer",
 	 "includes" => array("lib/SqlFormatter.php"),
-         "autoinclude" => false
+	 "autoinclude" => false
 	)
 );
 
