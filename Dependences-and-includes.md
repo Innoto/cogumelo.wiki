@@ -6,7 +6,7 @@ When you're working in a project, you have multiple library sources. First, you 
 ```
 Cogumelo::load('controllers/placesController');
 ```
-**Including core classes:** for example, including the file "core/c_classes/c_controller/DataController?.inc"
+**Including core classes:** for example, including the file "core/c_classes/c_controller/DataController.inc"
 ```
 Cogumelo::load('c_controller/DataController');
 ```
