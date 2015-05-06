@@ -101,7 +101,8 @@ public $dependences = array(
 	 "id" => "sqlFormatter",
 	 "params" => array("jdorn/sql-formatter", "1.3.*@dev"),
 	 "installer" => "composer",
-	 "includes" => array("lib/SqlFormatter.php")
+	 "includes" => array("lib/SqlFormatter.php"),
+         "autoinclude" => false
 	)
 );
 
@@ -112,6 +113,8 @@ Each dependence has its attributes:
 
 * "params": indicate both bower as composer for the installation parameters in the case of 'Bower' in the array of params is only necessary to put a STRING with the parameters of the discharge. In the case of 'Composer' is necessary to put in a String array with "vendor/package" and another with the version.
 
-* "installer": Indicate if the installer is bower or composer.
+* "installer": Indicate if the installer is bower, composer or manual.
 
-* "includes": We indicate the URLs of the files to include the dependencies installed.
+* "includes": (Opcional) We indicate the URLs of the files to include the dependencies installed. Si no se indica este parámetro, no se realizará una carga automática de ningún fichero cuando se realice un "autoload"
+
+* "autoinclude": (Opcional) Permite indicar si queremos o no que "autoload" cargue lo que indicamos en "includes"
