@@ -111,7 +111,7 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 ##### Model::delete($parameters)
 
 ##### Model::getCols( $realCols = false ) 
- if $realCols is true, get real col names, including lang variants
+ * if $realCols is true, get real col names, including lang variants
 
 
 #### <a name="parameters"/> The $parameters attribute
