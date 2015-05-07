@@ -110,6 +110,7 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 
 ##### Model::delete($parameters)
 
+##### Model::getCols( $realCols = false )
 
 #### <a name="parameters"/> The $parameters attribute
 ```
