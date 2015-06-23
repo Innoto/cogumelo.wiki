@@ -29,7 +29,8 @@ class  MymodelModel extends Model
     // VARCHAR(200)
     'name'=> array(
       'type'=>'VARCHAR',
-      'size' => '200'
+      'size' => '200',
+      'default' => 'Default Name'
     ),
     // Foreign key reference
     'photo' => array(
