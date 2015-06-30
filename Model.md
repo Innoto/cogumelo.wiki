@@ -114,6 +114,10 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 ##### Model::getCols( $realCols = false ) 
  * when $realCols is true, get real col names, including lang variants
 
+##### Model::transactionStart()
+##### Model::transactionCommit()
+##### Model::transactionRollback()
+
 
 #### <a name="parameters"/> The $parameters attribute
 ```
