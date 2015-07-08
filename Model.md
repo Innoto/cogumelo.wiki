@@ -97,7 +97,7 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 
 ##### Model::setterDependence($key, $model)
 
-##### Model::getterDependence($key)
+##### Model::getterDependence($key, $modelName)
 
 ##### Model::getAllData($lang = false)
 
