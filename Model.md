@@ -99,7 +99,7 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 
 ##### Model::getterDependence($key, $modelName)
 
-##### Model::getAllData($lang = false)
+##### Model::getAllData(['raw'|'onlydata'|'plainjson'])  Default is 'raw'
 
 #### Data control methods
 
