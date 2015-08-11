@@ -87,12 +87,12 @@ $this->template->setTpl("cousadmin.tpl", "testmodule");
 #### addJs
 Add js to list. Second parameter is optional, used when reference js from module.
 ```
-$this->template->addJs('lib/cogumelo.table.js', 'client');
+$this->template->addClientScript('js/cogumelo.table.js', 'client');
 ```
 #### addCss
 Add css to list. Second parameter is optional, used when reference css from module.
 ```
-$this->template->addCss('css/cogumelo.table.css', 'client');
+$this->template->addClientStyle('styles/cogumelo.table.css', 'client');
 ```
 #### exec
 will compile and print template.
