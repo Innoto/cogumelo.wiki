@@ -23,7 +23,7 @@ To create table from cogumelo View you must declare two difefernt url and respec
 ### TableController Methods 
  * **__construct( $dataController ):** parameter is a data controller.
  * **setTabs($voFilterId, $tabsArray, $defaultTab):** when you use '*' as key, element with any col value will apear in this tab.
- * **setDefaultFilters(array $internalFilters):** Set default query filters. Filters that never change.
+ * **setDefaultFilters(array $internalFilters):** Set default query filters values. Filter values that never change in table execution.
  * **setAffectsDependences( array $models ):** Model 'AffectsDependences' Parameter
  * **setJoinType( string $joinType):** in case of set AffectsDependences set join type, for example 'INNER'
  * **setSearchRefId($voFilterId):** Search id in VO filters array
