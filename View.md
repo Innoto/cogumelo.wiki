@@ -92,7 +92,7 @@ $this->template->addClientScript('js/cogumelo.table.js', 'client');
 #### addCss
 Add css to list. Second parameter is optional, used when reference css from module.
 ```
-$this->template->addClientStyle('styles/cogumelo.table.css', 'client');
+$this->template->addClientStyles('styles/cogumelo.table.css', 'client');
 ```
 #### exec
 will compile and print template.
