@@ -1,5 +1,16 @@
 ##Filedata image server
 
+### Formatos de PERFIL
+
+  '**profileName**' => array(
+    '**width**' => _{**pxWidth**}_,
+    '**height**' => _{**pxWeight**}_
+  )
+  Parámetros opcionales:
+    '**cut**' - default: true
+    '**enlarge**' - default: true
+
+
 ### Formatos de URL
 
 Para cargar la imagen según un perfil:
