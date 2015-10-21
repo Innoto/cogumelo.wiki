@@ -2,13 +2,13 @@
 
 ### Formatos de PERFIL
 
-  '**profileName**' => array(
-    '**width**' => _{**pxWidth**}_,
-    '**height**' => _{**pxWeight**}_
-  )
-  Parámetros opcionales:
-    '**cut**' - default: true
-    '**enlarge**' - default: true
+'**profileName**' => array(
+  '**width**' => _{**pxWidth**}_,
+  '**height**' => _{**pxWeight**}_
+)
+Parámetros opcionales:
+  '**cut**' - default: true
+  '**enlarge**' - default: true
 
 
 ### Formatos de URL
