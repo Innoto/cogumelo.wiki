@@ -5,8 +5,8 @@
 Los perfiles se declaran en el fichero de configuración 'filedataImageProfiles.php'
 
 `'**profileName**' => array(`
-  `'**width**' => _{**pxWidth**}_,`
-  `'**height**' => _{**pxWeight**}_`
+`  '**width**' => _{**pxWidth**}_,`
+`  '**height**' => _{**pxWeight**}_`
 `)`
 
 Parámetros opcionales:
