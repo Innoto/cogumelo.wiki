@@ -10,8 +10,8 @@ Los perfiles se declaran en el fichero de configuración 'filedataImageProfiles.
     )
 
 Parámetros opcionales:
-*. '**cut**' - default: true
-*. '**enlarge**' - default: true
+* '**cut**' - default: true
+* '**enlarge**' - default: true
 
 
 ### Formatos de URL
