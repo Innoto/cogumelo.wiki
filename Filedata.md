@@ -1,6 +1,6 @@
 ##Filedata image server
 
-### Formatos de PERFIL
+### Definición de PERFIL
 
 Los perfiles se declaran en el fichero de configuración 'filedataImageProfiles.php'
 
