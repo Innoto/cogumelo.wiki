@@ -4,7 +4,7 @@
 
 Para cargar la imagen según un perfil:
 
-1. /cgmlImg/{filedataId}/{profileName}/{fileName}.{fileExt}
+1. **/cgmlImg/{_filedataId_}/{_profileName_}/{_fileName_}.{_fileExt_}**
 2. /cgmlImg/{filedataId}/{profileName}/{filedataId}.{fileExt}
 3. /cgmlImg/{filedataId}/{profileName}[/.*]  _(realiza un redirect al caso 1)_
 
