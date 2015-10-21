@@ -6,7 +6,7 @@ Los perfiles se declaran en el fichero de configuración 'filedataImageProfiles.
 
     'profileName' => array(
       'width' => pxWidth,
-      'height' => pxWeight
+      'height' => pxHeight
     )
 
 Parámetros opcionales:
