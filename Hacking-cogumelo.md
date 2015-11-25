@@ -117,12 +117,12 @@
 * "Floats e clearfix
 
 * Hai que ter un clearfix para usar cos elementos con float nos que sexa posible.
-* .clearfix:before,
-* .clearfix:after {
-*   display: table;
-*   content: """";
-* }
-* .clearfix:after { clear: both; }"
+` .clearfix:before,`
+ `.clearfix:after {`
+   `display: table;`
+   `content: """";`
+ `}`
+ `.clearfix:after { clear: both; }"`
 * Declarar sempre type nos <button>
 * IE9 ou anteriores non soportan mais de 4,096 selectores por css nin máis de 31 css ou <style></style>
 * Usar width: 100%; en bloques absolute ou fixed é o mesmo que left: 0; e right: 0; Escoller un e non mesturar ;-)
