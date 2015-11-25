@@ -29,6 +29,38 @@
 * Nome en plural en caso de arrays
 * Os TAGs HTML e atributos HTML ou css sempre en minúsculas
 
+## PHP
+* Usar apertura completa: <?php ... ?>
+* "Cabeceira de funcións/métodos
+* /**
+*  * Descrición cortiña.
+*  * @param TYPE $paramName The parameters that receives a function
+*  * @return TYPE O que a funcion devolve
+*  * @global TYPE $globalVarName
+*  */
+* TYPE: int, string, bool, array, ..., ou ""mixed"""
+* Comparacións con === e !==
+* Usar isset($var) ou !empty($var) en lugar de if($var)
+
+## JS
+* cogumelo.js: Variables, constantes e métodos Cogumelo
+* "http://en.wikipedia.org/wiki/JSDoc
+* http://usejsdoc.org/
+* http://www.2ality.com/2011/08/jsdoc-intro.html
+* http://www.jshint.com/docs/#options??? Automatically JSHint files before Git commit
+* http://jsperf.com
+
+* ECMAScript 5 Compatibility: http://kangax.github.io/compat-table/es5/"
+* Comentarios: JSDoc, similar a PHP
+* Para referenciar a this usamos var _this = this;
+* "Poñer nomes na creación de funcións inda que se asignen a variables. Pode ser util para debug/trace.
+* var pepe = function pepe(msg) {
+*   console.log(msg);
+* };"
+* Se unha variable é un obxecto Jquery, o nome ten que empezar por $ (ex. $nome)
+
+
+
 ## HTML
 * Como regra xeral, non usar IDs
 * "HTML5:
@@ -94,33 +126,3 @@
 * Declarar sempre type nos <button>
 * IE9 ou anteriores non soportan mais de 4,096 selectores por css nin máis de 31 css ou <style></style>
 * Usar width: 100%; en bloques absolute ou fixed é o mesmo que left: 0; e right: 0; Escoller un e non mesturar ;-)
-
-## PHP
-* Usar apertura completa: <?php ... ?>
-* "Cabeceira de funcións/métodos
-* /**
-*  * Descrición cortiña.
-*  * @param TYPE $paramName The parameters that receives a function
-*  * @return TYPE O que a funcion devolve
-*  * @global TYPE $globalVarName
-*  */
-* TYPE: int, string, bool, array, ..., ou ""mixed"""
-* Comparacións con === e !==
-* Usar isset($var) ou !empty($var) en lugar de if($var)
-
-## JS
-* cogumelo.js: Variables, constantes e métodos Cogumelo
-* "http://en.wikipedia.org/wiki/JSDoc
-* http://usejsdoc.org/
-* http://www.2ality.com/2011/08/jsdoc-intro.html
-* http://www.jshint.com/docs/#options??? Automatically JSHint files before Git commit
-* http://jsperf.com
-
-* ECMAScript 5 Compatibility: http://kangax.github.io/compat-table/es5/"
-* Comentarios: JSDoc, similar a PHP
-* Para referenciar a this usamos var _this = this;
-* "Poñer nomes na creación de funcións inda que se asignen a variables. Pode ser util para debug/trace.
-* var pepe = function pepe(msg) {
-*   console.log(msg);
-* };"
-* Se unha variable é un obxecto Jquery, o nome ten que empezar por $ (ex. $nome)
