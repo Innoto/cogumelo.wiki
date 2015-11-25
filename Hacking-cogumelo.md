@@ -72,10 +72,12 @@
 * Intentar usar cada elemento para o que foi creado. Ex: Non usar div para meter un enlace con JS.
 * Usar os alt e title nos contidos multimedia.
 * Indicar idioma sempre que se poida <html lang="en-us">
-* <meta http-equiv="X-UA-Compatible" content="IE=Edge">
-* "<link rel=""stylesheet"" href=""code-guide.css"">
-* <script src=""code-guide.js""></script>
-* <style> /* ... */</style>"
+``` 
+ <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+ <link rel=""stylesheet"" href=""code-guide.css"">
+ <script src=""code-guide.js""></script>
+ <style> /* ... */</style>
+```
 * "??? Orden de declaración dos atributos:
 * id, class, name, rel,
 * src, for, type, href,
