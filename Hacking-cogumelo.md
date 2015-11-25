@@ -110,8 +110,12 @@
 * Valores Hex. en minúsculas e completos (#aabbcc en lugar de #abc) para facilitar as busquedas
 * "Atributos específicos de navegadores, agrupados (son copias) antes do xenérico:
 
-* -moz-box-sizing: border-box; -ms-box-sizing: border-box; -webkit-box-sizing: border-box;
-* box-sizing: border-box;
+```
+  -moz-box-sizing: border-box; 
+  -ms-box-sizing: border-box; 
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+```
 
 * Faremomo con LESS"
 * NON usar !important
