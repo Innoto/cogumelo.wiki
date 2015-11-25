@@ -101,10 +101,12 @@
 * Fontes: color, font*, text-*, ...
 * Resto"
 * Os 0 (cero) non teñen unidades (px, em, ...)
-* "Excepción para cousas moi simples
-* .selector-1 { width: 10%; }
-* .selector-2 { width: 20%; }
-* .selector-3 { width: 30%; }"
+ "Excepción para cousas moi simples
+```
+ .selector-1 { width: 10%; }
+ .selector-2 { width: 20%; }
+ .selector-3 { width: 30%; }
+```
 * Valores Hex. en minúsculas e completos (#aabbcc en lugar de #abc) para facilitar as busquedas
 * "Atributos específicos de navegadores, agrupados (son copias) antes do xenérico:
 
@@ -121,12 +123,17 @@
 * "Floats e clearfix
 
 * Hai que ter un clearfix para usar cos elementos con float nos que sexa posible.
-` .clearfix:before,`
- `.clearfix:after {`
-   `display: table;`
-   `content: """";`
- `}`
- `.clearfix:after { clear: both; }"`
+
+```
+ .clearfix:before,
+ .clearfix:after {
+   display: table;
+   content: """";
+ }
+
+ .clearfix:after { clear: both; }
+```
+
 * Declarar sempre type nos <button>
 * IE9 ou anteriores non soportan mais de 4,096 selectores por css nin máis de 31 css ou <style></style>
 * Usar width: 100%; en bloques absolute ou fixed é o mesmo que left: 0; e right: 0; Escoller un e non mesturar ;-)
