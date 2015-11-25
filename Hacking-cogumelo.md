@@ -33,7 +33,7 @@
 * Usar apertura completa: <?php ... ?>
 * "Cabeceira de funcións/métodos
 
->  /**
+>  /*
 >   * Descrición cortiña.
 >   * @param TYPE $paramName The parameters that receives a function
 >   * @return TYPE O que a funcion devolve
