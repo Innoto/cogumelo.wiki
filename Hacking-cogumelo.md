@@ -32,13 +32,14 @@
 ## PHP
 * Usar apertura completa: <?php ... ?>
 * "Cabeceira de funcións/métodos
-
+```
   /*
    * Descrición cortiña.
    * @param TYPE $paramName The parameters that receives a function
    * @return TYPE O que a funcion devolve
    * @global TYPE $globalVarName
    */
+```
 * TYPE: int, string, bool, array, ..., ou ""mixed"""
 * Comparacións con === e !==
 * Usar isset($var) ou !empty($var) en lugar de if($var)
