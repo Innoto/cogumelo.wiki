@@ -72,9 +72,7 @@ You can capture aditional parameters from url like this example into a OlaView? 
 In Cogumelo.inc file
 ```
    protected function setUrlPatterns(){
-     return  array(
-       '#^metodo(.*)$#' => 'view:Olaview::metodo',
-     );
+     $this->addUrlPatterns( '#^metodo(.*)$#', 'view:Olaview::metodo' );
    }
 ```
 ### <a name="template_class"/> Template class methods 
