@@ -39,11 +39,8 @@ class OlaView extends View
 After, we can define calls any methods of this view from url def on **application/c_app/Cogumelo.inc**, setUrlPatterns() method
 ```
 protected function setUrlPatterns(){
-  return  array(
-    // admin access & redirect
-    '#^method1$#' => 'view:OlaView::method1',
-    '#^method2$#' => 'view:OlaView::method2'
-  );
+    $this->addUrlPatterns( '#^admin/resource/list$#', 'view:AdminViewResource::listResources' );
+    $this->addUrlPatterns( '#^admin/resource/table$#', 'view:AdminViewResource::listResourcesTable' );
 }
 ```
 
