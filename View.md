@@ -38,7 +38,10 @@ class OlaView extends View
 ```
 After, we can define calls any methods of this view from url def on **application/c_app/Cogumelo.inc**, setUrlPatterns() method
 ```
-protected function setUrlPatterns(){
+
+public function __construct() {
+    parent::__construct();
+
     $this->addUrlPatterns( '#^admin/resource/list$#', 'view:AdminViewResource::listResources' );
     $this->addUrlPatterns( '#^admin/resource/table$#', 'view:AdminViewResource::listResourcesTable' );
 }
@@ -68,9 +71,11 @@ You can capture aditional parameters from url like this example into a OlaView? 
 ```
 In Cogumelo.inc file
 ```
-   protected function setUrlPatterns(){
-     $this->addUrlPatterns( '#^metodo(.*)$#', 'view:Olaview::metodo' );
-   }
+
+  public function __construct() {
+    parent::__construct();
+    $this->addUrlPatterns( '#^metodo(.*)$#', 'view:Olaview::metodo' );
+  }
 ```
 ### <a name="template_class"/> Template class methods 
 from view, you can call to template object ```$this->template``` to use templates and assign css or js.
