@@ -40,8 +40,6 @@ After, we can define calls any methods of this view from url def on **applicatio
 ```
 
 public function __construct() {
-    parent::__construct();
-
     $this->addUrlPatterns( '#^admin/resource/list$#', 'view:AdminViewResource::listResources' );
     $this->addUrlPatterns( '#^admin/resource/table$#', 'view:AdminViewResource::listResourcesTable' );
 }
