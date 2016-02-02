@@ -30,8 +30,8 @@ class OlaView extends View
 
   function method2(){
     $this->template->setTpl("cousadmin.tpl", "testmodule");
-    $this->template->addJs('lib/cogumelo.table.js', 'client');
-    $this->template->addCss('css/cogumelo.table.css', 'client');
+    $this->template->addClientScript('lib/cogumelo.table.js', 'client');
+    $this->template->addClientStyles('css/cogumelo.table.css', 'client');
     $this->template->exec();   
   }
 }
