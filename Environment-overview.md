@@ -50,6 +50,7 @@ Here an app of the same fold.
 + SVN
 + mail server (we use Exim4)
 + Memcached
++ imagemagick
 
 ### <a name="apache"/>Apache setup
 
