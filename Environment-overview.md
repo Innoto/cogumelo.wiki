@@ -114,7 +114,7 @@ sudo apt-get install npm
 
 Install bower:
 ```
-sudo npm install -g bower
+sudo npm install -g bower@1.7.2
 ```
 
 If you have problems installing or running nodejs bower follow these additional steps:
@@ -131,7 +131,7 @@ sudo apt-get install nodejs
 
 We return run setup bower
 ```
-sudo npm install -g bower
+sudo npm install -g bower@1.7.2
 ```
 
 
