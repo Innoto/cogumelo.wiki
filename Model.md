@@ -180,22 +180,29 @@ $MEMCACHED_HOST_ARRAY = array(
 ```
 
 ### <a name="model_deploy"/> Model Deploys
+Model deploy is the feature that allows update the table of a model or a SQL view.
+This allways must be related with a module version.
 
-#### <a name="model_deploy_moduleversion"/> Set the new module version
-```
-
-```
-#### <a name="model_deploy_create"/> Set a model deploy code
-```
+#### <a name="model_deploy_moduleversion"/> 1 - Set the new module version
 
 ```
-#### <a name="model_deploy_devel"/> Preview the deploy execution 
+class geozzy extends Module {
+
+  public $name = 'geozzy';
+  public $version = 1.0;
+  ...
+```
+#### <a name="model_deploy_create"/> 2 - Set a model deploy code
 ```
 
 ```
-#### <a name="model_deploy_execute"/> Execute the deploy
+#### <a name="model_deploy_devel"/> 3 - Preview the deploy execution 
 ```
 
 ```
-#### <a name="model_deploy_view"/> How check history of deploy executions
+#### <a name="model_deploy_execute"/> 4 - Execute the deploy
+```
+
+```
+#### <a name="model_deploy_view"/> 5 - How check history of deploy executions
 Deploys system will log all the model deploy SQL code into cogumelo_deploy.log file
