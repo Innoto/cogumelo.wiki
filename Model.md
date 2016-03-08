@@ -185,7 +185,7 @@ $MEMCACHED_HOST_ARRAY = array(
 ```
 
 ```
-#### <a name="model_deploy_create"/> Create a model deploy
+#### <a name="model_deploy_create"/> Set a model deploy code
 ```
 
 ```
