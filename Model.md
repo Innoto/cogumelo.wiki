@@ -193,8 +193,23 @@ class geozzy extends Module {
   ...
 ```
 #### <a name="model_deploy_create"/> 2 - Set a model deploy code
+In this example, we're referencing to version 1.5 of module geozzy. If we execute deploy, this code will execute.
 ```
+class GenericExplorerModel extends Model
+{
+  var $notCreateDBTable = true;
 
+  var $deploySQL = array(
+    // All Times
+    'explorer#1.0' => array(
+      'executeOnGenerateModelToo' => true,
+      'sql'=> '
+        DROP VIEW IF EXISTS geozzy_generic_explorer_index;
+        CREATE VIEW geozzy_generic_explorer_index AS
+         ...
+      '
+    )
+  );
 ```
 #### <a name="model_deploy_devel"/> 3 - Preview the deploy execution 
 ```
