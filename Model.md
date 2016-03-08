@@ -224,9 +224,7 @@ class GenericExplorerModel extends Model
   );
 ```
 #### <a name="model_deploy_devel"/> 3 - Preview the deploy execution 
-```
-
-```
+As the same way that in the createTables, you can check the code that will execute in a project deploy for all models entering in /devel url. 
 #### <a name="model_deploy_execute"/> 4 - Execute the deploy
 ```
 pblanco@verme:~/$ ./cogumelo deploy
