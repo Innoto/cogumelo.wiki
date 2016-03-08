@@ -202,6 +202,9 @@ class geozzy extends Module {
 ```
 #### <a name="model_deploy_execute"/> 4 - Execute the deploy
 ```
+pblanco@verme:~/$ ./cogumelo deploy
+Modules deploy SQL code executed
+Modules registered
 
 ```
 #### <a name="model_deploy_view"/> 5 - How check history of deploy executions
