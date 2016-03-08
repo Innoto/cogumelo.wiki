@@ -43,6 +43,7 @@
 - [Result Object (DAOResult)](wiki/model/#wiki-daoresult)
 - [How to use data](wiki/model/#wiki-how-to-use)
 - [Configuring query cache with memcached](wiki/model/#wiki-cache)
+- [Model deploys](wiki/model/#model_deploy)
 
 #### [View] (wiki/view)
 - [Creating view](wiki/view#wiki-creating_view)
