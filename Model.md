@@ -180,3 +180,11 @@ $MEMCACHED_HOST_ARRAY = array(
 ```
 
 ### <a name="model_deploy"/> Model Deploys
+
+#### <a name="model_deploy_create"/> Create a model deploy
+#### <a name="model_deploy_moduleversion"/> Set the new module version
+#### <a name="model_deploy_devel"/> Preview the deploy execution 
+#### <a name="model_deploy_execute"/> Execute the deploy
+#### <a name="model_deploy_view"/> How check history of deploy executions
+Theploys system logs all the model deploy actions into cogumelo_deploy.log file
+####
