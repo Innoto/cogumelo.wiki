@@ -189,7 +189,7 @@ This allways must be related with a module version.
 class geozzy extends Module {
 
   public $name = 'geozzy';
-  public $version = 1.0;
+  public $version = 1.5;
   ...
 ```
 #### <a name="model_deploy_create"/> 2 - Set a model deploy code
