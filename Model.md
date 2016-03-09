@@ -180,8 +180,8 @@ $MEMCACHED_HOST_ARRAY = array(
 ```
 
 ### <a name="model_deploy"/> Model Deploys
-Model deploy is the feature that allows update the table of a model or a SQL view.
-This allways must be related with a module version.
+When a project is already running wigth real data and you have to do changes in server or other working machines, model deploy, is the feature that allows update the table of a model or a SQL view.
+To understand it, remember that a model update must allways be related with a module version.
 
 #### <a name="model_deploy_moduleversion"/> 1 - Set the new module version
 
