@@ -193,7 +193,7 @@ class geozzy extends Module {
   ...
 ```
 #### <a name="model_deploy_create"/> 2 - Set a model deploy code
-In this example, we're referencing to version 1.5 of module geozzy. If we execute deploy, this code will execute.
+In this example, we're referencing to version 1.5 of module named 'geozzy', 'geozzy#1.5'. If we execute deploy, this code will execute.
 ```
 class GenericExplorerModel extends Model
 {
