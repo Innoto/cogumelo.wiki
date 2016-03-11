@@ -199,7 +199,8 @@ class GenericExplorerModel extends Model
 {
   var $notCreateDBTable = true;
   var $deploySQL = array(
-    'geozzy#1.5' => array(
+    array(
+      'version' => 'geozzy#1.5',
       'sql'=> '
         ALTER TABLE table_name
         ALTER COLUMN column_name datatype
@@ -213,7 +214,8 @@ class GenericExplorerModel extends Model
 {
   var $notCreateDBTable = true;
   var $deploySQL = array(
-    'geozzy#1.5' => array(
+    array(
+      'version' => 'geozzy#1.5',
       'executeOnGenerateModelToo' => true,
       'sql'=> '
         DROP VIEW IF EXISTS geozzy_generic_explorer_index;
