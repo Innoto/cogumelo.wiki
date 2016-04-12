@@ -170,7 +170,7 @@ To manipulate geometric when read and write model from our app:
 ```
   DBUtils::decodeGeometry( $geometric_value_from_DB )
 ```
-#### Encode 
+#### Encode (for ex. POINT data)
 ```
   DBUtils::encodeGeometry(
           array(
