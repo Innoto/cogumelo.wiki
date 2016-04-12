@@ -164,6 +164,20 @@ Provides the tipical methods to fetch or dump data after a query.
 ### <a name="how-to-use"/> How to use data
 The way to use use this model, is from the [data controllers](controller#wiki-data_controllers) 
 
+### <a name="geo"/> Geometric data utilities
+To manipulate geometric when read and write model from our app:
+#### Decode
+'''
+  DBUtils::decodeGeometry( $geometric_value_from_DB )
+'''
+#### Encode 
+'''
+  DBUtils::encodeGeometry(
+          array(
+            'type' => 'POINT',
+            'data'=> array( $lat, $lon
+        );
+'''
 ### <a name="cache"/> Configuring query cache with memcached
 To use memcached on queries, you need to enable it at setup file. Memcached server and memcached php extension must be installed.
 `define("DB_ALLOW_CACHE", true); `
