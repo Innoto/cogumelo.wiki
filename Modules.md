@@ -7,6 +7,14 @@ The cogumelo modules are the way to add new customizable features for your own a
 public $autoIncludeAlways = true;
 ```
 
+```
+  public $includesCommon = array(
+    'js/router/UserRouter.js',
+    'js/model/UserSessionModel.js',
+    'js/view/Templates.js'
+  );
+```
+
 ### Enabling and using modules
 The modules are istalled in two places. It could be into the framework _cogumelo/c_modules/_, or into your own app _application/c_app/modules_.
 
