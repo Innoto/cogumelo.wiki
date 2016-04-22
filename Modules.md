@@ -3,10 +3,23 @@ The cogumelo modules are the way to add new customizable features for your own a
 
 
 ### Defining a module
+
+Define a class, and then set module name and version.
 ```
-public $autoIncludeAlways = true;
+<?php
+
+
+Cogumelo::load("coreController/Module.php");
+
+
+class geozzyUser extends Module
+{
+  public $name = "geozzyUser";
+  public $version = 1.0;
+
 ```
 
+Set module autoincludes 
 ```
   public $includesCommon = array(
     'js/router/UserRouter.js',
@@ -14,6 +27,12 @@ public $autoIncludeAlways = true;
     'js/view/Templates.js'
   );
 ```
+
+If you want to include the autoincludes in all framework executions without doing modulename::autoIncludes()
+```
+public $autoIncludeAlways = true;
+```
+
 
 ### Enabling and using modules
 The modules are istalled in two places. It could be into the framework _cogumelo/c_modules/_, or into your own app _application/c_app/modules_.
