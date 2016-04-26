@@ -1,46 +1,34 @@
-Controller FORM
 
 __construct( string  $name = false, string  $action = false )
 Constructor. Establece el TokenId y, si se envian, el Name y Action del formulario
 
-setName( string  $name = false) : string
-Establece el Name e Id del formulario
-
-setAction( string  $action ) : string
-Establece el Action del formulario
-
-getTokenId(  $saltText = '' ) : string
-Recupera el TokenId único del formulario. Si no existe, se crea. NO es el id del FORM.
-$saltText 
-
-
 saveToSession() 
-Guarda todos los datos importantes (serializados) en sesion
+Guarda todos los datos importantes (serializados) en sesión
 
 
 Campos del Form
 
 setField( string $fieldName, array $params = false  )
-Define un campo del formulario y, opcionalmente, con sus parametros
+Define un campo del formulario y, opcionalmente, con sus parámetros
 $params es opcional. Keys típicas: id, type, label, title, options, placeholder, size, cols, rows, multiple, readonly, ...
 
 setFieldParam( string $fieldName, string $paramName, mixed $value )
-Establece un parametro de un campo
+Establece un parámetro de un campo
 
 setFieldValue( string $fieldName, mixed $fieldValue )
 Establece el valor de un campo
 
 setFieldInternal( string $fieldName, string $paramName, mixed $value )
-Establece un parametro interno en un campo. Estos parámetros nunca forman parte de la salida HTML del Form
+Establece un parámetro interno en un campo. Estos parámetros nunca forman parte de la salida HTML del Form
 
 setValidationRule( string $fieldName, string $ruleName, mixed $ruleParams = true  )
-Establece una regla de validacion para un campo
+Establece una regla de validación para un campo
 
 loadArrayValues( array $dataArray )
 Carga los valores desde un array en el que coincidan la clave con un campo
 
 definitionsToForm( array $definitions ) 
-Crea los campos pudiendo asignarles valor, atributos y las reglas en form
+Crea los campos pudiendo asignarles valor, atributos y las reglas en Form
 
 setSuccess( string  $successName, mixed  $successParam = true ) 
 Añade tareas para ejecutar en el navegador al finalizar bien el submit
@@ -60,7 +48,7 @@ removeValidationRules( string  $fieldName )
 Elimina todas las reglas de un campo
 
 removeSuccess( string  $successName = false )
-Elimina una o todas las tareas que se han definido para el navegador al finalizar bien el submit
+Elimina una o todas las tareas que se han definido para el navegador al finalizar bien el Submit
 $successName: Nombre clave del suceso: accept, redirect, ... De no indicarse, serán TODOS
 
 getFieldValue( string  $fieldName ) : mixed
@@ -112,13 +100,13 @@ Recupera el html con el JS del form
 Procesando un SUBMIT
 
 loadPostInput() : boolean
-Captura los datos enviados por el navegador, recupera parametros del form y le carga los input
+Captura los datos enviados por el navegador, recupera parámetros del Form y le carga los input
 
 validateForm() : boolean
 Verifica que se cumplen todas las reglas establecidas
 
 processFileFields() : boolean
-Procesa los ficheros temporales del form para colocarlos en su lugar definitivo y registrarlos
+Procesa los ficheros temporales del Form para colocarlos en su lugar definitivo y registrarlos
 
 
 Responder a un SUBMIT
