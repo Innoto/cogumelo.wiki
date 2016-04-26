@@ -6,7 +6,7 @@ saveToSession()
 Guarda todos los datos importantes (serializados) en sesión
 
 
-Campos del Form
+## Campos del Form
 
 setField( string $fieldName, array $params = false  )
 Define un campo del formulario y, opcionalmente, con sus parámetros
@@ -58,7 +58,7 @@ getValuesArray() : array
 Recupera los valores de todos los campos
 
 
-Gestionando errores
+## Gestionando errores
 
 addFormError(string  $msgError, string  $msgClass = false) 
 Añade un mensaje de error al formulario
@@ -78,7 +78,7 @@ existFieldErrors( string  $fieldName ) : boolean
 Verifica si se han añadido errores a un campo
 
 
-Obteniendo el HTML del FORM
+## Obteniendo el HTML del FORM
 
 getHtmlForm() : string
 Recupera todo el html y js que forman el form
@@ -97,7 +97,7 @@ getScriptCode() : string
 Recupera el html con el JS del form
 
 
-Procesando un SUBMIT
+## Procesando un SUBMIT
 
 loadPostInput() : boolean
 Captura los datos enviados por el navegador, recupera parámetros del Form y le carga los input
@@ -109,7 +109,7 @@ processFileFields() : boolean
 Procesa los ficheros temporales del Form para colocarlos en su lugar definitivo y registrarlos
 
 
-Responder a un SUBMIT
+## Responder a un SUBMIT
 
 getJsonError( mixed|false $moreInfo = false  ) : string
 Recupera un JSON de ERROR con los errores que hay que mostrar en el navegador
@@ -124,7 +124,7 @@ Envía el JSON con el Ok o los errores al navegador
 $moreInfo: Se añade al json en 'moreInfo'
 
 
-Manejo de idiomas
+## Manejo de idiomas
 
 public array $langAvailable
 Lista de idiomas disponibles
