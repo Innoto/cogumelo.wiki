@@ -1,4 +1,4 @@
-##Definiendo la estructura de la configuración y su integración con Js, Smarty e Less
+##Definiendo la estructura de la configuración y su integración con Js, Smarty y Less
 
 ###Métodos
 
