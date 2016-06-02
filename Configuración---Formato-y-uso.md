@@ -1,6 +1,6 @@
-#Definiendo la estructura de la configuración y su integración con Js, Smarty e Less
+##Definiendo la estructura de la configuración y su integración con Js, Smarty e Less
 
-##Métodos
+###Métodos
 
 **En codigo Cogumelo:**
 * Cogumelo::setSetupValue( 'modName:level1:level2', $value );
@@ -16,7 +16,7 @@
 * SITE_PATH - App Path (declarado en index.php)
 * IS_DEVEL_ENV - Indica si estamos en el entorno de desarrollo (declarado en setup.php)
 
-##Normas de estilo
+###Normas de estilo
 
 **Nombres:**
 * Iniciar con mod:nombreModulo: para configuración de módulos
@@ -28,7 +28,7 @@
 * Las URL NO finalizan en /
 
 
-##Template y Mediaserver - Incrustando ciertos datos automáticamente
+###Template y Mediaserver - Incrustando ciertos datos automáticamente
 
 **Javascript:**
 
