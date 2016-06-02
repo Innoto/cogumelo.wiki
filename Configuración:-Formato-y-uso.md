@@ -37,14 +37,14 @@ Cogumelo::getSetupValue( 'mod:mediaserver:publicConf:javascript' ) pasa a ser
 * cogumelo.publicConf.{setupFields} // Cambiando ':' por '_'
 * cogumelo.publicConf.{vars}
 
-**SMARTY:**
+**Smarty:**
 
 Cogumelo::getSetupValue( 'mod:mediaserver:publicConf:smarty' ) pasa a ser
 * $cogumelo.publicConf.{globalVars}
 * $cogumelo.publicConf.{setupFields} // Cambiando ':' por '_'
 * $cogumelo.publicConf.{vars}
 
-**LESS:**
+**Less:**
 
 Cogumelo::getSetupValue( 'mod:mediaserver:publicConf:less' ) pasa a ser
 * cogumelo_publicConf_{globalVars}
@@ -53,9 +53,6 @@ Cogumelo::getSetupValue( 'mod:mediaserver:publicConf:less' ) pasa a ser
 
 **Notas:**
 1. En Less no estarán disponibles los datos que tengan formato de array hash.  
-2. Los datos que se crean en tiempo de ejecución solo están disponibles si Less se compila en cliente.  
+1. Los datos que se crean en tiempo de ejecución solo están disponibles si Less se compila en cliente.  
 
 
-
-1. afsd
-1. qwer
