@@ -1,4 +1,4 @@
-##Definiendo la estructura de la configuración y su integración con Js, Smarty y Less
+##Definiendo la estructura de la configuración
 
 ###Métodos
 
@@ -27,7 +27,7 @@
 * Las URL NO finalizan en /
 
 
-###Template y Mediaserver - Incrustando ciertos datos automáticamente
+##Integración con Js, Smarty y Less (Template y Mediaserver)
 
 **Javascript:**
 
