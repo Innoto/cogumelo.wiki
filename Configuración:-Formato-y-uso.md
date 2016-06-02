@@ -52,6 +52,7 @@ Cogumelo::getSetupValue( 'mod:mediaserver:publicConf:less' ) pasa a ser
 * cogumelo_publicConf_{vars}
 
 **Notas:**
+
 1. En Less no estarán disponibles los datos que tengan formato de array hash.
 1. Los datos que se crean en tiempo de ejecución solo están disponibles si Less se compila en cliente.
 
