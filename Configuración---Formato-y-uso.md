@@ -10,11 +10,10 @@
 * cogumeloSetSetupValue( 'modName:level1:level2', $value );
 * $value = cogumeloGetSetupValue( 'modName:level1:level2' );
 
-**Valores definidos ANTES del setup:**
-* WEB_BASE_PATH - Apache DocumentRoot (declarado en index.php)
-* APP_BASE_PATH - App Path (declarado en index.php)
-* SITE_PATH - App Path (declarado en index.php)
-* IS_DEVEL_ENV - Indica si estamos en el entorno de desarrollo (declarado en setup.php)
+**Constantes definidas ANTES del setup:**
+* WEB_BASE_PATH - Apache DocumentRoot (en index.php)
+* PRJ_BASE_PATH - Project Path (normalmente contiene app/ httpdocs/ formFiles/) (en index.php)
+* APP_BASE_PATH - App Path (en index.php)
 
 ###Normas de estilo
 
