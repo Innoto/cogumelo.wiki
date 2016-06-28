@@ -30,11 +30,6 @@ Carga los valores desde un array en el que coincidan la clave con un campo
 definitionsToForm( array $definitions )   
 Crea los campos pudiendo asignarles valor, atributos y las reglas en Form
 
-setSuccess( string  $successName, mixed  $successParam = true )   
-Añade tareas para ejecutar en el navegador al finalizar bien el submit  
-$successName: Nombre clave del suceso: accept, redirect, ...  
-$successParam: Contenido del suceso: Msg, url, ...
-
 isFieldDefined( string  $fieldName) : boolean  
 Verifica si se ha definido un campo
 
@@ -46,10 +41,6 @@ Elimina una regla de un campo
 
 removeValidationRules( string  $fieldName )  
 Elimina todas las reglas de un campo
-
-removeSuccess( string  $successName = false )  
-Elimina una o todas las tareas que se han definido para el navegador al finalizar bien el Submit  
-$successName: Nombre clave del suceso: accept, redirect, ... De no indicarse, serán TODOS
 
 getFieldValue( string  $fieldName ) : mixed  
 Recupera el valor de un campo
@@ -76,6 +67,26 @@ Verifica si se han añadido errores al Form
 
 existFieldErrors( string  $fieldName ) : boolean  
 Verifica si se han añadido errores a un campo
+
+
+### Eventos en el cliente
+
+setSuccess( string  $successName, mixed  $successParam = true )   
+Añade tareas para ejecutar en el navegador al finalizar bien el submit  
+$successName: Nombre clave del suceso: accept, redirect, ...  
+$successParam: Contenido del suceso: Msg, url, ...
+
+removeSuccess( string  $successName = false )  
+Elimina una o todas las tareas que se han definido para el navegador al finalizar bien el Submit  
+$successName: Nombre clave del suceso: accept, redirect, ... De no indicarse, se eliminan TODOS
+
+Eventos que se pueden declarar:
+
+- onFileUpload
+Valor: Nombre de una función javascript que soporte 2 parámetros ( idForm, fieldName )
+Cuando: Se ha subido un fichero correctamente
+Acción: Se ejecuta la función indicada pasándole como parámetros el ID del Form y el nombre del campo: "laFuncionIndicada( idForm, fieldName );"
+
 
 
 ### Obteniendo el HTML del FORM
