@@ -84,9 +84,9 @@ Eventos que se pueden declarar:
 
 - onFileUpload
 
-Valor: Nombre de una función javascript que soporte 2 parámetros ( idForm, fieldName )  
-Cuando: Se ha subido un fichero correctamente  
-Acción: Se ejecuta la función indicada pasándole como parámetros el ID del Form y el nombre del campo: "laFuncionIndicada( idForm, fieldName );"  
+>Valor: Nombre de una función javascript que soporte 2 parámetros ( idForm, fieldName )
+>Cuando: Se ha subido un fichero correctamente
+>Acción: Se ejecuta la función indicada pasándole como parámetros el ID del Form y el nombre del campo: "laFuncionIndicada( idForm, fieldName );"
 
 
 
