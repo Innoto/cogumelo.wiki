@@ -82,6 +82,42 @@ $successName: Nombre clave del suceso: accept, redirect, ... De no indicarse, se
 
 Eventos que se pueden declarar:
 
+- onSubmitOk
+
+>Valor: Nombre de una función javascript que soporte 1 parámetro ( idForm )  
+Cuando: Se ha enviado el formulario y se ha procesado correctamente  
+Acción: Se ejecuta la función indicada pasándole como parámetro el ID del Form: "laFuncionIndicada( idForm );"  
+
+- jsEval
+
+>Valor: Código javascript  
+Cuando: Se ha enviado el formulario y se ha procesado correctamente  
+Acción: Se ejecuta el código javascript introducido  
+
+- accept
+
+>Valor: Texto para mostrar en el "alert"  
+Cuando: Se ha enviado el formulario y se ha procesado correctamente  
+Acción: Se ejecuta un "alert" con el texto indicado  
+
+- redirect
+
+>Valor: URL  
+Cuando: Se ha enviado el formulario y se ha procesado correctamente  
+Acción: Se realiza una redirección por javascript con el valor indicado  
+
+- reload
+
+>Valor: true  
+Cuando: Se ha enviado el formulario y se ha procesado correctamente  
+Acción: Se realiza una recarga de la página  
+
+- resetForm
+
+>Valor: true  
+Cuando: Se ha enviado el formulario y se ha procesado correctamente  
+Acción: Se realiza un reset del formulario  
+
 - onFileUpload
 
 >Valor: Nombre de una función javascript que soporte 2 parámetros ( idForm, fieldName )  
@@ -89,7 +125,7 @@ Cuando: Se ha subido un fichero correctamente
 Acción: Se ejecuta la función indicada pasándole como parámetros el ID del Form y el nombre del campo: "laFuncionIndicada( idForm, fieldName );"  
 
 
-
+Los eventos que dependen del mismo desencadenante se ejecutan en el orden que aparecen documentados.
 
 
 ### Obteniendo el HTML del FORM
