@@ -8,10 +8,10 @@ Para indicar a Cogumelo que hacer con las URLs no usadas disponemos de las sigui
 Indicamos la ruta absoluta de un fichero PHP que tiene que contener la definición de una clase **UrlAliasController** con un método **getAlternative** que recibe como parámetro la URL.
 
 Este método puede devolver FALSE o un array que contiene:
-**url**: URL que reemplaza a la recibida
-**code**: La forma de manejar la URL indicada. ( 'alias', 301, 302, 30* )
+- **url**: URL que reemplaza a la recibida
+- **code**: La forma de manejar la URL indicada. ( 'alias', 301, 302, 30* )
 
-Con 'alias', no se realiza una redirección y se carga el contenido de la nueva URL
+Con code='alias', no se realiza una redirección y se carga el contenido de la nueva URL  
 En el resto de los casos, se realiza una redirección con una cabecera HTTP con el código indicado
 
 ### urlError404:view
