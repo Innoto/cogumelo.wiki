@@ -123,7 +123,7 @@ Create your database and tables using the [Cogumelo shell script](#cogumelo-shel
 ```
 array(
         'filters' => false, // array()
-        'range' => false, // array( From, To)
+        'range' => false, // array( From, limit)
         'order' => false, //array('idOrder'=>-1) "1 DESC or -1 ASC"
         'fields' => false, // array()
         'joinType' => 'LEFT',
