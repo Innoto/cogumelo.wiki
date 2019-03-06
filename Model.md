@@ -42,7 +42,7 @@ class  MymodelModel extends Model
 
   // the filters
   static $extraFilters = array(
-      'find' => "UPPER(login)  LIKE CONCAT('%',UPPER(?),'%') OR UPPER(name) LIKE CONCAT('%', UPPER(?), '%')"
+      'find' => "UPPER(my_model.login)  LIKE CONCAT('%',UPPER(?),'%') OR UPPER(my_model.name) LIKE CONCAT('%', UPPER(?), '%')"
     );
 
   // the constructor (remember include two parameters or will fail relationships)
