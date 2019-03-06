@@ -178,15 +178,33 @@ Provides the tipical methods to fetch or dump data after a query.
 ### <a name="how-to-use"/> Custom query methods
 You can overwrite the auto-generated SELECT strings of  your model
 ```
-  function customSelectListItems( $strExtraSQL ) {
-    return "SELECT * from my_model $strExtraSQL";
+  function customSelectListItems( $extraArrayParam ) {
+    return "SELECT * from my_model $extraArrayParam['strSQL']";
   }
 
-  function customSelectListCount( $strExtraSQL ) {
-    return "SELECT count(*) from my_model $strExtraSQL";
+  function customSelectListCount( $extraArrayParam ) {
+    return "SELECT count(*) from my_model $extraArrayParam['strSQL']";
   }
 ```
-
+This is an example of $extraArrayParam array
+```
+    $extraArrayParam = [
+      'strSQL'=>  $whereArray['string'] . $orderSTR . $rangeSTR . $groupBySTR,
+      'strWhereOrderBy' =>  $whereArray['string'],
+      'strOrderBy' => $orderSTR,
+      'strRange' => $rangeSTR,
+      'strGroupBy' => $groupBySTR,
+      'allParams'=> [
+        'filters' => $filters,
+        'range' => $range,
+        'order'=> $order,
+        'fields' => $fields,
+        'joinType' => $joinType,
+        'resolveDependences' => $resolveDependences,
+        'groupBy' => $groupBy
+      ]
+    ];
+```
 
 ### <a name="how-to-use"/> How to use data
 The way to use use this model, is from the [data controllers](controller#wiki-data_controllers) 
