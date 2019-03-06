@@ -136,11 +136,11 @@ array(
 ### <a name="how-to-use"/> Custom query methods
 You can overwrite the auto-generated SELECT strings of  your model
 ```
-  function customSelectListItems( $strExtraSQL ) {
+  function customSelectListItems( $strExtraSQL, $allParamsExtraSQL ) {
     return "SELECT * from my_model $strExtraSQL";
   }
 
-  function customSelectListCount( $strExtraSQL ) {
+  function customSelectListCount( $strExtraSQL, $allParamsExtraSQL ) {
     return "SELECT count(*) from my_model $strExtraSQL";
   }
 ```
