@@ -42,7 +42,7 @@ class  MymodelModel extends Model
 
   // the filters
   static $extraFilters = array(
-      'find' => "UPPER(my_model.login)  LIKE CONCAT('%',UPPER(?),'%') OR UPPER(my_model.name) LIKE CONCAT('%', UPPER(?), '%')"
+      'find' => "UPPER(login)  LIKE CONCAT('%',UPPER(?),'%') OR UPPER(name) LIKE CONCAT('%', UPPER(?), '%')"
     );
 
   // the constructor (remember include two parameters or will fail relationships)
@@ -132,6 +132,19 @@ array(
 )
 ```
 
+
+### <a name="how-to-use"/> Custom query methods
+You can overwrite the auto-generated SELECT strings of  your model
+```
+  function customSelectListItems( $strExtraSQL ) {
+    return "SELECT * from my_model $strExtraSQL";
+  }
+
+  function customSelectListCount( $strExtraSQL ) {
+    return "SELECT count(*) from my_model $strExtraSQL";
+  }
+```
+
 ### <a name="internationalization"/> Internationalization
 When we have a key that have to be internationalizated, we can define it into model at this way
 ```
@@ -159,6 +172,20 @@ Provides the tipical methods to fetch or dump data after a query.
 * count() how match elements have to list in the result (isn't the same of the data controll count() method)
 * resetFetch() resets the pointer again to the first element.
 * fetchAllRAW() the same of fetchAll(), but data cames raw instead into VO's
+
+
+
+### <a name="how-to-use"/> Custom query methods
+You can overwrite the auto-generated SELECT strings of  your model
+```
+  function customSelectListItems( $strExtraSQL ) {
+    return "SELECT * from my_model $strExtraSQL";
+  }
+
+  function customSelectListCount( $strExtraSQL ) {
+    return "SELECT count(*) from my_model $strExtraSQL";
+  }
+```
 
 
 ### <a name="how-to-use"/> How to use data
