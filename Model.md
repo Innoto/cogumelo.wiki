@@ -190,7 +190,7 @@ This is an example of $extraArrayParam array
 ```
     $extraArrayParam = [
       'strSQL'=>  $whereArray['string'] . $orderSTR . $rangeSTR . $groupBySTR,
-      'strWhereOrderBy' =>  $whereArray['string'],
+      'strWhere' =>  $whereArray['string'],
       'strOrderBy' => $orderSTR,
       'strRange' => $rangeSTR,
       'strGroupBy' => $groupBySTR,
