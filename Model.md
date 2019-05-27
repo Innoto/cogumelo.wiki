@@ -56,6 +56,7 @@ class  MymodelModel extends Model
 - 'autoincrement' true sets autoincrement to the column
 - 'size' in case of CHAR and VARCHAR
 - 'unique' true sets unique this column
+- 'index' true sets index to this column
 - 'type' attribute defines the type of column:
  * INT 
  * BIGINT
