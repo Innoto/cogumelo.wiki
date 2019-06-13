@@ -68,14 +68,14 @@ class  MymodelModel extends Model
  * VARCHAR
  * TEXT
  * LONGTEXT
- * GEOMETRY  //SIG
-    + POINT //SIG
-    + LINESTRING //SIG
-    + POLYGON //SIG
-    + MULTIPOINT //SIG
-    + MULTILINESTRING //SIG
-    + MULTIPOLYGON //SIG
-    + GEOMETRYCOLLECTION //SIG
+ * GEOMETRY  #GIS
+    + POINT #GIS
+    + LINESTRING #GIS
+    + POLYGON #GIS
+    + MULTIPOINT #GIS
+    + MULTILINESTRING #GIS
+    + MULTIPOLYGON #GIS
+    + GEOMETRYCOLLECTION #GIS
  * FOREIGN (We have to define too the other Model and foreign key )
     + 'vo' attribute have to be assigned  the name of data Model
     + 'key' key of the model
